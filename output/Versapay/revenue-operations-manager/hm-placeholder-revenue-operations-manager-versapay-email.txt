@@ -1,0 +1,20 @@
+Subject: Revenue Operations Manager: the AI-use-case line in your req
+
+Hi {Hiring Manager, Revenue Operations},
+
+I don't normally reach out before applying, but the way this req is written, owning the tech stack and comp administration while building the AI use cases yourself instead of waiting on a vendor roadmap, reads like a seat built around someone who already does both halves.
+
+- At PriceKeel, I built the CRM, CPQ, and forecast and pipeline review cadence from zero, and automate the surrounding deal analysis with Claude agents, including a guardrail engine that scores new deals against closed-won and closed-lost history, the same instinct behind your forecast-inspection and reporting-automation use cases.
+- At Applied Materials, I run Claude agents against recurring market-sizing and forecasting work today, not as a pilot.
+- At Sensata, I built the Bleeders and Leakers Power BI dashboard, 1,200 opportunities ranked against a $627M target, that leadership used in QBRs and board reviews, and it fed into the $700K+ I recovered in margin across two quarters.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/versapay
+
+Open to 15 minutes on how the AI use cases are scoped for this seat?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
