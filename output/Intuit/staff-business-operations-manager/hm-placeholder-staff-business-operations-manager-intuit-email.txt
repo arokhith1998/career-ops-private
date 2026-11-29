@@ -1,0 +1,21 @@
+Subject: Funnel leakage and routing accuracy for Intuit Mid-Market
+
+Hi there,
+
+The part of this req that stood out is the handoff: tracing drop-offs from lead creation through routing and disposition, then verifying marketing automation and CRM data agree with each other before anyone builds a corrective action. That cross-system reconciliation step is usually where these projects stall, and it's the piece I keep ending up responsible for.
+
+A few relevant data points:
+- Cut cost per lead 50% by automating the WordPress + Pardot lead flow at Plug Power, end to end.
+- Built SQL + GA4 KPI frameworks on 50,000+ connected devices at Sensata, isolating high-intent cohorts and lifting feature adoption 18%.
+- Built a Power BI funnel and pipeline dashboard at Sensata spanning 1,200 opportunities across 3 regions and 4 product families, with win rate and stage distribution tracked by line.
+
+Here's the portfolio: https://adhi-growth.vercel.app/ref/intuit
+
+Would value 15 minutes to compare notes on how your team currently reconciles routing accuracy across systems. Happy to redirect to whoever owns Mid-Market demand gen if that's not you.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
