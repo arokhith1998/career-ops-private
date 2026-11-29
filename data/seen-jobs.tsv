@@ -128,7 +128,7 @@ linkedin.com/jobs/view/4488194687	Snyk	Senior Field & Partner Marketing Manager	
 linkedin.com/jobs/view/4495391838	Aleph	RevOps Engineer	https://www.linkedin.com/jobs/view/4495391838	queued		2026-11-29	2026-11-29	4	
 linkedin.com/jobs/view/4488441050	Coinbase	Senior Product Manager, Payments & TRUST Network	https://www.linkedin.com/jobs/view/4488441050	dropped	DROP:over-cap (JD states '7+ years of product management experience' verbatim; check-jd-experience.mjs false-negative, confirmed by direct JD read)	2026-11-29	2026-11-29	4	
 linkedin.com/jobs/view/4453261686	NVIDIA	Senior Product Manager – AI Inference Performance	https://www.linkedin.com/jobs/view/4453261686	dropped	DROP:over-cap (JD states '12+ years in product management' verbatim; check-jd-experience.mjs false-negative, confirmed by direct JD read)	2026-11-29	2026-11-29	4	
-linkedin.com/jobs/view/4470729211	BCG X	(Associate/Senior) AI Product Manager/Owner, Salesforce, United States - BCG X	https://www.linkedin.com/jobs/view/4470729211	queued		2026-11-29	2026-11-29	4	
+linkedin.com/jobs/view/4470729211	BCG X	(Associate/Senior) AI Product Manager/Owner, Salesforce, United States - BCG X	https://www.linkedin.com/jobs/view/4470729211	built	BUILT	2026-11-29	2026-11-29	5	
 linkedin.com/jobs/view/4495349377	Evermont	Senior Pricing Actuary	https://www.linkedin.com/jobs/view/4495349377	dropped	DROP:over-cap	2026-11-29	2026-11-29	4	
 linkedin.com/jobs/view/4266870380	DoorDash	Senior Product Manager, Trust & Safety, Integrity and Fraud	https://www.linkedin.com/jobs/view/4266870380	dropped	DROP:below-3.0	2026-11-29	2026-11-29	4	
 linkedin.com/jobs/view/4495398488	Haystack	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4495398488	dropped	DROP:over-cap	2026-11-29	2026-11-29	4	
