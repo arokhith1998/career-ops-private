@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LaunchDarkly Pricing and Packaging Insights Lead Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #6d28d9; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #6d28d9; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .cover h1 { font-size: 21pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #6d28d9; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #6d28d9; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #6d28d9; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f5f3ff; border-left: 3pt solid #6d28d9; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #5b21b6; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f5f3ff; border-left: 4pt solid #6d28d9; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #5b21b6; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #6d28d9; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #6d28d9; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #6d28d9; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #6d28d9; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the LaunchDarkly Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | LaunchDarkly Pricing and Packaging Insights Lead</div>
+  <h1>Your mandate is telling the difference between one account's complaint and a signal that should change the model. I have already made that call, with the margin recovered to prove it.</h1>
+  <div class="sub">A field-to-decision program built from 1,200 deal-level signals at Sensata, and the system of record I now design and run myself as founder of PriceKeel.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ recovered</strong> from 1,200 deal-level opportunities read for the repeatable pattern, not the one-off</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margins raised by rewriting the pricing logic field teams run on</div>
+    <div class="tag"><strong>30+ structured interviews</strong> with OEMs and distributors that reshaped a launch's pricing and packaging</div>
+    <div class="tag"><strong>Audit trail built from zero</strong> for Finance's pricing decisions, founder, PriceKeel</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring field-signal analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/launchdarkly</div>
+  </div>
+  <div class="brand">FIELD INSIGHTS PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The job is not "collect feedback." It is deciding which feedback is <span class="accent">structural signal, then writing the recommendation executives commit to.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A methodology that separates one rep's anecdote from a pattern repeatable across AEs, sales leadership, SEs, CS and deal desk, before it reaches a decision-maker.</div>
+      <div class="line">Decision materials that function as the reference executives commit strategy from, not a summary of complaints collected along the way.</div>
+      <div class="line">Judgment on when a pilot or feedback loop is warranted as a matter of precedent, not an escalation waiting on someone else's approval.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Sensata</b>, I ran the Bleeders and Leakers program: reading deal terms, competitive gaps and customer willingness to pay across 1,200 opportunities, then separating the repeatable pattern from the one-off exception.</div>
+      <div class="line">At <b>PriceKeel</b>, I built the audit trail and system of record that gives Finance an explainable reason behind every pricing call, not a verbal justification after the fact.</div>
+      <div class="line">Ahead of a Sensata launch, I designed and ran 30+ structured interviews with OEMs and distributors, the same field-research methodology this role is asked to design and scale.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: every program I have run turned scattered field signal into a recommendation a decision-maker could commit to, and the margin number moved every time.</div></div>
+  <div class="brand">FIELD INSIGHTS PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Serve as the principal authority for distinguishing isolated anecdotes from repeatable, structural signal across account executives, sales leadership, solutions engineering, customer success, and deal desk."</div></div>
+      <div class="quote"><div class="q">"Develop decision materials that function as the authoritative reference for the problem space... used directly by executive and senior leadership to commit to strategy."</div></div>
+      <div class="quote"><div class="q">"Determine when a pilot, test, or feedback loop is warranted as a matter of judgment and precedent-setting practice, not a recommendation escalated for approval."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Anecdote vs. signal, Sensata:</b> ranked 1,200 opportunities against a $627M target across 3 regions, 4 product families and 20 product lines, surfacing $433M in margin gaps that were structural, not one-off.</div></div>
+      <div class="proof"><div class="p"><b>Decision materials executives acted on:</b> negotiated multimillion-dollar customer quotes and AP26 revenue models directly with senior executives on the recommendations I wrote.</div></div>
+      <div class="proof"><div class="p"><b>Pilot judgment, PriceKeel:</b> runs pilots with early customers, pressure-testing the guardrail engine's recommendations before they get written into policy.</div></div>
+      <div class="proof"><div class="p"><b>Field research design:</b> built and ran the 30+ interview methodology with OEMs and distributors ahead of a launch, not a one-time survey.</div></div>
+    </div>
+  </div>
+  <div class="brand">FIELD INSIGHTS PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Read 1,200 deals for the pattern, write the recommendation, then watch the field execute it.</h2>
+  <div class="lede">The same three-step motion, run at Sensata and PriceKeel: separate the structural signal from the anecdote, write the recommendation a decision-maker can commit to, then hand the field a model they can actually apply.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Field Signal to Decision, Sensata</div>
+      <div class="desc">1,200 deal-level opportunities read against a $627M target, with $433M in margin gaps surfaced and closed through direct negotiation on the patterns, not the outliers.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">A Recommendation the Field Could Run</div>
+      <div class="desc">Distributor and channel margins raised by rewriting the pricing logic itself, so customer-facing teams could apply it without escalating every exception.</div>
+    </div>
+    <div class="stat">
+      <div class="n">30+ Structured Interviews</div>
+      <div class="lbl">Field Research Methodology, Not a Survey</div>
+      <div class="desc">OEMs and distributors interviewed ahead of a launch, reshaping pricing and packaging decisions before they shipped.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these sat in a dashboard. Each one closed the loop from a modeled pattern to a recommendation someone in the field could execute.</div>
+  <div class="brand">FIELD INSIGHTS PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on LaunchDarkly's pricing and packaging mandate looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Month 1</div>
+      <div class="ttl">Map where the real friction already lives</div>
+      <div class="body">Sit with AEs, sales leadership, SEs, CS and deal desk to find where pricing and packaging friction actually surfaces today, then draft the field-research methodology other teams can adopt.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Bleeders and Leakers build, see the real friction before proposing a framework for it.</div>
+    </div>
+    <div class="card">
+      <div class="label">Month 2-3</div>
+      <div class="ttl">Separate signal from anecdote, write the first recommendation</div>
+      <div class="body">Apply the same discipline that ranked 1,200 Sensata opportunities against a $627M target to LaunchDarkly's pricing and packaging friction, then deliver a decision material with evidence, options and tradeoffs executives can commit to.</div>
+      <div class="why"><strong>Why now:</strong> the mandate calls for a recommendation with transparent tradeoffs, not a summary of complaints.</div>
+    </div>
+    <div class="card">
+      <div class="label">Through month 6</div>
+      <div class="ttl">Deliver the durable readout and the system of record</div>
+      <div class="body">Ship the final readout, findings, recommendations, decisions and a forward-looking view, and stand up the structured system of record for field evidence so it outlives this engagement, the same audit-trail discipline built at PriceKeel.</div>
+      <div class="why"><strong>Why this holds:</strong> a system of record other teams trust is the same work PriceKeel does every day.</div>
+    </div>
+  </div>
+  <div class="brand">FIELD INSIGHTS PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You need someone who already knows how to turn field noise into a decision executives commit to. I have run that motion twice, with the margin recovered to prove it.</h2>
+  <div class="body">
+    <p>The field-to-decision half: <strong>$700K+ recovered in two quarters</strong> at Sensata and <strong>53% to 61% margin raised</strong> by turning repeatable field signal into a recommendation the field could run, not a one-off override.</p>
+    <p>The system-of-record half: <strong>audit trail and decision-integrity system built from zero</strong> at PriceKeel, the same structured record of field evidence and decisions this role is asked to establish and maintain.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/launchdarkly</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">FIELD INSIGHTS PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

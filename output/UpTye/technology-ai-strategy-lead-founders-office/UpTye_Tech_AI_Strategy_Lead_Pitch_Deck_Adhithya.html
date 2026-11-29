@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UpTye Technology &amp; AI Strategy Lead Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #b45309; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #b45309; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #fef3c7 100%); }
+  .cover h1 { font-size: 23pt; max-width: 11.3in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.1pt; font-weight: 500; }
+  .tag strong { color: #b45309; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #b45309; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #b45309; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .col .line { font-size: 9.6pt; color: #334155; line-height: 1.5; margin-bottom: 8pt; }
+  .col .line b { color: #0f172a; font-weight: 700; }
+  .quote { background: #fffbeb; border-left: 3pt solid #b45309; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #92400e; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #b45309; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #b45309; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.8pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #b45309; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #b45309; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #b45309; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #fef3c7 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #b45309; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the UpTye Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | UpTye Technology &amp; AI Strategy Lead</div>
+  <h1>A Founder running ventures across industries does not need another slide about what generative AI could do. They need someone who already ships the AI agent, evaluates the vendor, and reports back with a recommendation they can act on.</h1>
+  <div class="sub">A working AI-agent build, a B2B SaaS product built from zero, and three roles spent as the direct link to senior leadership.</div>
+  <div class="tags">
+    <div class="tag"><strong>AI agents built on Claude</strong>, running in production, not a slide about AI</div>
+    <div class="tag"><strong>1 SaaS product founded</strong> end to end, now in pilots and raising its first round</div>
+    <div class="tag"><strong>$700K+ recovered</strong> from a margin mandate built with no existing framework</div>
+    <div class="tag"><strong>Direct liaison to senior executives</strong> on $100M+ revenue decisions</div>
+    <div class="tag"><strong>4 unfamiliar industries sized</strong> before recommending a direction</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/uptye</div>
+  </div>
+  <div class="brand">TECHNOLOGY &amp; AI STRATEGY PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The job is not "be aware of AI." It is building with it, evaluating it as a buyer, and reporting back with a <span class="accent">recommendation the Founder can act on.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A working build, not a slide, the moment generative AI, LLMs or agents are the right tool for a process.</div>
+      <div class="line">A clear-eyed evaluation of platforms, vendors and solution architectures, the kind that survives a hard question from the Founder.</div>
+      <div class="line">Independent execution end to end, because a Founder running multiple ventures cannot hand over a finished brief first.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Applied Materials</b>, I built AI agents on Claude that now run a recurring piece of my own analysis work, a production build rather than a research memo.</div>
+      <div class="line">At <b>PriceKeel</b>, the SaaS company I founded and run, I chose the CRM, CPQ and deal-desk tooling it runs on and negotiate directly with vendors.</div>
+      <div class="line">At <b>Sensata</b>, I shaped AP26 revenue models and site-transition strategy directly with senior executives, the same founder-facing seat from the other side of the table.</div>
+    </div>
+  </div>
+  <div class="bridge" style="margin-top: 14pt; background: #fffbeb; border-left: 4pt solid #b45309; padding: 11pt 16pt;">
+    <div class="t" style="font-size: 10.5pt; color: #92400e; line-height: 1.46; font-weight: 600;">The through-line: every technology and AI call I have made had to work in production, not survive as a slide in a deck nobody opens again.</div>
+  </div>
+  <div class="brand">TECHNOLOGY &amp; AI STRATEGY PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Act as an extension of the Founder, turning ideas into structured strategies and executable plans."</div></div>
+      <div class="quote"><div class="q">"Evaluate technologies, platforms, vendors, and solution architectures."</div></div>
+      <div class="quote"><div class="q">"Serve as liaison between the Founder, technical teams, customers, partners, and other stakeholders."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>PriceKeel, built from one idea:</b> scoped the guardrail engine, built the audit trail, now scoping the margin layer on top, with no playbook handed down.</div></div>
+      <div class="proof"><div class="p"><b>Buyer and builder:</b> evaluates CRM, CPQ and deal-desk tooling at PriceKeel while negotiating directly with vendors and early customers.</div></div>
+      <div class="proof"><div class="p"><b>Liaison by design:</b> the connective layer between Sales, Engineering and Accounts at Applied Materials, and the direct link to senior executives at Sensata.</div></div>
+      <div class="proof"><div class="p"><b>Research before recommend:</b> sized a semiconductor segment it had never worked before recommending a pricing model, the unfamiliar-industry pattern this role asks for.</div></div>
+    </div>
+  </div>
+  <div class="brand">TECHNOLOGY &amp; AI STRATEGY PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Find the real constraint, build or buy the fix, then <span class="accent">defend the recommendation in the room that matters.</span></h2>
+  <div class="lede">The same pattern, run at three companies: size what is known, build or evaluate the fix, then carry the recommendation to the people who decide.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Margin Program Built From Zero</div>
+      <div class="desc">A vague mandate turned into a $433M shortlist of 1,200 opportunities across 3 regions and 20 product lines, then negotiated into recovered margin in 2 quarters.</div>
+    </div>
+    <div class="stat">
+      <div class="n">AI Agents, Live</div>
+      <div class="lbl">Claude Automation at Applied Materials</div>
+      <div class="desc">A production build, not a slide, automating the recurring piece of a market-sizing and pricing analysis cycle.</div>
+    </div>
+    <div class="stat">
+      <div class="n">0 to Pilots</div>
+      <div class="lbl">PriceKeel, Founded and Run Solo</div>
+      <div class="desc">A decision-integrity layer for B2B deal pricing, built end to end: product, CRM/CPQ setup, vendor negotiation and the first fundraising round.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these were handed to me finished. Each one started as an ambiguous mandate with no existing framework to pull from.</div>
+  <div class="brand">TECHNOLOGY &amp; AI STRATEGY PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>How I would structure the Founder's next 90 days.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Map the Founder's open loops</div>
+      <div class="body">Sit with the Founder across the ventures already in motion, find where a technology, AI or vendor decision is already overdue, and size what is known before recommending what to build or buy.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Bleeders and Leakers program, size the mandate before building the model.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Ship one AI or automation build</div>
+      <div class="body">Pick the highest-friction business process and either build the AI-agent automation or run the vendor evaluation that fixes it, the same production-not-slide standard behind the Claude agents at Applied Materials.</div>
+      <div class="why"><strong>Why now:</strong> a Founder running multiple ventures needs a finished build, not a recommendation memo.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Stand up the liaison cadence</div>
+      <div class="body">Put a documented reporting rhythm in place between the Founder, technical teams, customers and partners, so the next decision does not restart the research from zero.</div>
+      <div class="why"><strong>Why this fast:</strong> the same operating cadence, OKRs plus weekly and quarterly reviews, run today at Applied Materials and built from zero at PriceKeel.</div>
+    </div>
+  </div>
+  <div class="brand">TECHNOLOGY &amp; AI STRATEGY PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>UpTye needs someone who turns the Founder's next idea into a build, a vendor decision, or a clear recommendation, not a slide about AI's potential. I have already run that pattern across four industries.</h2>
+  <div class="body">
+    <p>The build half: <strong>AI agents on Claude</strong> running in production at Applied Materials, and a B2B SaaS product, PriceKeel, built from one idea to pilots and a funding round.</p>
+    <p>The liaison half: the direct link to senior executives on <strong>$100M+ revenue decisions</strong> at Sensata, and the connective layer between Sales, Engineering and Accounts at Applied Materials today.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/uptye</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">TECHNOLOGY &amp; AI STRATEGY PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

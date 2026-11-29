@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ramp Manager, Scaled Customer Activation Strategy and Operations Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 30pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 23pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eef3fc; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #123a91; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 22pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Ramp Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Ramp Manager, Scaled Customer Activation Strategy &amp; Operations</div>
+  <h1>Half of Ramp's customers never get a 1:1 rep. I have already run the team and the metrics review that makes a scaled program work without one.</h1>
+  <div class="sub">An 8-person team, an 8-client churn program, and the dashboard discipline to know which lever actually moved the number.</div>
+  <div class="tags">
+    <div class="tag"><strong>8-person team, 8 clients</strong> hired and managed, each with its own P&amp;L</div>
+    <div class="tag"><strong>-50% churn</strong> from proactive account strategy and vertical playbooks</div>
+    <div class="tag"><strong>$627M target</strong> tracked live in a Power BI dashboard I built myself</div>
+    <div class="tag"><strong>$433M surfaced</strong> for leadership to prioritize and act on</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate my recurring analysis today</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/ramp</div>
+  </div>
+  <div class="brand">RAMP SCALED ACTIVATION PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A scaled CS program does not fail on strategy. It fails when <span class="accent">the team and the dashboard drift apart.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What a scaled activation mandate runs into</h3>
+      <div class="line">A team of CSMs carrying hundreds of accounts each needs a playbook that survives a handoff, not a founder's instinct that only works in one person's head.</div>
+      <div class="line">Dashboards get built for one exec readout, then nobody keeps the metric review running, so the same bottleneck gets rediscovered every quarter.</div>
+      <div class="line">Self-service automation stalls without a direct line into Product, because the CS team can see the friction but cannot ship the fix alone.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run, hands on</h3>
+      <div class="line">At <b>Pixis</b>, I hired and managed an 8-person team across 8 client accounts, each with its own P&amp;L, and cut churn 50% with playbooks the whole team ran, not just me.</div>
+      <div class="line">At <b>Sensata</b>, I built a $627M-target Power BI dashboard myself and ran it as a live metric review, not a one-time report, surfacing $433M for leadership to act on.</div>
+      <div class="line">At <b>PriceKeel</b> and <b>Applied Materials</b>, I build the automation and partner directly with Product and Engineering so the system does the repetitive work, not another hire.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Design, operationalize and lead scaled programs, manage a team of CSMs, diagnose bottlenecks with dashboards, and partner with Product on automation: this is the exact loop I already run.</div>
+  </div>
+  <div class="brand">RAMP SCALED ACTIVATION PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Manage, coach, and develop a team of 6-8 Scaled Customer Success Managers, each handling ~300 monthly new customers."</div></div>
+      <div class="quote"><div class="q">"Use data to diagnose activation bottlenecks, build dashboards, run metric reviews, and drive data-backed recommendations."</div></div>
+      <div class="quote"><div class="q">"Partner with Product to improve activation features and automation that enhance self-onboarding."</div></div>
+      <div class="quote"><div class="q">"Drive team performance across activation, expansion, and CSAT targets."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Pixis team leadership:</b> hired and managed an 8-person team across 8 client accounts carrying P&amp;L and revenue targets, the direct precedent for leading 6-8 sCSMs at scale.</div></div>
+      <div class="proof"><div class="p"><b>Sensata dashboard discipline:</b> built the FY2026 Bleeders and Leakers Power BI dashboard, 1,200 opportunities against a $627M target with win rate and stage distribution, surfacing $433M for leadership.</div></div>
+      <div class="proof"><div class="p"><b>PriceKeel and Applied Materials automation:</b> built the CRM/CPQ and guardrail engine from zero, and automate recurring analysis with Claude agents, the same automation partnership this role runs with Product.</div></div>
+      <div class="proof"><div class="p"><b>CSAT and churn:</b> cut client churn 50% at Pixis and raised CSAT 22% at Sensata through structured customer interviews, both direct precedent for this role's CSAT target.</div></div>
+    </div>
+  </div>
+  <div class="brand">RAMP SCALED ACTIVATION PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Pixis proof, in depth</div>
+  <h2>One team, eight accounts, <span class="accent">a churn program built to run without the founder in the room.</span></h2>
+  <div class="lede">The 8-person team at Pixis did not succeed because any single account got rescued. It succeeded because every account ran the same proactive playbook: a vertical-specific strategy, a channel-diversification plan, and a reporting rhythm the team, not just the manager, owned.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">8 and 8</div>
+      <div class="lbl">Team Hired and Managed, Clients Carried</div>
+      <div class="desc">Each team member owned a client account with its own P&amp;L and revenue target, the same per-CSM ownership this role's 300-customers-a-month structure runs on.</div>
+    </div>
+    <div class="stat">
+      <div class="n">-50% Churn</div>
+      <div class="lbl">From Proactive Account Strategy</div>
+      <div class="desc">Vertical playbooks and channel diversification replaced one-off account rescues, the program discipline a scaled activation mandate needs.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+40% ROAS</div>
+      <div class="lbl">From Amplitude and Tableau Analysis</div>
+      <div class="desc">Diagnosed weak spend and behavior patterns across 30+ campaigns, the same data-to-action loop a metric review is built to run.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The common thread: build the playbook the team runs on, not a plan that only works while one person is watching. That is the same discipline I would bring to Ramp's sCSM team.</div>
+  <div class="brand">RAMP SCALED ACTIVATION PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>How I would hit the success criteria your posting already names.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Learn the team and the funnel</div>
+      <div class="body">Sit with each of the 6-8 sCSMs, map where self-serve activation stalls today, and align with Scaled CS leadership, Product and Growth on one shared definition of an activation bottleneck.</div>
+      <div class="why"><strong>Why first:</strong> the same groundwork behind the Pixis playbook, understand every account's real friction before changing the process.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Ship the first dashboard and metric review</div>
+      <div class="body">Build the activation and CSAT dashboard, launch the first recurring metric review, and hand Product one concrete automation request pulled directly from the data.</div>
+      <div class="why"><strong>Why now:</strong> the same build-then-review cadence that ran the $627M Sensata dashboard as a live tool, not a one-time report.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Launch one scaled program, coach the team on it</div>
+      <div class="body">Launch and iterate one customer education or lifecycle program against the new baseline, with the team trained on the playbook so it runs without daily oversight.</div>
+      <div class="why"><strong>Why this sticks:</strong> the same team-run discipline that cut churn 50% at Pixis without the founder rescuing every account.</div>
+    </div>
+  </div>
+  <div class="brand">RAMP SCALED ACTIVATION PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to design, run and coach a team toward activation and CSAT at scale. I have already run that team, that dashboard and that playbook.</h2>
+  <div class="body">
+    <p>The team half: hired and managed an <strong>8-person team across 8 client accounts</strong> at Pixis, cutting churn 50% with playbooks the team ran, not just me.</p>
+    <p>The data half: built a <strong>$627M-target Power BI dashboard</strong> at Sensata as a live metric review, surfacing $433M for leadership, and I automate recurring analysis with Claude agents today so the system, not more headcount, carries the repetitive work.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/ramp</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">RAMP SCALED ACTIVATION PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
