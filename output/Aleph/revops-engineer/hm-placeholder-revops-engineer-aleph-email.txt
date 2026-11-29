@@ -1,0 +1,22 @@
+Subject: Building the next layer of your agent stack
+
+Hi {Hiring Manager, RevOps},
+
+I almost never write before applying, but one detail in your post made this different: your team already has agents handling CRM updates, deal Q&A and meeting prep. I have spent this year building that. At PriceKeel I designed a guardrail engine that reads live deal data to flag discount exceptions in real time, and at Applied Materials I built Claude agents that automate recurring forecasting and market-sizing work.
+
+What that maps to on your GTM data model and agent workflows:
+- PriceKeel: own the CRM/CPQ, the guardrail engine and the audit trail, end to end, solo.
+- Applied Materials: Claude-built agents automating forecasting across multiple product groups.
+- SwipeHire: zero-to-one build on Python and the OpenAI API, 50+ early users onboarded.
+- Sensata: built the Power BI pipeline dashboard tracking 1,200 opportunities against a $627M target, surfacing $433M in margin gaps.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/aleph
+
+If this req is yours, I would value 15 minutes on the agent layer next. If not, a pointer to the right person helps.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

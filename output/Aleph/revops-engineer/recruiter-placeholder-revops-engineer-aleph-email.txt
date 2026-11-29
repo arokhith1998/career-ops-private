@@ -1,0 +1,22 @@
+Subject: RevOps Engineer - the agent-ops line in your post
+
+Hi {Recruiter, Aleph},
+
+I do not usually message before applying, but one line in your post stopped me: your team already runs agents for CRM updates, deal Q&A in Slack and meeting prep. I build in that lane. At PriceKeel I designed the guardrail engine behind live deal pricing, and at Applied Materials I built Claude agents that automate forecasting work.
+
+Proof points:
+- Founded PriceKeel: built the CRM/CPQ, guardrail engine and audit trail end to end.
+- Automated forecasting and market-sizing at Applied Materials with Claude-built agents.
+- Built SwipeHire zero-to-one (Python, OpenAI API), onboarding 50+ early users.
+- Built Sensata's Power BI pipeline dashboard: 1,200 opportunities against a $627M target, $433M in margin gaps surfaced.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/aleph
+
+If this is not your req, a pointer to whoever owns RevOps hiring would help. Otherwise, open to 15 minutes this week.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

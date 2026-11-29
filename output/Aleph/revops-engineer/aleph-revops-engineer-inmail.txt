@@ -1,0 +1,18 @@
+Subject: The agent layer in your RevOps post
+
+Hi {Hiring Manager, RevOps},
+
+Your RevOps Engineer post has a detail most postings don't: the team already runs agents for CRM updates, deal Q&A in Slack and meeting prep, on Claude Code, agents and MCP. That is the lane I build in.
+
+At PriceKeel, the company I founded, I designed the guardrail engine that reads live deal data and recommends explainable discount guardrails, running the CRM/CPQ and audit trail behind it solo. At Applied Materials I built Claude agents that automate recurring forecasting work. Earlier, I built SwipeHire zero-to-one on Python and the OpenAI API (50+ early users), and at Sensata I built the Power BI dashboard that tracked 1,200 opportunities against a $627M target and surfaced $433M in margin gaps.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/aleph
+
+If you own this req, I would value 15 minutes on where the agent layer goes next. If not, a pointer would help.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
