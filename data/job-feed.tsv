@@ -1,16 +1,38 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-simplify	simplify	Jerry	Product Manager-in-Training	Palo Alto, CA	https://jobs.ashbyhq.com/jerry.ai/9a2efccf-3dd9-4488-8422-0f0c4f86bdd5/application?embed=true	1795737600	2.26			Product
-board:ashby	board:ashby	Plaid	Lifecycle Marketing Specialist	San Francisco HQ	https://jobs.ashbyhq.com/plaid/61b376cf-3449-48d3-b85d-38c139f94b4a	2026-11-19	10.3			
-board:greenhouse	board:greenhouse	Brex	Customer Marketing Manager	San Francisco, California, United States	https://www.brex.com/careers/8949361002?gh_jid=8949361002	2026-11-19	10.3			
-board:ashby	board:ashby	ElevenLabs	Lead Generation Strategy and Operations	United States	https://jobs.ashbyhq.com/ElevenLabs/65f83bd7-70da-4a31-a364-28fd0f361ea9	2026-10-09	51.3			
-linkedin	linkedin	D&D Healthcare	Chief of Staff	Noida, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4495356923	2026-11-28	1.26			
-linkedin	linkedin	YesMadam	Founder Office – Tech	Noida, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4495361776	2026-11-28	1.26			
-linkedin	linkedin	UpTye	Technology & AI Strategy Lead – Founder’s Office	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4493887508	2026-11-28	1.26			
-linkedin	linkedin	Scapia	Founders Office ( Reports to Chief of Staff)	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4495397717	2026-11-29	0.26			
-linkedin	linkedin	SocialTribe.co	Head of Growth and Operations	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4493010742	2026-11-28	1.26			
-linkedin	linkedin	eBay	Manager, Product Marketing - eBay Live	San Jose, CA	https://www.linkedin.com/jobs/view/4486295377	2026-11-28	1.26			
-linkedin	linkedin	Cisco	Product Marketing Manager, AI Infrastructure & Software Ecosystem	San Jose, CA	https://www.linkedin.com/jobs/view/4477828182	2026-11-28	1.26			
-linkedin	linkedin	Procore Technologies	Group Product Marketing Manager - Reality Capture & Robotics	San Francisco, CA	https://www.linkedin.com/jobs/view/4480316734	2026-11-28	1.26			
-linkedin	linkedin	Verkada	Sr. Product Marketing Manager / Lead Product Marketing Manager, Alarms	San Mateo, CA	https://www.linkedin.com/jobs/view/4488462526	2026-11-28	1.26			
-websearch-agent	websearch-agent	Scale AI	Deal Desk & Pricing Manager	San Francisco, CA	https://scale.com/careers/4630828005	2026-11-28				
-websearch-agent	websearch-agent	RudderStack	Revenue Operations & GTM Systems Lead	Remote, US	https://ats.rippling.com/rudderstack-careers/jobs/409632b3-0626-4fc4-a33d-584d2bbdc29b	2026-11-28				
+simplify	simplify	Jerry	Product Manager-in-Training	Palo Alto, CA	https://jobs.ashbyhq.com/jerry.ai/9a2efccf-3dd9-4488-8422-0f0c4f86bdd5/application?embed=true	1795737600	2.46			Product
+board:ashby	board:ashby	Snowflake	Senior Product Manager - Horizontal UI Experiences	US-CA-Menlo Park	https://jobs.ashbyhq.com/snowflake/11e316e5-7c4b-48f0-8dbc-7d42f2b4e7d6	2026-10-14	46.5			
+board:ashby	board:ashby	Snowflake	Senior Content Marketing Manager	US-CA-Menlo Park	https://jobs.ashbyhq.com/snowflake/ea667605-bc5a-48a1-a602-9029e0606677	2026-10-14	46.5			
+board:ashby	board:ashby	ElevenLabs	Lead Generation Strategy and Operations	United States	https://jobs.ashbyhq.com/ElevenLabs/65f83bd7-70da-4a31-a364-28fd0f361ea9	2026-10-09	51.5			
+board:ashby	board:ashby	Plaid	Lifecycle Marketing Specialist	San Francisco HQ	https://jobs.ashbyhq.com/plaid/61b376cf-3449-48d3-b85d-38c139f94b4a	2026-11-19	10.5			
+board:greenhouse	board:greenhouse	Brex	Customer Marketing Manager	San Francisco, California, United States	https://www.brex.com/careers/8949361002?gh_jid=8949361002	2026-11-19	10.5			
+board:ashby	board:ashby	Harvey	Senior / Staff Product Manager, Agents	San Francisco	https://jobs.ashbyhq.com/harvey/68bb5519-f4a5-4fa4-ba47-886f0abc36d8	2026-10-14	46.5			
+board:greenhouse	board:greenhouse	Coinbase	Product Manager II, Advanced Trade	Remote - USA	https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909	2026-10-30	30.5			
+board:ashby	board:ashby	Column	Business Operations (Travel Heavy)	San Francisco, CA	https://jobs.ashbyhq.com/column/c70c187c-97b8-4df7-a483-83c7520b58b7	2026-10-14	46.5			
+board:greenhouse	board:greenhouse	Instacart	Product Manager, Ad Formats	Canada - Remote (ON, AB, BC, or NS Only)	https://instacart.careers/job/?gh_jid=8281407	2026-11-06	23.5			
+board:greenhouse	board:greenhouse	SeatGeek	Lead Product Manager, Fan Experience	Remote - United States	https://seatgeek.com/jobs/8282225?gh_jid=8282225	2026-10-28	32.5			
+linkedin	linkedin	Fivetran	Senior Pricing & Monetization Data Scientist	Oakland, CA	https://www.linkedin.com/jobs/view/4488401119	2026-11-28	1.46			
+linkedin	linkedin	Evermont	Senior Pricing Actuary	San Francisco, CA	https://www.linkedin.com/jobs/view/4495349377	2026-11-29	0.46			
+linkedin	linkedin	Uber	Associate Actuary / Sr. Actuarial Analyst, Specialty & International Pricing	San Francisco, CA	https://www.linkedin.com/jobs/view/4377105552	2026-11-28	1.46			
+linkedin	linkedin	LaunchDarkly	Pricing and Packaging Insights Lead	United States	https://www.linkedin.com/jobs/view/4488457551	2026-11-28	1.46			
+linkedin	linkedin	Tekion Corp	Sales Operations Manager- Renewals, Up Sell and Cancellations	San Francisco, CA	https://www.linkedin.com/jobs/view/4488190667	2026-11-28	1.46			
+linkedin	linkedin	Intuit	Staff Business Operations Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4479891303	2026-11-28	1.46			
+linkedin	linkedin	Aleph	RevOps Engineer	United States	https://www.linkedin.com/jobs/view/4495391838	2026-11-29	0.46			
+linkedin	linkedin	Coinbase	Senior Product Manager, Payments & TRUST Network	San Francisco, CA	https://www.linkedin.com/jobs/view/4488441050	2026-11-28	1.46			
+linkedin	linkedin	Palo Alto Networks	Senior Product Manager (Cortex Network Scanner)	Santa Clara, CA	https://www.linkedin.com/jobs/view/4486285724	2026-11-28	1.46			
+linkedin	linkedin	NVIDIA	Senior Product Manager – AI Inference Performance	Santa Clara, CA	https://www.linkedin.com/jobs/view/4453261686	2026-11-28	1.46			
+linkedin	linkedin	DoorDash	Senior Product Manager, Trust & Safety, Integrity and Fraud	San Francisco, CA	https://www.linkedin.com/jobs/view/4266870380	2026-11-29	0.46			
+linkedin	linkedin	Google DeepMind	Product Manager, Computer Use, DeepMind	Mountain View, CA	https://www.linkedin.com/jobs/view/4487314374	2026-11-28	1.46			
+linkedin	linkedin	Samsung Electronics America	Senior Product Manager – TV+ Ad Experiences	Mountain View, CA	https://www.linkedin.com/jobs/view/4488455523	2026-11-28	1.46			
+linkedin	linkedin	Apple	Senior Product Manager, Apple Store Online	Cupertino, CA	https://www.linkedin.com/jobs/view/4479674484	2026-11-28	1.46			
+linkedin	linkedin	Tanium	Product Manager - Virtual & Physical Appliances	Emeryville, CA	https://www.linkedin.com/jobs/view/4451919977	2026-11-28	1.46			
+linkedin	linkedin	Fivetran	Lifecycle Marketing Manager	Oakland, CA	https://www.linkedin.com/jobs/view/4488441641	2026-11-28	1.46			
+linkedin	linkedin	Haystack	Digital Marketing Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4495398488	2026-11-29	0.46			
+linkedin	linkedin	Envoy	Senior Demand Marketing Manager, Velocity	San Francisco, CA	https://www.linkedin.com/jobs/view/4487384500	2026-11-28	1.46			
+linkedin	linkedin	Snyk	Senior Field & Partner Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4488194687	2026-11-28	1.46			
+linkedin	linkedin	Horizontal Talent	Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4477719921	2026-11-28	1.46			
+linkedin	linkedin	Ramp	Manager, Scaled Customer Activation Strategy & Operations	San Francisco, CA	https://www.linkedin.com/jobs/view/4434928344	2026-11-28	1.46			
+linkedin	linkedin	QuinStreet	Senior Marketing Manager, B2B	United States	https://www.linkedin.com/jobs/view/4462332148	2026-11-28	1.46			
+linkedin	linkedin	GitLab	Lead, Community Growth Marketing Manager	United States	https://www.linkedin.com/jobs/view/4488468523	2026-11-28	1.46			
+linkedin	linkedin	BCG X	(Associate/Senior) AI Product Manager/Owner, Salesforce, United States - BCG X	San Francisco, CA	https://www.linkedin.com/jobs/view/4470729211	2026-11-28	1.46			
+linkedin	linkedin	Workday	Sr Product Manager, Contract to Cash	Pleasanton, CA	https://www.linkedin.com/jobs/view/4486618331	2026-11-28	1.46			
+websearch-agent	websearch-agent	Vercel	Senior Deal Desk Analyst	Remote - US	https://www.workingnomads.com/jobs/senior-deal-desk-analyst-vercel					
