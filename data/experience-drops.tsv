@@ -1,3 +1,2 @@
-company	title	url	drop_reason
-Databricks	Sr. Industry Marketing Manager, Manufacturing & Supply Chain	https://databricks.com/company/careers/open-positions/job?gh_jid=8702736002	DROP:over-experience-cap
-Databricks	Sr. Industry Marketing Manager, Startups	https://databricks.com/company/careers/open-positions/job?gh_jid=8638650002	DROP:over-experience-cap
+url	company	title	drop_reason
+https://www.linkedin.com/jobs/view/4458932602	Expedia Group	Senior Product Manager, Loyalty	OVER:8y-stated-vs-6y-cap

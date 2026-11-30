@@ -1,5 +1,4 @@
-company	title	url	drop_reason
-Vitalpro Consumer Pvt Ltd	Executive Assistant - Founder's Office	https://www.linkedin.com/jobs/view/4490745037	DROP:below-comp-floor
-13SQFT	Founder Office	https://www.linkedin.com/jobs/view/4489860540	DROP:below-comp-floor
-Give	Senior Associate, CEO's Office	https://www.linkedin.com/jobs/view/4489869425	DROP:below-comp-floor
-Niche	Founder's Office Associate	https://www.linkedin.com/jobs/view/4489883150	DROP:below-comp-floor
+url	company	title	drop_reason
+https://www.linkedin.com/jobs/view/4495901054	Apnaaapan	Founder's Office Executive (upto20k)	DROP:below-comp-floor title states ~20k/month (~2.4 LPA annualized), far below the 35 LPA floor
+https://www.linkedin.com/jobs/view/4494273995	Matri	Founder's Office	DROP:below-comp-floor JD-stated comp band verbatim "₹3.6-5.4 LPA"; top of range 5.4 LPA is below the 35 LPA floor
+https://www.linkedin.com/jobs/view/4494287591	Matri	Founder's Office	DROP:below-comp-floor JD-stated comp band verbatim "₹3.6-5.4 LPA"; top of range 5.4 LPA is below the 35 LPA floor
