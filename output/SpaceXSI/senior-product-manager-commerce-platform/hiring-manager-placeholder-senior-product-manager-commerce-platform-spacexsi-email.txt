@@ -1,0 +1,20 @@
+Subject: Billing issue triage is the part nobody writes about
+
+Hi {Hiring Manager, SpaceXSI Commerce Platform},
+
+I do not normally cold-email a hiring manager, but a seat that leads billing issue triage and coordinates fixes with engineering is the unglamorous half of a commerce platform role, and it is the half I have actually run, not the strategy-memo half.
+
+I built an AI job-matching platform solo, Python, OpenAI API, React, wrote the PRD, scoped the MVP, modeled 3 subscription pricing tiers against competitor billing benchmarks, and shipped it to 50+ early users.
+At Sensata I owned the product roadmap and a 100+ feature backlog for sensor solutions across 3 regions in Agile with Engineering, cutting time-to-market 20% and accelerating releases 25%.
+At Applied Materials I size a fast-moving market with Sales, Engineering and Accounts and automate the recurring analysis with Claude AI agents, the same cross-functional reflex billing triage runs on.
+
+Here's the portfolio: https://adhi-product-ai.vercel.app/ref/spacex-super-intelligence
+
+If the team is still scoping this seat, I would like 15 minutes to hear what part of the payment rails is hardest right now. A pointer elsewhere would help just as much.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
