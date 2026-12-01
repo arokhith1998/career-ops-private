@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OpenArt AI Pricing and Monetization Lead Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #6d28d9; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #6d28d9; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #6d28d9; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #6d28d9; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #6d28d9; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f5f3ff; border-left: 3pt solid #6d28d9; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #5b21b6; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f5f3ff; border-left: 4pt solid #6d28d9; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #5b21b6; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #6d28d9; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #6d28d9; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #6d28d9; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #6d28d9; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the OpenArt AI Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | OpenArt AI Pricing and Monetization Lead</div>
+  <h1>Your mandate is tying every credit, seat and model call to value and generation cost without breaking margin. I have already run that trade, with the margin recovered to prove it.</h1>
+  <div class="sub">A margin-protection program built from 1,200 deal-level pricing decisions at Sensata, and the AI usage-pricing guardrail I now design and run myself as founder of PriceKeel.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ recovered</strong> from 1,200 deal-level pricing decisions read for margin impact, not list price</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margins raised by rewriting the pricing logic itself</div>
+    <div class="tag"><strong>Guardrail engine built from zero</strong> that ties every discount to its margin impact in real time, founder, PriceKeel</div>
+    <div class="tag"><strong>3 subscription tiers</strong> modeled for an AI platform from willingness-to-pay signals</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring pricing analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/openart-ai</div>
+  </div>
+  <div class="brand">AI USAGE ECONOMICS PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The job is not setting a price. It is tying usage, cost and value together so <span class="accent">margin survives every plan, credit and enterprise deal.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A pricing model where credits, model access and seats trace back to generation cost, not a flat number picked once and left alone.</div>
+      <div class="line">Financial models and experiments across conversion, revenue, retention and gross margin that tell leadership which lever actually moves the business.</div>
+      <div class="line">Discount guardrails for enterprise deals that Sales can run without escalating every exception to Finance.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Sensata</b>, I ran the Bleeders and Leakers program: 1,200 pricing opportunities read for margin impact against a $627M target, recovering $700K+ in two quarters.</div>
+      <div class="line">At <b>PriceKeel</b>, I built the guardrail engine and audit trail that ties every discount exception to its margin impact before Finance ever sees it.</div>
+      <div class="line">Ahead of a Sensata launch, I modeled pricing and packaging from 30+ structured willingness-to-pay interviews before a single price point shipped.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: every pricing model I have built ties usage to cost and value explicitly, and the margin number moved every time.</div></div>
+  <div class="brand">AI USAGE ECONOMICS PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Tie credits, model access, seats, and usage limits to customer value and generation cost while protecting margins."</div></div>
+      <div class="quote"><div class="q">"Build financial models and run experiments across conversion, revenue, cash collection, retention and gross margin."</div></div>
+      <div class="quote"><div class="q">"Set the monetization roadmap, present it to leadership, and drive its implementation."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Usage tied to cost, Sensata:</b> rewrote the pricing logic behind distributor margins, raising them from 53% to 61% without losing channel volume.</div></div>
+      <div class="proof"><div class="p"><b>Financial models and experiments:</b> built the FY2026 Bleeders and Leakers dashboard ranking 1,200 opportunities against a $627M target, surfacing $433M in margin gaps.</div></div>
+      <div class="proof"><div class="p"><b>Monetization roadmap owned end to end:</b> builds the competitive, value-based pricing models at Applied Materials that feed directly into the roadmap leadership acts on.</div></div>
+      <div class="proof"><div class="p"><b>Guardrail discipline, PriceKeel:</b> built the audit trail that gives Finance an explainable reason behind every discount before it ships.</div></div>
+    </div>
+  </div>
+  <div class="brand">AI USAGE ECONOMICS PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Tie usage to cost, protect the margin, then hand Sales a guardrail they can run without you.</h2>
+  <div class="lede">The same three-step motion, run at Sensata and PriceKeel: price the usage against its real cost, protect the margin with a guardrail, then let the field execute it without escalating every exception.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Margin Tied to Usage, Sensata</div>
+      <div class="desc">1,200 deal-level pricing decisions read against a $627M target, with $433M in margin gaps closed through financial models, not list-price instinct.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">A Guardrail the Field Could Run</div>
+      <div class="desc">Distributor margins raised by rewriting the pricing logic itself, so Sales could apply it without escalating every exception to Finance.</div>
+    </div>
+    <div class="stat">
+      <div class="n">3 Subscription Tiers</div>
+      <div class="lbl">Packaging Modeled for an AI Platform</div>
+      <div class="desc">Pricing tiers modeled from competitor benchmarks and willingness-to-pay signals for an AI job-matching platform, the same credits-to-value tradeoff OpenArt runs.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these sat in a slide deck. Each one shipped as a number Sales, Finance or a customer actually used.</div>
+  <div class="brand">AI USAGE ECONOMICS PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on OpenArt's pricing and monetization mandate looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Month 1</div>
+      <div class="ttl">Map where usage, cost and value disagree</div>
+      <div class="body">Sit with Product, Engineering, Design and Finance to find where today's credits, seats and model-access limits are priced ahead of or behind their real generation cost.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Bleeders and Leakers build, see the real gap before proposing a model for it.</div>
+    </div>
+    <div class="card">
+      <div class="label">Month 2-3</div>
+      <div class="ttl">Ship the first guardrail and the first experiment</div>
+      <div class="body">Apply the same discipline that ranked 1,200 Sensata opportunities against a $627M target to OpenArt's plans and credits, then run the first conversion, retention or gross-margin experiment on a live pricing change.</div>
+      <div class="why"><strong>Why now:</strong> the mandate calls for financial models and experiments, not a one-time price change.</div>
+    </div>
+    <div class="card">
+      <div class="label">Through month 6</div>
+      <div class="ttl">Deliver the roadmap and the enterprise guardrails</div>
+      <div class="body">Ship the monetization roadmap to leadership and the discount guardrails Sales and Finance can both run on committed usage and contract renewals, the same audit-trail discipline built at PriceKeel.</div>
+      <div class="why"><strong>Why this holds:</strong> a guardrail Sales trusts without escalating is the same work PriceKeel does every day.</div>
+    </div>
+  </div>
+  <div class="brand">AI USAGE ECONOMICS PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You need someone who already prices usage against cost and value without losing the margin. I have run that trade twice, with the number recovered to prove it.</h2>
+  <div class="body">
+    <p>The usage-to-margin half: <strong>$700K+ recovered in two quarters</strong> at Sensata and <strong>53% to 61% margin raised</strong> by turning a pricing model into a guardrail the field could run, not a one-off override.</p>
+    <p>The AI-platform half: <strong>3 subscription tiers modeled</strong> from willingness-to-pay research, and the <strong>audit-trail discipline built from zero</strong> at PriceKeel, the same evidence-to-recommendation path this role is asked to own.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/openart-ai</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">AI USAGE ECONOMICS PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
