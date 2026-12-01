@@ -1,0 +1,20 @@
+Subject: The margin model behind Eve's next price increase
+
+Hi {VP of Growth and Monetization},
+
+Eve prices against inference and document-processing cost per case, a cost-to-serve problem most SaaS pricing hires have never actually priced against, and it is the line in this req I kept rereading.
+
+- At Sensata I ran the Bleeders and Leakers program against 1,200 priced opportunities and a $627M target, then repriced parts against competitive gaps, recovering $700K+ in margin in two quarters and lifting distributor margins from 53% to 61%.
+- At PriceKeel, the pricing company I'm building now, the guardrail engine learns discount boundaries from a company's own closed-won and closed-lost deals, the same logic a tiered usage model needs to hold together across Finance, RevOps and Sales.
+- 30+ structured interviews with OEMs and distributors turned willingness-to-pay data into quoting guidance reps actually used, not a number handed down from committee.
+
+Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/eve
+
+Would value 15 minutes on how you're scoping the next price increase on the installed base, no worries if the timing is off.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

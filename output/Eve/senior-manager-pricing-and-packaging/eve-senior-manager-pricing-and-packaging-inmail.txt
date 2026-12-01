@@ -1,0 +1,18 @@
+Subject: Pricing tied to inference cost, not seat count
+
+Hi {VP of Growth and Monetization},
+
+Most pricing reqs still price by seat. Eve's packaging mandate ties tiers to inference and document-processing cost-to-serve, closer to the margin-realization work I actually do.
+
+At Sensata I repriced parts sold through distribution against competitive gaps, recovering $700K+ in margin in two quarters and raising distributor margins from 53% to 61%. At PriceKeel I run CRM, CPQ and discount-guardrail logic end to end for my own pricing product, so a packaging mandate that spans Finance, RevOps and Sales is not new territory.
+
+Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/eve
+
+Open to 15 minutes on how the pricing committee is scoping the next model change?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
