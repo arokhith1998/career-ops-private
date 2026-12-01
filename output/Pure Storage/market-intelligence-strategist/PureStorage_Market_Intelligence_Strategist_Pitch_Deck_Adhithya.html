@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pure Storage Market Intelligence Strategist Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #6d28d9; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #6d28d9; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #6d28d9; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #6d28d9; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #6d28d9; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f5f3ff; border-left: 3pt solid #6d28d9; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #5b21b6; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f5f3ff; border-left: 4pt solid #6d28d9; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #5b21b6; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #6d28d9; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #6d28d9; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #6d28d9; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #6d28d9; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Pure Storage Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Pure Storage Market Intelligence Strategist</div>
+  <h1>Your mandate is owning a TAM/SAM/SOM model credible enough that leadership acts on it, and forecasting the competitive inflection before it hits the roadmap. I have already built both, with the numbers to show for it.</h1>
+  <div class="sub">A market-sizing and competitive-intelligence process proven across semiconductors and industrial infrastructure, ready to point at enterprise storage, cloud and AI infrastructure.</div>
+  <div class="tags">
+    <div class="tag"><strong>170 facilities to a SAM of 28</strong> led for Safran, with competitive and financial-feasibility analysis leadership acted on</div>
+    <div class="tag"><strong>+8% market share, +12% YoY revenue</strong> from competitive benchmarking across 10+ key players at Sensata</div>
+    <div class="tag"><strong>$433M in margin gaps surfaced</strong> through a 1,200-opportunity Power BI model against a $627M target</div>
+    <div class="tag"><strong>Owns the market-sizing model</strong> at Applied Materials today, across multiple product groups</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating recurring signal synthesis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/pure-storage</div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The job is not reporting on the market. It is owning a model credible enough to <span class="accent">move an executive decision before the competitor move lands.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A TAM/SAM/SOM architecture that survives scrutiny, not a top-line number picked for optics.</div>
+      <div class="line">Signal synthesis across filings, ecosystems and talent movement that gets ahead of a competitor's next move instead of reacting to it.</div>
+      <div class="line">A path from intelligence to a roadmap proposal or sales play leadership will actually run.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Safran</b>, I led a 5-consultant team narrowing 170 facilities to a SAM of 28, with competitive and market-entry feasibility analysis leadership acted on.</div>
+      <div class="line">At <b>Sensata</b>, I built competitive benchmarking across 10+ key players that drove +12% YoY revenue and +8% market share.</div>
+      <div class="line">At <b>Applied Materials</b>, I own the semiconductor market-sizing model today, forecasting inflection points across multiple product groups.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: every market model I have built held up under a leadership team's scrutiny and changed a pricing, roadmap or market-entry call.</div></div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own the architecture and integrity of TAM/SAM/SOM models and workload-specific forecasts across AI and cloud tiers."</div></div>
+      <div class="quote"><div class="q">"Anticipate competitive inflections; synthesize signals into forecasts of competitor moves."</div></div>
+      <div class="quote"><div class="q">"Convert intelligence into revenue and roadmap impact through executive narratives."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>TAM/SAM/SOM ownership, Safran:</b> narrowed 170 facilities to a SAM of 28 across 4 verticals, with pricing and market-entry feasibility built in.</div></div>
+      <div class="proof"><div class="p"><b>Workload-level sizing, Applied Materials:</b> own the forecasting and market-sizing models across multiple semiconductor product groups today.</div></div>
+      <div class="proof"><div class="p"><b>Competitive inflection forecasting, Sensata:</b> benchmarked 10+ key players and repriced ahead of the gap, driving +12% YoY revenue and +8% market share.</div></div>
+      <div class="proof"><div class="p"><b>Intelligence to revenue impact:</b> surfaced $433M in margin gaps for leadership and negotiated the multimillion-dollar quotes that followed.</div></div>
+    </div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Size the market, forecast the inflection, then hand leadership a number they can act on.</h2>
+  <div class="lede">The same three-step motion, run at Safran, Sensata and Applied Materials: build a model that survives scrutiny, forecast where the competitor or the market moves next, then convert the finding into a decision someone actually makes.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">170 to 28</div>
+      <div class="lbl">A SAM Leadership Could Act On, Safran</div>
+      <div class="desc">Led a 5-consultant team from 170 facilities to a defensible SAM of 28, with competitive dynamics and market-entry feasibility built into the model, presented to Safran leadership.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+8% Market Share</div>
+      <div class="lbl">Competitive Inflection Forecasted, Sensata</div>
+      <div class="desc">Benchmarked 10+ key players and repriced ahead of the competitive gap, driving +12% YoY revenue alongside the share gain.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M Surfaced</div>
+      <div class="lbl">Intelligence Converted to Revenue Impact</div>
+      <div class="desc">Ranked 1,200 pricing opportunities against a $627M target in a Power BI model, surfacing the margin gaps leadership prioritized next.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these sat in a slide deck. Each one changed a pricing, roadmap or market-entry decision someone actually made.</div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on Pure Storage's market intelligence mandate looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Month 1</div>
+      <div class="ttl">Map the storage, cloud and AI-infra TAM/SAM/SOM baseline</div>
+      <div class="body">Sit with Product, Sales and Finance to pressure-test the existing TAM/SAM/SOM and workload-level forecasts, the same first move behind narrowing 170 Safran facilities to a credible SAM of 28.</div>
+      <div class="why"><strong>Why first:</strong> a model has to survive scrutiny before it can carry a scenario-planning exercise.</div>
+    </div>
+    <div class="card">
+      <div class="label">Month 2-3</div>
+      <div class="ttl">Ship the first competitive-inflection forecast</div>
+      <div class="body">Apply the same signal-synthesis discipline that benchmarked 10+ Sensata competitors to financial filings, open-source ecosystems and talent movement in enterprise storage and cloud, then forecast the first inflection point.</div>
+      <div class="why"><strong>Why now:</strong> the mandate calls for anticipating moves, not reporting on them after they land.</div>
+    </div>
+    <div class="card">
+      <div class="label">Through month 6</div>
+      <div class="ttl">Convert intelligence into a roadmap proposal and a sales play</div>
+      <div class="body">Translate the sharpened model into an executive narrative and a sales play Product and Sales can run on, the same intelligence-to-revenue path that turned Sensata's margin-gap model into multimillion-dollar customer quotes.</div>
+      <div class="why"><strong>Why this holds:</strong> converting intelligence into a decision someone runs is the same discipline every prior model proved out.</div>
+    </div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You need someone who already owns a TAM/SAM/SOM model credible enough to move a decision. I have built that model twice outside storage, and I am ready to point it here.</h2>
+  <div class="body">
+    <p>The market-sizing half: <strong>170 facilities narrowed to a SAM of 28</strong> for Safran, and <strong>market-sizing models owned across multiple product groups</strong> at Applied Materials today.</p>
+    <p>The competitive-inflection half: <strong>+8% market share and +12% YoY revenue</strong> from benchmarking 10+ Sensata competitors, and <strong>$433M in margin gaps surfaced</strong> for leadership to act on, the same signal-to-decision path this role is asked to own.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/pure-storage</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
