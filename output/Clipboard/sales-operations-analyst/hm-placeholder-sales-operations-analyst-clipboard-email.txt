@@ -1,0 +1,18 @@
+Subject: The spec, supervise, QA loop, pointed at pricing instead of accounts
+
+Hi {Hiring Manager, Sales Operations},
+
+I don't normally reach out before applying, but an operating model where AI agents run execution and an analyst directs and quality-checks them is exactly how I already work, so I wanted to write ahead of the Technical Walkthrough step rather than after it.
+
+At PriceKeel I run that loop daily: wrote the spec for an AI-driven guardrail engine that recommends discount decisions from a company's own closed-won and closed-lost history, then built the audit trail that lets Finance check the agent's output before it reaches a live deal, the same pattern your posting applies to account distribution, deal intelligence and competitor tracking. At Sensata I owned the data underneath a similar system, a FY2026 Power BI dashboard across 1,200 opportunities and a $627M target, spanning 3 regions and 4 product families, built from account-level data I mapped and cleaned myself.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/clipboard
+
+If 15 minutes works this week, I'd like to hear how the team decides when an agent's output is ready to ship versus when it needs a second look.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
