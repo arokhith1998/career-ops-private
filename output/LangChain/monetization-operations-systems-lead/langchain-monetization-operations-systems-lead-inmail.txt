@@ -1,0 +1,18 @@
+Subject: Metronome and Salesforce tracing deal terms, not just configuring them
+
+Hi {GTM Systems Lead, LangChain},
+
+I do not normally message before applying, but the line in your posting about tracing deal terms from Salesforce into billing for reconciliation is work I already do on the other side of that handoff. At PriceKeel I built the CRM and CPQ from zero and set up the audit trail that lets Finance trace every pricing exception back to evidence, the earlier half of the same pipeline your posting describes for Metronome.
+
+At Sensata I rebuilt a deal-terms-to-margin model covering 1,200 opportunities against a $627M target, recovering $700K plus in two quarters, and raised distributor margins from 53% to 61% through a renewal motion at the same multi-region scale.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/langchain
+
+If you have 15 minutes this week, I would like to hear how the team is splitting the Metronome configuration work from the process ownership side.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
