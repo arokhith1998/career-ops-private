@@ -2,13 +2,16 @@ Subject: Billing Platform roadmap, CoreWeave: the finance review before the invo
 
 Hi {Hiring Manager, Billing Platform},
 
-I don't normally cold-email a hiring manager, but the way this seat sits between Billing engineers, Accounting and Revenue Operations, carrying month-end close and revenue recognition alongside the roadmap, describes a working rhythm I already keep, not a new one I would be building from scratch.
+I don't normally cold-email a hiring manager, but the way this seat sits between Billing engineers, Accounting and Revenue Operations, carrying month-end close alongside the roadmap, is a working rhythm I already keep.
 
-At Sensata I built the FY2026 Bleeders and Leakers Power BI dashboard across 3 regions, 4 product families and 20 product lines, tracking 1,200 pricing opportunities against a $627M target and surfacing $433M in margin gaps for leadership to prioritize. I partnered with senior executives on revenue models and multimillion-dollar customer quotes, the same finance-facing sign-off a billing roadmap needs before a dollar hits an invoice. I also owned a 100+ feature backlog with engineering in Agile across 3 regions, writing requirements myself and cutting time-to-market 20%. At Applied Materials I automate forecasting and reporting with Claude AI agents so the model stays current between reviews.
+At Sensata I built the FY2026 Bleeders and Leakers Power BI dashboard across 3 regions and 20 product lines, tracking 1,200 pricing opportunities against a $627M target.
+I partnered with senior executives on revenue models and multimillion-dollar customer quotes before invoicing.
+I also owned a 100+ feature backlog with engineering in Agile, writing requirements myself and cutting time-to-market 20%.
+At Applied Materials I automate forecasting and reporting with Claude AI agents today.
 
 Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/coreweave
 
-If the team is still scoping this seat, I would like 15 minutes to hear how the new-products launch work and the usage-based rating platform split across the roadmap right now. A pointer elsewhere would help just as much.
+If the team is still scoping this seat, I would like 15 minutes to hear how new-product launches and the usage-based rating platform split across the roadmap right now. A pointer elsewhere would help just as much.
 
 Thank you,
 
