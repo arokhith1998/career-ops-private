@@ -1,0 +1,20 @@
+Subject: Why I build the agent instead of planning it
+
+Hi {Hiring Manager, Agent Product},
+
+Hex turning natural language into working analysis is the same bet I made building SwipeHire alone: no inherited spec, no backlog handed to me, just a user problem and an agent I had to design, scope and ship on Python and the OpenAI API.
+
+At Applied Materials I run that same loop today, designing agentic workflows on Claude to replace the recurring analysis I used to do by hand.
+At Sensata I owned a 100+ feature backlog end to end, but the harder part was the 30+ customer interviews that told me which features were worth building at all.
+Turning that technical work into a story GTM could sell drove $2M+ in first-year revenue off one product line.
+
+Here's the portfolio: https://adhi-product-ai.vercel.app/ref/hex
+
+Open to 15 minutes on how the agent product roadmap is scoped right now? If it's not your desk, a pointer helps just as much.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
