@@ -1,6 +1,6 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 coinbase.com/careers/positions/7572514?gh_jid=7572514	Coinbase	Product Marketing Manager, Prime & Markets	https://www.coinbase.com/careers/positions/7572514?gh_jid=7572514	dropped	DROP:duplicate-tracker-328	2026-12-01	2026-12-02	10	
-linkedin.com/jobs/view/4484887050	KQED	Business Operations Analyst	https://www.linkedin.com/jobs/view/4484887050	queued		2026-10-31	2026-12-02	35	
+linkedin.com/jobs/view/4484887050	KQED	Business Operations Analyst	https://www.linkedin.com/jobs/view/4484887050	built	BUILT	2026-10-31	2026-12-02	36	
 mongodb.com/careers/job?gh_jid=8274029	MongoDB	Staff Product Manager, Atlas Infinite	https://www.mongodb.com/careers/job/?gh_jid=8274029	dropped	DROP:below-3.0	2026-12-01	2026-12-02	7	
 zapply.jobs/l/d/ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b	OpenAI	Product Manager, Healthcare	https://zapply.jobs/l/d/ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b?s=gh-new-grad-jobs-2027	dropped	DROP:below-3.0	2026-12-02	2026-12-02	4	
 jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/application	Kin Insurance	Pricing & Risk Analyst	https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/application?embed=true	dropped	SKIP:hard-wall-sponsorship	2026-12-02	2026-12-02	4	
