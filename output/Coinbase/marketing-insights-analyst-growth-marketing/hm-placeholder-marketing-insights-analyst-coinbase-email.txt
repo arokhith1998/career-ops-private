@@ -1,0 +1,18 @@
+Subject: Finding the imputation and attribution-lag bugs before FP&A sees them
+
+Hi {Hiring Manager, Growth Marketing},
+
+I do not normally reach out before applying, but "finding issues like imputation and attribution lag and shipping quantified fixes" described exactly the kind of debugging I ran on a smaller measurement stack.
+
+At Pixis, Amplitude and Tableau testing across 30+ campaigns surfaced where platform-reported conversions were overstating results, and correcting that view lifted ROAS 40%. At Sensata I built a Power BI dashboard tracking 1,200 budget opportunities against a $627M target across 3 regions and 4 product lines, built specifically to catch the kind of gap one bad number hides. At Plug Power, structured A/B testing across Google, Microsoft, Meta and LinkedIn cut CPA 25% on $100K/month budgets, the same multi-channel mix this role measures.
+
+Here's the portfolio: https://adhi-growth.vercel.app/ref/coinbase
+
+If this req is still open, I would like 15 minutes on where the metrics are least trustworthy today, or a pointer to whoever owns it.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
