@@ -1,27 +1,40 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	Pure Storage	Market Intelligence Strategist	Santa Clara, California	https://zapply.jobs/l/d/greenhouse-purestorage-8394780?s=gh-new-grad-jobs-2027	1796108561	0.17	repo-badge:sponsor		New Grad
-zapply-ng	zapply-ng	Apple	Product Manager, Sales Tooling - Apple Ads	Cupertino	https://zapply.jobs/l/d/apple-200695943?s=gh-new-grad-jobs-2027	1796061761	0.71			New Grad
-zapply-ng	zapply-ng	ABB	Technical Product Manager - GC Outdoor Breakers	Remote, North Carolina, United...	https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054061?s=gh-new-grad-jobs-2027	1796036561	1.00			New Grad
-board:greenhouse	board:greenhouse	MongoDB	Staff Product Manager, Atlas Infinite	United States	https://www.mongodb.com/careers/job/?gh_jid=8274029	2026-11-25	6.5			
-board:ashby	board:ashby	Hex	Product Manager, Agent Product	San Francisco	https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6	2026-11-30	1.5			
-board:ashby	board:ashby	LangChain	Monetization Operations & Systems Lead	San Francisco, CA	https://jobs.ashbyhq.com/langchain/c4575cc8-ed78-47d7-8b53-637402e77d8d	2026-10-15	47.5			
-board:ashby	board:ashby	ElevenLabs	Lead Generation Strategy and Operations	United States	https://jobs.ashbyhq.com/ElevenLabs/65f83bd7-70da-4a31-a364-28fd0f361ea9	2026-10-09	53.5			
-board:greenhouse	board:greenhouse	Brex	Lifecycle Marketing Manager, Retention and Integrated Campaigns	San Francisco, California, United States	https://www.brex.com/careers/8965506002?gh_jid=8965506002	2026-11-30	1.5			
-board:greenhouse	board:greenhouse	Coinbase	Product Marketing Manager, Prime & Markets	Remote - USA	https://www.coinbase.com/careers/positions/7572514?gh_jid=7572514	2026-11-30	1.5			
-linkedin	linkedin	Amazon Web Services (AWS)	Sr Product Manager - Technical	Santa Clara, CA	https://www.linkedin.com/jobs/view/4496565168	2026-12-01	0.46			
-linkedin	linkedin	Cloudflare	Senior Product Manager, Workers AI	San Francisco, CA	https://www.linkedin.com/jobs/view/4494565750	2026-11-30	1.46			
-linkedin	linkedin	Thermo Fisher Scientific	Product Manager, Residual DNA products	Pleasanton, CA	https://www.linkedin.com/jobs/view/4494552613	2026-11-30	1.46			
-linkedin	linkedin	Twitch	Senior Product Manager, Commerce	San Francisco, CA	https://www.linkedin.com/jobs/view/4448702251	2026-11-30	1.46			
-linkedin	linkedin	Hex	Product Manager, Agent Product	San Francisco, CA	https://www.linkedin.com/jobs/view/4496522826	2026-11-30	1.46			
-linkedin	linkedin	CoreWeave	Senior Product Manager, W&B Models	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4461812590	2026-11-30	1.46			
-linkedin	linkedin	Salesforce	Senior Product Manager, Emerging Technology	San Francisco, CA	https://www.linkedin.com/jobs/view/4490083404	2026-11-30	1.46			
-linkedin	linkedin	Rubrik	Sr. Manager, Strategic Marketing	Palo Alto, CA	https://www.linkedin.com/jobs/view/4496547830	2026-12-01	0.46			
-linkedin	linkedin	BlackLine	Senior Product Marketing Manager	Pleasanton, CA	https://www.linkedin.com/jobs/view/4494583463	2026-11-30	1.46			
-linkedin	linkedin	Onward Search	Founding Product Marketing Manager (SaaS) - San Francisco [84817]	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4494562859	2026-11-30	1.46			
-linkedin	linkedin	NiCE	Senior Field Marketing Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4487411787	2026-12-01	0.46			
-linkedin	linkedin	Eve	Senior Manager, Pricing and Packaging	San Francisco, CA	https://www.linkedin.com/jobs/view/4496528416	2026-11-30	1.46			
-linkedin	linkedin	Bennet and Bernard Custom Homes	Chief of Staff / Founder’s Office	Panaji, Goa, India	https://www.linkedin.com/jobs/view/4494828007	2026-12-01	0.46			
-linkedin	linkedin	Bennet and Bernard Custom Homes	Founder’s Office – Strategy & Business Growth (Maritime & Offshore | 5–10 Yrs)	Panaji, Goa, India	https://www.linkedin.com/jobs/view/4494541107	2026-11-30	1.46			
-linkedin	linkedin	Magma Consultancy	Chief of Staff – Founder's Office | International Business Development & Sales	India	https://www.linkedin.com/jobs/view/4494837186	2026-12-01	0.46			
-linkedin	linkedin	Rupeek	Manager CEO's office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4496263736	2026-12-01	0.46			
-linkedin	linkedin	VRT Management Group, LLC.	Junior Chief of Staff	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4494834217	2026-12-01	0.46			
+zapply-ng	zapply-ng	Apple	Product Manager, Retail Technology, AppleCare	Cupertino	https://zapply.jobs/l/d/apple-200697408?s=gh-new-grad-jobs-2027	1796184632	0.08			New Grad
+simplify	simplify	Kin Insurance	Pricing & Risk Analyst	Remote in USA	https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22/application?embed=true	1796166885	0.29			AI/ML/Data
+zapply-ng	zapply-ng	OpenAI	Product Manager, Healthcare	San Francisco	https://zapply.jobs/l/d/ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b?s=gh-new-grad-jobs-2027	1796152232	0.46	repo-badge:sponsor		New Grad
+zapply-ng	zapply-ng	Adobe	Product Manager, Channel Partners	San Jose	https://zapply.jobs/l/d/workday-adobe-external-experienced-R173650?s=gh-new-grad-jobs-2027	1796105432	1.00			New Grad
+board:greenhouse	board:greenhouse	Navan	Strategy & Operations Manager, Global Operations & Service	Remote (USA)	https://navan.com/careers/openings?gh_jid=8301939	2026-12-01	1.3			
+board:ashby	board:ashby	IncidentIO	Field Marketing Manager	San Francisco	https://jobs.ashbyhq.com/incident/454b3476-a613-4041-8c84-0b87feb08522	2026-12-01	1.3			
+board:greenhouse	board:greenhouse	Fivetran	Competitive Intelligence Specialist	Remote, California, United States, AMER	https://www.fivetran.com/careers/job?gh_jid=8220869003	2026-12-01	1.3			
+board:greenhouse	board:greenhouse	MongoDB	Staff Product Manager, Atlas Infinite	United States	https://www.mongodb.com/careers/job/?gh_jid=8274029	2026-11-25	7.3			
+board:greenhouse	board:greenhouse	Brex	Senior Product Manager, Travel	San Francisco, California, United States	https://www.brex.com/careers/8967970002?gh_jid=8967970002	2026-12-02	0.3			
+board:greenhouse	board:greenhouse	Coinbase	Marketing Insights Analyst, Growth Marketing	Remote - USA	https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913	2026-12-01	1.3			
+board:greenhouse	board:greenhouse	Coinbase	Product Marketing Manager, Prime & Markets	Remote - USA	https://www.coinbase.com/careers/positions/7572514?gh_jid=7572514	2026-11-30	2.3			
+board:greenhouse	board:greenhouse	Upstart	Senior Lifecycle Marketing Manager, Activation	United States | Remote	https://careers.upstart.com/jobs?gh_jid=8433725	2026-12-01	1.3			
+linkedin	linkedin	Vaia	Chief of Staff to the Founder	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4496263540	2026-12-01	1.26			
+linkedin	linkedin	Foyr	Chief of Staff / Program Manager / EA	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4496299881	2026-12-01	1.26			
+linkedin	linkedin	Identize	Company Secretary (Founder's Office)	Ahmedabad, Gujarat, India	https://www.linkedin.com/jobs/view/4497279530	2026-12-02	0.26			
+linkedin	linkedin	Collegedunia	Entrepreneur In Residence (Graduate From Abroad)	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4494842314	2026-12-01	1.26			
+linkedin	linkedin	Collegedunia	Entrepreneur In Residence	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4495129272	2026-12-02	0.26			
+linkedin	linkedin	Mintive	Founding Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497221098	2026-12-01	1.26			
+linkedin	linkedin	Mintive	Founding Product Marketing Manager	San Mateo, CA	https://www.linkedin.com/jobs/view/4497217331	2026-12-01	1.26			
+linkedin	linkedin	Stripe	Product Marketing Manager, Subscriptions	United States	https://www.linkedin.com/jobs/view/4484488869	2026-12-02	0.26			
+linkedin	linkedin	Martin	Product Marketing Manager	United States	https://www.linkedin.com/jobs/view/4497260162	2026-12-02	0.26			
+linkedin	linkedin	Intuit	Group Product Manager - TurboTax Embedded Experiences & Monetization	Mountain View, CA	https://www.linkedin.com/jobs/view/4497034454	2026-12-01	1.26			
+linkedin	linkedin	Applied Materials	Senior Product Manager, Applied Global Services	Santa Clara, CA	https://www.linkedin.com/jobs/view/4495143613	2026-12-02	0.26			
+linkedin	linkedin	ELLKAY	Pricing Manager	United States	https://www.linkedin.com/jobs/view/4492161987	2026-12-01	1.26			
+linkedin	linkedin	Sumaria Systems, LLC	Pricing Manager	United States	https://www.linkedin.com/jobs/view/4494887409	2026-12-01	1.26			
+linkedin	linkedin	Microsoft	Senior Product Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4496769259	2026-12-01	1.26			
+linkedin	linkedin	KQED	Business Operations Analyst	San Francisco, CA	https://www.linkedin.com/jobs/view/4484887050	2026-12-01	1.26			
+linkedin	linkedin	Tanium	Senior Sales Operations Manager	Walnut Creek, CA	https://www.linkedin.com/jobs/view/4497272753	2026-12-02	0.26			
+linkedin	linkedin	NVIDIA	Senior Product Manager, Internal AI and Employee Productivity	Santa Clara, CA	https://www.linkedin.com/jobs/view/4496609341	2026-12-01	1.26			
+linkedin	linkedin	General Motors	Staff Product Manager, AV Ecosystem	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4496772908	2026-12-01	1.26			
+linkedin	linkedin	Flexport	Senior Product Manager, Ops Tech	Berkeley, CA	https://www.linkedin.com/jobs/view/4496679598	2026-12-02	0.26			
+linkedin	linkedin	Charta Health	Senior Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4449856574	2026-12-01	1.26			
+linkedin	linkedin	Workday	Senior Product Manager, Platform Infrastructure and Data - Pipedream	San Francisco, CA	https://www.linkedin.com/jobs/view/4494894597	2026-12-01	1.26			
+linkedin	linkedin	CoreWeave	Staff Product Manager - Containers & Kubernetes	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4461813564	2026-12-01	1.26			
+linkedin	linkedin	Google DeepMind	Product Manager, New Verticals, DeepMind	Mountain View, CA	https://www.linkedin.com/jobs/view/4496614409	2026-12-01	1.26			
+websearch-agent	websearch-agent	Hevo	Chief of Staff, Founder's Office	Bengaluru, India	https://www.iimjobs.com/j/hevo-chief-of-staff-founders-office-1644167					
+websearch-agent	websearch-agent	Robokidz Eduventures	Chief of Staff, Founder's Office	Pune, India	https://www.iimjobs.com/j/robokidz-eduventures-chief-of-staff-founder039s-office-1740507					
+websearch-agent	websearch-agent	unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe					
+websearch-agent	websearch-agent	Icertis	Go to Market Intelligence Manager	Remote, US	https://www.builtinsf.com/job/go-market-intelligence-manager/9725288					
