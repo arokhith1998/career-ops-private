@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ELLKAY Pricing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0d5c8c; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 28pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0d5c8c; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d6e8f3 100%); }
+  .cover h1 { font-size: 26pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0d5c8c; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #0d5c8c; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0d5c8c; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #e8f1f8; border-left: 3pt solid #0d5c8c; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0d5c8c; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0d5c8c; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #e8f1f8; border-left: 4pt solid #0d5c8c; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0d5c8c; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d5c8c; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #0d5c8c; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d5c8c; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0d5c8c; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0d5c8c; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d6e8f3 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.8in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0d5c8c; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the ELLKAY Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | ELLKAY Pricing Manager</div>
+  <h1>ELLKAY is moving an existing price list to value-based, SKU-driven pricing without stalling deals. I have already redesigned an existing pricing structure at this scale, not just built one from a blank page.</h1>
+  <div class="sub">SKU and packaging design, discount governance, price-book ownership, CPQ pricing rules, deal desk authority, and an AI agent that takes the first pass on recurring pricing review.</div>
+  <div class="tags">
+    <div class="tag"><strong>Bleeders &amp; Leakers</strong>: redesigned an existing distributor-pricing structure, not a from-scratch build</div>
+    <div class="tag"><strong>$700K+</strong> in margin recovered in 2 quarters</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margin lift through repricing</div>
+    <div class="tag"><strong>$627M</strong> pipeline, 1,200 opportunities scored by win rate and discount variance</div>
+    <div class="tag"><strong>PriceKeel</strong>: a guardrail engine that writes CPQ pricing rules and Finance's audit trail</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/ellkay</div>
+  </div>
+  <div class="brand">ELLKAY PRICING MANAGER</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Shifting a multi-segment portfolio to value-based, SKU-driven pricing is not a modeling exercise. It is a <span class="accent">redesign problem: get the SKU catalog, discount matrix or CPQ rules wrong and Sales stalls on every deal that touches them.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What a legacy-to-SKU transition runs into</h4>
+      <div class="line">An existing price list has years of exceptions baked in, so a fresh SKU catalog and discount matrix has to be built against real deal history, not designed in a vacuum.</div>
+      <div class="line">Without clear approval thresholds and escalation paths, every non-standard quote becomes a meeting, which slows the sales motion the new price book was meant to speed up.</div>
+      <div class="line">A price book only works as a controlled document if Finance, Product and Sales all trust the same version, the same margin number and the same change history.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already redesigned and run</h4>
+      <div class="line">At <b>Sensata</b>, Bleeders and Leakers was exactly this: an existing distributor-pricing structure, redesigned through win/loss review and documented willingness to pay, recovering $700K+ in 2 quarters and lifting margins 53% to 61%.</div>
+      <div class="line">At <b>PriceKeel</b>, I designed the guardrail engine that turns a discount exception into an explainable rule, then wrote the pricing rules that feed it into CPQ and the audit trail that keeps it Finance-ready.</div>
+      <div class="line">At <b>Applied Materials</b> now, AI agents built on Claude take the first pass on repetitive pricing analysis, the same discipline a recurring price-review cadence needs to catch leakage before it hits margin.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">This req asks for SKU and packaging design, discount governance, a price book as a controlled document, CPQ pricing rules, and deal-desk authority on non-standard pricing. That is the Bleeders and Leakers redesign, paired with the guardrail engine built for CPQ, run again for ELLKAY.</div>
+  </div>
+  <div class="brand">ELLKAY PRICING MANAGER</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Pricing Manager opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Conduct pricing research, win/loss analysis... design SKU and discount structures... own the official price book as a controlled document."</div></div>
+      <div class="quote"><div class="q">"Define pricing rules and structures for the CPQ system... serve as a major contributor to the deal desk, acting as a pricing authority for non-standard pricing."</div></div>
+      <div class="quote"><div class="q">"Run a recurring price review cadence... audit signed deals against policy to catch discount leakage, missing SKUs, and quoting errors."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Bleeders and Leakers at Sensata:</b> win/loss-driven redesign of an existing distributor-pricing structure, 1,200 opportunities audited against a $627M target, $433M in margin gaps surfaced against policy.</div></div>
+      <div class="proof"><div class="p"><b>BU-wide price-increase model:</b> flagged line items where repricing could lift profitability over 50%, the same discount-leakage and quoting-error audit this req asks for on a recurring cadence.</div></div>
+      <div class="proof"><div class="p"><b>PriceKeel's guardrail engine:</b> an explainable rule set that writes the pricing logic behind CPQ and the audit trail Finance signs off on, the price-book governance and deal-desk authority this req is asking to build.</div></div>
+      <div class="proof"><div class="p"><b>Claude AI agents at Applied Materials:</b> first-pass automation on repetitive pricing analysis today, the habit that keeps a price review cadence from slipping to a quarterly scramble.</div></div>
+    </div>
+  </div>
+  <div class="brand">ELLKAY PRICING MANAGER</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>Bleeders and Leakers: <span class="accent">a redesign of an existing pricing structure, not a from-scratch build.</span></h2>
+  <div class="lede">Built as a BU-wide Power BI system covering 1,200 pricing opportunities against a $627M target across 3 regions, 4 product families and 20 product lines, scored by win rate, avg $/win and discount variance by salesperson and product line, exactly the audit-signed-deals-against-policy view this req asks for on a recurring price review cadence.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin Gaps Surfaced</div>
+      <div class="desc">Ranked every pricing risk into one view instead of auditing deals one at a time.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin Recovered in 2 Quarters</div>
+      <div class="desc">Closed by redesigning discount terms against documented competitive gaps and willingness to pay.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Distributor Margin Lift</div>
+      <div class="desc">A repricing program run through channel partners, the SKU-and-price-floor half of the same redesign.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The same seat owned GTM and packaging for a new sensing product line, driving $2M+ in first-year revenue on pricing and packaging decisions set from scratch. The thread running through both: redesigning what already exists and building what does not yet, on the same price book.</div>
+  <div class="brand">ELLKAY PRICING MANAGER</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month owning ELLKAY's pricing discipline looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Audit the current price list against signed deals</div>
+      <div class="body">Sit with Product, Sales and Finance to map today's SKU catalog, discount bands and realized-versus-list variance by segment, the same first move behind the Bleeders and Leakers audit at Sensata.</div>
+      <div class="why"><strong>Why first:</strong> a value-based SKU catalog is only as good as the deal data it is redesigned against.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Draft the discount matrix and price book</div>
+      <div class="body">Set approval thresholds and escalation paths for non-standard pricing, and stand up the price book as a controlled document with version history, the guardrail-engine logic already built once at PriceKeel.</div>
+      <div class="why"><strong>Why now:</strong> building the matrix against real deal history, not in a vacuum, is what made the 53% to 61% distributor gain hold at Sensata.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Define CPQ pricing rules and start the review cadence</div>
+      <div class="body">Write the pricing rules and structures for the CPQ system with Business Applications, and launch the recurring price review cadence that audits signed deals for discount leakage and missing SKUs.</div>
+      <div class="why"><strong>Why this fast:</strong> the same habit that keeps Claude agents running recurring pricing analysis at Applied Materials today.</div>
+    </div>
+  </div>
+  <div class="brand">ELLKAY PRICING MANAGER</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to redesign an existing price list into value-based, SKU-driven pricing without slowing deals down. I have already run that redesign at scale, and built the governance layer that keeps it Finance-ready after.</h2>
+  <div class="body">
+    <p>The core proof is Sensata: <strong>$700K+ recovered in 2 quarters</strong> and a <strong>53% to 61% distributor margin lift</strong>, both decided through a $627M-opportunity audit scored by win rate and discount variance, exactly the redesign-of-an-existing-strategy experience this req asks for.</p>
+    <p>What is harder to find is someone who has also built the governance layer around that redesign: at <strong>PriceKeel</strong> I wrote the pricing rules that feed CPQ and the audit trail Finance signs off on, and at <strong>Applied Materials</strong> I run Claude AI agents on the first pass of recurring pricing analysis every day, the exact pairing a price book, a CPQ build, and a deal desk all depend on.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/ellkay</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">ELLKAY PRICING MANAGER</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
