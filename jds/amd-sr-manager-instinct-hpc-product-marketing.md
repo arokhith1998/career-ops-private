@@ -1,0 +1,42 @@
+# Sr. Manager, Instinct HPC Product Marketing — AMD
+
+- **URL:** https://www.linkedin.com/jobs/view/4495427704
+- **Req/Posting ID:** LinkedIn job id 4495427704
+- **Posted:** not stated as absolute date (relative timestamp at fetch time)
+- **Location(s):** Santa Clara, CA
+- **Comp band (stated):** $188,000.00/yr - $282,000.00/yr
+- **Track:** us | **Visa gate:** required
+- **Source:** LinkedIn jobs/view page, extracted via headless browser (browser-extract.mjs) after WebFetch was refused/rate-limited (HTTP 429) or returned a login-wall/bot-challenge render. Raw DOM text captured, not AI-summarized.
+
+## Full JD text (verbatim, from LinkedIn job-view page)
+
+AMD provided pay range
+
+This range is provided by AMD. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more.
+
+Base pay range
+
+$188,000.00/yr - $282,000.00/yr
+
+ADVANCE YOUR CAREER. ADVANCE THE WORLD. At AMD, we believe technology has the power to solve the world’s most important challenges. From advancing healthcare and scientific discovery to powering AI and the technologies people rely on every day, innovation at AMD is shaping the future. Whether you’re designing next-gen processors, enabling AI breakthroughs, or bringing leading edge products to market, every role at AMD contributes to something bigger — technology that moves the world forward. Join us and, together, we’ll advance your career. THE ROLEThe Sr. Manager, Instinct HPC Product Marketing is a key member of the Datacenter Product Marketing Team. In this role, you will oversee the design, development, and communication of HPC (high-performance computing) marketing strategies and campaigns that are executed to establish AMD Instinct product leadership in the HPC space. You will develop positioning, launch plans, and marketing programs that drive awareness, demand, and adoption across scientific computing, industrial simulation, AI for Science, and sovereign HPC deployments. You will work with product management, engineering, software, sales, and corporate marketing to connect product capabilities to customer needs. In partnership with EPYC CPU, ROCm™, and segment marketing teams and business development, you will communicate the value of AMD Instinct HPC products and the broader AMD portfolio to customers and ecosystem partners. THE PERSONThe ideal candidate will have extensive experience in marketing HPC and datacenter products, and strong leadership skills to motivate and engage a team of product marketing, product management, technologists, and corporate marketing professionals in a matrixed environment to achieve outstanding business results. We are seeking an experienced technology marketer who understands the HPC market and can translate complex GPU, software, and system capabilities into clear customer value. Key Skills:Driving content and activation strategies for Instinct HPC-based campaigns and product launches across the Datacenter product organizations and teams including the execution of the campaigns within corporate marketing. Developing AMD’s HPC industry and AMD-driven event priorities, coordinating with corporate events teams for top tier HPC events. Exceptional communication skills to address multiple internal and external stakeholders. Ability to lead outside creative agencies, contractor, consultants to develop content and activation initiatives. KEY RESPONSIBILITIESDevelop and execute comprehensive marketing strategies for Instinct HPC products, driving market awareness, demand generation, and product adoption. Partner with product management, engineering, and sales to define the HPC value proposition for Instinct GPUs and translate technical features into clear and concise customer messaging. Create compelling marketing collateral, including white papers, case studies, presentations, and website content, that showcase the benefits of Instinct for HPC workloads. Manage and execute marketing campaigns across various channels, including digital marketing, analyst relations, industry events, and public relations. Track and analyze marketing campaign performance, measure ROI, and identify opportunities for optimization. Collaborate with industry partners to build a robust HPC ecosystem around Instinct GPUs. Stay abreast of the latest HPC trends and market dynamics to ensure marketing strategies are aligned with industry needs. Represent AMD at industry conferences, events, and trade shows to promote Instinct HPC solutionsKEY RESPONSIBILITIESDevelop and execute comprehensive marketing strategies for Instinct HPC products, driving market awareness, demand generation, and product adoption. Partner with product management, engineering, and sales to define the HPC value proposition for Instinct GPUs and translate technical features into clear and concise customer messaging. Create compelling marketing collateral, including white papers, case studies, presentations, and website content, that showcase the benefits of Instinct for HPC workloads. Manage and execute marketing campaigns across various channels, including digital marketing, analyst relations, industry events, and public relations. Track and analyze marketing campaign performance, measure ROI, and identify opportunities for optimization. Collaborate with industry partners to build a robust HPC ecosystem around Instinct GPUs. Stay abreast of the latest HPC trends and market dynamics to ensure marketing strategies are aligned with industry needs. Represent AMD at industry conferences, events, and trade shows to promote Instinct HPC solutionsPREFERRED EXPERIENCEMultiple years of experience in B2B marketing, preferably within the HPC, data center infrastructure or technology industry. Proven track record of developing and executing successful marketing campaigns for complex technology products. Strong understanding of HPC (high performance computing) and its applications across various industries. Knowledge of scientific workloads, industrial simulations, and converged HPC and AI workloads. Experience with OEMs, HPC system providers, ISVs, research institutions, or national labs. Ability to interpret application benchmarks and develop accurate competitive positioning. Excellent communication and presentation skills, with the ability to tailor messaging to diverse audiences. Experience in product marketing, content marketing, and digital marketing is a plus. Strong analytical skills and the ability to measure marketing ROIExperience leading matrixed teams and agencies; people management is a plus. Passion for AMD products and a desire to be part of a team that is shaping the future of computing. Bachelor’s degree in marketing, business administration, engineering, or a related field. Familiarity with ROCm or comparable GPU software platforms and application enablement. EDUCATIONBachelor's degree in Marketing, Business, Engineering, Computer Science, or a related field. MBA or a relevant advanced technical degree preferred. This role is not eligible for visa sponsorship. Benefits offered are described: AMD benefits at a glance. AMD does not accept unsolicited resumes from headhunters, recruitment agencies, or fee-based recruitment services. AMD and its subsidiaries are equal opportunity, inclusive employers and will consider all applicants without regard to age, ancestry, color, marital status, medical condition, mental or physical disability, national origin, race, religion, political and/or third-party affiliation, sex, pregnancy, sexual orientation, gender identity, military or veteran status, or any other characteristic protected by law. We encourage applications from all qualified candidates and will accommodate applicants’ needs under the respective laws throughout all stages of the recruitment and selection process. AMD may use Artificial Intelligence to help screen, assess or select applicants for this position. AMD’s “Responsible AI Policy” is available here. This posting is for an existing vacancy.
+
+Show more
+
+Show less
+
+## Posting criteria (LinkedIn sidebar, verbatim)
+
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Semiconductor Manufacturing
+
+## Work authorization / sponsorship / citizenship / clearance / degree / grad-year sentences (verbatim)
+
+> Bachelor’s degree in marketing, business administration, engineering, or a related field.
+
+> EDUCATIONBachelor's degree in Marketing, Business, Engineering, Computer Science, or a related field.
+
+> This role is not eligible for visa sponsorship.
