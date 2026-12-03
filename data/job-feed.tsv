@@ -1,30 +1,43 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	MongoDB	Product Manager, Tax and Treasury Systems	United States	https://zapply.jobs/l/d/greenhouse-mongodb-8395643?s=gh-new-grad-jobs-2027	1796195064	0.17	repo-badge:sponsor		New Grad
-zapply-ng	zapply-ng	Palo Alto Networks	IT Product Manager		https://zapply.jobs/l/d/workday-paloaltonetworks-panwexternalcareers-JR-018859?s=gh-new-grad-jobs-2027	1796123064	1.00			New Grad
-zapply-ng	zapply-ng	Google	Program Manager, Strategy and Operations, Core	United States	https://zapply.jobs/l/d/google-114643690823000774?s=gh-new-grad-jobs-2027					New Grad
-board:greenhouse	board:greenhouse	Navan	Strategy & Operations Manager, Global Operations & Service	Remote (USA)	https://navan.com/careers/openings?gh_jid=8301939	2026-12-01	1.5			
-board:greenhouse	board:greenhouse	MongoDB	Product Manager, Tax and Treasury Systems	United States	https://www.mongodb.com/careers/job/?gh_jid=8395643	2026-12-02	0.5			
-board:greenhouse	board:greenhouse	Brex	Senior Product Manager, Travel	San Francisco, California, United States	https://www.brex.com/careers/8967970002?gh_jid=8967970002	2026-12-02	0.5			
-board:greenhouse	board:greenhouse	Coinbase	Marketing Insights Analyst, Growth Marketing	Remote - USA	https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913	2026-12-01	1.5			
-board:greenhouse	board:greenhouse	Upstart	Senior Lifecycle Marketing Manager, Activation	United States | Remote	https://careers.upstart.com/jobs?gh_jid=8433725	2026-12-01	1.5			
-linkedin	linkedin	CoreWeave	Market Intelligence Lead	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4494899105	2026-12-01	1.46			
-linkedin	linkedin	Meta	Competitive Intelligence Lead	Menlo Park, CA	https://www.linkedin.com/jobs/view/4424841219	2026-12-01	1.46			
-linkedin	linkedin	Gilead Sciences	Senior Manager, Market Research - Liver	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4487854511	2026-12-02	0.46			
-linkedin	linkedin	Anthropic	Product Marketing Manager, Knowledge Work - Enterprise	San Francisco, CA	https://www.linkedin.com/jobs/view/4487958544	2026-12-01	1.46			
-linkedin	linkedin	Nebius	Product Marketing Manager - Token Factory	United States	https://www.linkedin.com/jobs/view/4454698600	2026-12-01	1.46			
-linkedin	linkedin	Center Stage	Senior Growth Marketing Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4496670797	2026-12-01	1.46			
-linkedin	linkedin	Pomelo Care	Patient Growth Marketing Manager	United States	https://www.linkedin.com/jobs/view/4492079232	2026-12-01	1.46			
-linkedin	linkedin	SpaceX	Deal Desk Analyst - Americas	Palo Alto, CA	https://www.linkedin.com/jobs/view/4497224198	2026-12-01	1.46			
-linkedin	linkedin	Vaia	Chief of Staff to the Founder	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4496263540	2026-12-01	1.46			
-linkedin	linkedin	Golden Home Access	Chief of Staff to the Founders | Strategy, Operations & AI	India	https://www.linkedin.com/jobs/view/4497602065	2026-12-02	0.46			
-linkedin	linkedin	Charles Schwab India	Chief of Staff, Office of CIO	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4496727591	2026-12-01	1.46			
-linkedin	linkedin	Kraftshala	Strategic Initiatives (Founder's Office)	Greater Delhi Area	https://www.linkedin.com/jobs/view/4497279756	2026-12-02	0.46			
-linkedin	linkedin	YMCA of the USA	Chief of Staff	Tiruchendur, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4482564465	2026-12-02	0.46			
-linkedin	linkedin	Third Shift	Chief of Staff, Founder's Office	India	https://www.linkedin.com/jobs/view/4497287831	2026-12-02	0.46			
-linkedin	linkedin	Erekrut... Recruitment Made Easy	Chief of Staff	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4497614364	2026-12-02	0.46			
-linkedin	linkedin	Impact Water Co	Founder's office	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4494875932	2026-12-01	1.46			
-linkedin	linkedin	Heads Up For Tails	Founder's Office	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4497299865	2026-12-02	0.46			
-linkedin	linkedin	Abvise	Founder's office	Agra, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4495170927	2026-12-02	0.46			
-linkedin	linkedin	Abvise	Founder’s office	Agra, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4495167577	2026-12-02	0.46			
-websearch-agent	websearch-agent	Gushwork	Founder's Office (New Products)	Bengaluru, India	https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4					
-websearch-agent	websearch-agent	Hightouch	Deal Desk Lead	San Francisco, CA / Remote	https://www.builtinsf.com/job/deal-desk/10489102					
+zapply-ng	zapply-ng	Cisco	Product Manager	San Francisco California US	https://zapply.jobs/l/d/workday-cisco-cisco-careers-2028004?s=gh-new-grad-jobs-2027	1796275376	0.03			New Grad
+zapply-ng	zapply-ng	OpenAI	Product Manager, Ads Format	San Francisco	https://zapply.jobs/l/d/ashby-openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4?s=gh-new-grad-jobs-2027	1796238596	0.46	repo-badge:sponsor		New Grad
+zapply-ng	zapply-ng	MongoDB	Product Manager, Tax and Treasury Systems	United States	https://zapply.jobs/l/d/greenhouse-mongodb-8395643?s=gh-new-grad-jobs-2027	1796195396	0.96	repo-badge:sponsor		New Grad
+simplify	simplify	Sysmex	Market Research Contractor - Temp	United States	https://careers-sysmex.icims.com/jobs/5073/job?mobile=true&needsRedirect=false	1796169600	1.26			AI/ML/Data
+board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	1.3			
+board:greenhouse	board:greenhouse	Navan	Staff Product Manager, Navan Events	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8431096	2026-12-02	1.3			
+board:ashby	board:ashby	Sentry	Senior Product Marketing Manager, AI Ecosystem	San Francisco, California	https://jobs.ashbyhq.com/sentry/939a4f1c-7ba0-4746-880e-a012fb59afb3	2026-12-02	1.3			
+linkedin	linkedin	Crewlia	Chief of Staff (Remote)	India	https://www.linkedin.com/jobs/view/4498120050	2026-12-03	0.26			
+linkedin	linkedin	Troovy	Founder's Office	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4496251583	2026-12-03	0.26			
+linkedin	linkedin	CleanStart	Business Associate, Founder's Office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4497651144	2026-12-02	1.26			
+linkedin	linkedin	Airbnb	Product Manager, Social Features	San Francisco, CA	https://www.linkedin.com/jobs/view/4481775090	2026-12-02	1.26			
+linkedin	linkedin	DoorDash	Associate Manager, Product Strategy and Operations	San Francisco, CA	https://www.linkedin.com/jobs/view/4478918593	2026-12-02	1.26			
+linkedin	linkedin	Conduit	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4496982878	2026-12-03	0.26			
+linkedin	linkedin	Bobyard	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497861309	2026-12-02	1.26			
+linkedin	linkedin	C3 AI	Product Marketing Manager/Senior Product Marketing Manager - C3 Code	Redwood City, CA	https://www.linkedin.com/jobs/view/4495439525	2026-12-03	0.26			
+linkedin	linkedin	Grok Build	Solutions Strategy & Operations Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4481276783	2026-12-02	1.26			
+linkedin	linkedin	Rippling	Senior Customer Revenue Strategy & Operations Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4489950023	2026-12-02	1.26			
+linkedin	linkedin	Applied Materials	Senior Product Manager, Applied Global Services	Santa Clara, CA	https://www.linkedin.com/jobs/view/4495432819	2026-12-03	0.26			
+linkedin	linkedin	TEK NINJAS	Senior Deal Desk Manager/ Senior Manager – Sales Operations	Palo Alto, CA	https://www.linkedin.com/jobs/view/4497819435	2026-12-02	1.26			
+linkedin	linkedin	MKS Inc.	Senior Manager, Product Marketing	United States	https://www.linkedin.com/jobs/view/4488635269	2026-12-02	1.26			
+linkedin	linkedin	SpaceX Super Intelligence	Solutions Strategy & Operations Manager, Forward Deployed Engineering	Palo Alto, CA	https://www.linkedin.com/jobs/view/4497685917	2026-12-02	1.26			
+linkedin	linkedin	Rippling	Senior Revenue Strategy Analyst	San Francisco, CA	https://www.linkedin.com/jobs/view/4497636360	2026-12-02	1.26			
+linkedin	linkedin	Rippling	Revenue Strategy & Operations Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4481555554	2026-12-02	1.26			
+linkedin	linkedin	Visa	Financial Analyst - Global Revenue Operations	Foster City, CA	https://www.linkedin.com/jobs/view/4490394320	2026-12-02	1.26			
+linkedin	linkedin	Coram AI	Senior Strategy & Operations Manager	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4472768775	2026-12-02	1.26			
+linkedin	linkedin	SpaceX Super Intelligence	Marketing Strategy & Operations Lead	San Francisco, CA	https://www.linkedin.com/jobs/view/4498106169	2026-12-03	0.26			
+linkedin	linkedin	Workday	Product Manager, Integration Products	Pleasanton, CA	https://www.linkedin.com/jobs/view/4495430414	2026-12-03	0.26			
+linkedin	linkedin	LinkedIn	Senior Product Manager, Marketplace Integrity - Trust	Mountain View, CA	https://www.linkedin.com/jobs/view/4489488549	2026-12-02	1.26			
+linkedin	linkedin	C3 AI	Senior Product Manager - C3 Code	Redwood City, CA	https://www.linkedin.com/jobs/view/4495447296	2026-12-03	0.26			
+linkedin	linkedin	Google	Senior Product Manager, BigQuery Storage	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4496908760	2026-12-02	1.26			
+linkedin	linkedin	Plaid	Product Manager - Account Verification	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4489624870	2026-12-02	1.26			
+linkedin	linkedin	Google DeepMind	Product Manager, Agentic Capability, DeepMind	Mountain View, CA	https://www.linkedin.com/jobs/view/4488379807	2026-12-02	1.26			
+linkedin	linkedin	Crux AI	Senior Product Manager - Compute	Palo Alto, CA	https://www.linkedin.com/jobs/view/4496984603	2026-12-02	1.26			
+linkedin	linkedin	Google	Product Manager II, Ads Transparency and Consumer Experiences	Mountain View, CA	https://www.linkedin.com/jobs/view/4495183284	2026-12-02	1.26			
+linkedin	linkedin	Twitch	Senior Manager, GTM Strategy & Operations	San Francisco, CA	https://www.linkedin.com/jobs/view/4496969696	2026-12-02	1.26			
+websearch-agent	websearch-agent	Weekday client	Chief of Staff, Office of CEO	Hyderabad, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F					
+websearch-agent	websearch-agent	Elevation Capital portfolio co	Chief of Staff	Bengaluru, India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893					
+websearch-agent	websearch-agent	Michael Page client	CEO's Office: Strategy Manager	Delhi, India	https://www.michaelpage.co.in/job-detail/ceos-office-strategy-manager-delhi/ref/jn-082026-7076458					
+websearch-agent	websearch-agent	Michael Page client	CEO's Office	India	https://www.michaelpage.co.in/job-detail/ceos-office/ref/jn-062026-7051534					
+websearch-agent	websearch-agent	Chtrbox	Chief of Staff	India	https://www.iimjobs.com/j/chtrbox-chief-of-staff-1716494					
+websearch-agent	websearch-agent	Supersourcing client	Chief of Staff - Strategy	Delhi NCR, India	https://www.iimjobs.com/j/chief-of-staff-strategy-1737322					
+websearch-agent	websearch-agent	Tiberius	RevOps Manager	Remote (US)	https://jobs.lever.co/tiberius/1a9a602d-da9c-4779-a040-c18fdfb19348					
