@@ -1,25 +1,31 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	OpenAI	Product Manager, Ads Format	San Francisco	https://zapply.jobs/l/d/ashby-openai-00fdad34-20a7-4e8c-9471-afba29ebcbc4?s=gh-new-grad-jobs-2027	1796238489	0.67	repo-badge:sponsor		New Grad
-zapply-ng	zapply-ng	Cisco	Product Manager	San Francisco California US	https://zapply.jobs/l/d/workday-cisco-cisco-careers-2028004?s=gh-new-grad-jobs-2027	1796209689	1.00			New Grad
-board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	1.5			
-board:ashby	board:ashby	Sentry	Senior Product Marketing Manager, AI Ecosystem	San Francisco, California	https://jobs.ashbyhq.com/sentry/939a4f1c-7ba0-4746-880e-a012fb59afb3	2026-12-02	1.5			
-linkedin	linkedin	Mintive	Founding Product Marketing Manager	San Mateo, CA	https://www.linkedin.com/jobs/view/4497680614	2026-12-02	1.46			
-linkedin	linkedin	Mintive	Founding Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497687242	2026-12-02	1.46			
-linkedin	linkedin	Sony Interactive Entertainment	Sr. Analyst, Platform Business Strategy	San Mateo, CA	https://www.linkedin.com/jobs/view/4495433690	2026-12-02	1.46			
-linkedin	linkedin	Illumio	Sr. Product Marketing Manager	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4496941462	2026-12-02	1.46			
-linkedin	linkedin	Google	Program Manager, Data Center Real Estate Market Intelligence	San Francisco, CA	https://www.linkedin.com/jobs/view/4496918497	2026-12-02	1.46			
-linkedin	linkedin	Franklin Fitch	Senior Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497643098	2026-12-02	1.46			
-linkedin	linkedin	AMD	Sr. Manager, Instinct HPC Product Marketing	Santa Clara, CA	https://www.linkedin.com/jobs/view/4495427704	2026-12-02	1.46			
-linkedin	linkedin	Visa	Financial Analyst - Global Revenue Operations	Foster City, CA	https://www.linkedin.com/jobs/view/4490394320	2026-12-02	1.46			
-linkedin	linkedin	Open Systems Technologies	Pricing Lead	Redwood City, CA	https://www.linkedin.com/jobs/view/4497652852	2026-12-02	1.46			
-linkedin	linkedin	NVIDIA	Sales Operations Solution Analyst	Santa Clara, CA	https://www.linkedin.com/jobs/view/4497123244	2026-12-03	0.46			
-linkedin	linkedin	Cisco	Pricing & Strategy Analyst	San Jose, CA	https://www.linkedin.com/jobs/view/4497625752	2026-12-02	1.46			
-linkedin	linkedin	Qcells North America	Sales Operations Manager	Santa Clara, CA	https://www.linkedin.com/jobs/view/4497124257	2026-12-03	0.46			
-linkedin	linkedin	OpenSesame	Deal Desk Analyst	United States	https://www.linkedin.com/jobs/view/4497124574	2026-12-03	0.46			
-linkedin	linkedin	Crewlia	Chief of Staff (Remote)	India	https://www.linkedin.com/jobs/view/4498120050	2026-12-03	0.46			
-linkedin	linkedin	Good Health Company	Chief of Staff - US Shift	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4497109863	2026-12-03	0.46			
-linkedin	linkedin	IDinsight	Chief of Staff to the Chief Strategy and Scale Officer	Delhi, India	https://www.linkedin.com/jobs/view/4498133225	2026-12-03	0.46			
-linkedin	linkedin	Troovy	Founder's Office	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4496251583	2026-12-03	0.46			
-linkedin	linkedin	Good Health Company	Entrepreneur in Residence (EIR)	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4497115580	2026-12-03	0.46			
-linkedin	linkedin	Shiv Nadar School	Manager - CEO's Office	Noida, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4495449609	2026-12-03	0.46			
-linkedin	linkedin	Carpe Diem Kitchens	Senior Sales & Operations Manager – Founder's Office	New Delhi, Delhi, India	https://www.linkedin.com/jobs/view/4496922189	2026-12-02	1.46			
+simplify	simplify	Grasshopper Bank	Product Manager - Business Banking and Lending	Remote in USA; NYC	https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?ats=pinpointhq	1796327711	0.43			Product
+zapply-ng	zapply-ng	Cisco	Product Manager	San Francisco California US	https://zapply.jobs/l/d/workday-cisco-cisco-careers-2028004?s=gh-new-grad-jobs-2027	1796278134	1.00			New Grad
+board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	2.3			
+board:greenhouse	board:greenhouse	LaunchDarkly	Senior Growth Marketing Analyst	Remote - US	https://job-boards.greenhouse.io/launchdarkly/jobs/7992914003	2026-12-04	0.3			
+linkedin	linkedin	TAC Security	Product Marketing Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498284315	2026-12-04	0.26			
+linkedin	linkedin	Google	Pixel Devices Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497326199	2026-12-03	1.26			
+linkedin	linkedin	Google	Pixel Devices Product Marketing Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4497308860	2026-12-03	1.26			
+linkedin	linkedin	Roo	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498266463	2026-12-03	1.26			
+linkedin	linkedin	Alchemy	Product Marketing Manager, Platform	San Francisco, CA	https://www.linkedin.com/jobs/view/4473035418	2026-12-03	1.26			
+linkedin	linkedin	Amphenol Communications Solutions	Product Marketing Manager - Power Solutions	Santa Clara, CA	https://www.linkedin.com/jobs/view/4490040736	2026-12-03	1.26			
+linkedin	linkedin	Siemens Healthineers	Global Product Marketing Manager, ROS	Palo Alto, CA	https://www.linkedin.com/jobs/view/4495785069	2026-12-04	0.26			
+linkedin	linkedin	Rippling	Senior Business Operations Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4482079756	2026-12-03	1.26			
+linkedin	linkedin	Applied Materials	Senior Product Manager, Applied Global Services	Santa Clara, CA	https://www.linkedin.com/jobs/view/4495784226	2026-12-04	0.26			
+linkedin	linkedin	Intuit	Senior Staff Product Manager - TurboTax Monetization & Embedded Tax Tools	Mountain View, CA	https://www.linkedin.com/jobs/view/4498148589	2026-12-03	1.26			
+linkedin	linkedin	Zearch	Senior Pricing Manager - $100M ARR AI/SaaS Platform	United States	https://www.linkedin.com/jobs/view/4497151022	2026-12-03	1.26			
+linkedin	linkedin	TikTok	Monetization Strategy & Operations Associate - App & Gaming	San Jose, CA	https://www.linkedin.com/jobs/view/4497190831	2026-12-03	1.26			
+linkedin	linkedin	Snowflake	Enterprise Product Manager – Order-to-Cash & Agentic AI	Dublin, CA	https://www.linkedin.com/jobs/view/4489991552	2026-12-03	1.26			
+linkedin	linkedin	Tekion Corp	Pricing Specialist	San Francisco, CA	https://www.linkedin.com/jobs/view/4490037954	2026-12-03	1.26			
+linkedin	linkedin	Farmers Insurance	Lead Pricing Actuary	United States	https://www.linkedin.com/jobs/view/4482443253	2026-12-03	1.26			
+linkedin	linkedin	Reducto	Business Operations Associate	San Francisco, CA	https://www.linkedin.com/jobs/view/4498279533	2026-12-04	0.26			
+linkedin	linkedin	Obsidian Security	RevOps Senior Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498168601	2026-12-03	1.26			
+linkedin	linkedin	Storm2	RevOps Manager	United States	https://www.linkedin.com/jobs/view/4498169424	2026-12-03	1.26			
+linkedin	linkedin	Mistral	Senior Field Marketing Manager, North America	San Francisco, CA	https://www.linkedin.com/jobs/view/4498256437	2026-12-03	1.26			
+linkedin	linkedin	Intuitive	Product Manager, US Product Portfolio Marketing	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4490092946	2026-12-03	1.26			
+linkedin	linkedin	TikTok	Product Strategy Manager – Brand & Creative (Generative AI) - Global Monetization Product and Technology	San Jose, CA	https://www.linkedin.com/jobs/view/4476820998	2026-12-04	0.26			
+linkedin	linkedin	Corsair	DIY Channel Marketing Manager	Milpitas, CA	https://www.linkedin.com/jobs/view/4490011215	2026-12-03	1.26			
+linkedin	linkedin	Google	Global Solutions Senior Associate, Go-To-Market	Mountain View, CA	https://www.linkedin.com/jobs/view/4481101247	2026-12-03	1.26			
+linkedin	linkedin	Sitetracker	Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)	San Francisco, CA	https://www.linkedin.com/jobs/view/4495497407	2026-12-03	1.26			
+linkedin	linkedin	DoorDash	Strategy & Operations Lead - New Verticals Consumer Growth	San Francisco, CA	https://www.linkedin.com/jobs/view/4479442596	2026-12-03	1.26			
+websearch-agent		Confidential (via Michael Page)	Chief of Staff to CEO	India	https://www.michaelpage.co.in/job-detail/chief-staff-ceo/ref/jn-102026-7125546			unknown		chief_of_staff
