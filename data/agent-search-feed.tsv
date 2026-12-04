@@ -1,12 +1,17 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent		Confidential (via Michael Page)	Chief of Staff (GTM), AI	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727			unknown		chief_of_staff
-websearch-agent		Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff			unknown	INR 1.5M-2.4M	chief_of_staff
 websearch-agent		Confidential (via Michael Page), HR Tech	Chief of Staff to Co-Founder	Hyderabad, India	https://www.michaelpage.co.in/job-detail/chief-staff-co-founder-hyderabad-hr-tech/ref/jn-112026-7144583			unknown		chief_of_staff
+websearch-agent		Confidential (via Michael Page)	Chief of Staff (GTM), AI	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727			unknown		chief_of_staff
+websearch-agent		Weekday (client)	Chief of Staff, Office of CEO	Hyderabad, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F.md			unknown		chief_of_staff
 websearch-agent		Enerjazz	Chief of Staff	Delhi NCR, India	https://www.workatastartup.com/jobs/83448			unknown	INR 1.2M-3M	chief_of_staff
+websearch-agent		Gushwork	Chief of Staff	Bengaluru, India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685			unknown		chief_of_staff
+websearch-agent		Qureos	Head of Growth	Remote, India	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth			unknown		head_of_growth
 websearch-agent		Gushwork	Founder's Office (New Products)	India	https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4/apply			unknown		founders_office
-websearch-agent		Ness Digital Engineering	Head - Strategic Initiatives (CEO's Office)	Bangalore, India	https://jobs.jobvite.com/ness/job/oqBWzfwg			unknown		ceo_office
-websearch-agent		Confidential (via Michael Page)	Chief of Staff to CEO	India	https://www.michaelpage.co.in/job-detail/chief-staff-ceo/ref/jn-102026-7125546			unknown		chief_of_staff
-websearch-agent		Confidential (via Michael Page), Fintech	CEO's Office	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489			unknown		ceo_office
-websearch-agent		Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply			unknown		marketing
-websearch-agent		Finch	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35			unknown		marketing
-websearch-agent		Vercel	Senior Deal Desk Analyst	San Francisco, CA	https://vercel.com/careers/senior-deal-desk-analyst-6142959004			unknown		pricing
+websearch-agent		Zamp	Founder's Office, Strategy & Operations	Bengaluru, India	https://careers.kula.ai/zamp-ai/14858/			unknown		founders_office
+websearch-agent		Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply				marketing
+websearch-agent		Finch	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35				marketing
+websearch-agent		Granola	Revenue Operations Lead	San Francisco, CA	https://revopscareers.com/job/granola-revenue-operations-lead-us-san-francisco-california-united-states/				revops
+websearch-agent		unitQ	Product Manager	United States	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe/apply				product
+websearch-agent		Writer	Competitive and Market Intelligence Manager	San Francisco, CA	https://builtin.com/job/competitive-market-intelligence-manager/3627328				market_strategy
+websearch-agent		RudderStack	Revenue Operations and GTM Systems Lead	Remote - US	https://ats.rippling.com/rudderstack-careers/jobs/409632b3-0626-4fc4-a33d-584d2bbdc29b				revops
+websearch-agent		Hightouch	Product Marketing Manager, Competitive Intelligence	San Francisco, CA	https://www.workingnomads.com/jobs/product-marketing-manager-competitive-intelligence-hightouch-1878103				marketing
+websearch-agent		Vercel	Senior Deal Desk Analyst	San Francisco, CA	https://vercel.com/careers/senior-deal-desk-analyst-6142959004				pricing
