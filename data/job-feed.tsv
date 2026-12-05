@@ -1,51 +1,49 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	PayPal	Product Manager	San Jose, California, United...	https://zapply.jobs/l/d/workday-paypal-jobs-R0139163?s=gh-new-grad-jobs-2027	1796447358	0.04			New Grad
-zapply-ng	zapply-ng	Apple	Outbound Product Manager (Enterprise Data Workflows & AI), AI & Data Platforms	Sunnyvale	https://zapply.jobs/l/d/apple-200697652?s=gh-new-grad-jobs-2027	1796429358	0.25			New Grad
-zapply-ng	zapply-ng	Apple	Product Manager Technical	Cupertino	https://zapply.jobs/l/d/apple-200686671?s=gh-new-grad-jobs-2027	1796418558	0.38			New Grad
-zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Manufacturing	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4761010005?s=gh-new-grad-jobs-2027	1796411358	0.46			New Grad
-zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Consumer & Retail	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4760899005?s=gh-new-grad-jobs-2027	1796411358	0.46			New Grad
-zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Financial Services	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4760897005?s=gh-new-grad-jobs-2027	1796407758	0.50			New Grad
-simplify	simplify	Empower	Product Manager - Mobile Digital Experience & Integration	Remote in USA	https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Product-Manager--Mobile-Digital-Experience---Integration_R0063890	1796342400	1.26			Product
-simplify	simplify	Empower	Product Manager - Web Digital Experience & Integration	Remote in USA	https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Product-Manager--Web-Digital-Experience---Integration_R0063891	1796342400	1.26			Product
-simplify	simplify	Jerry	Product Manager-in-Training	Palo Alto, CA	https://jobs.ashbyhq.com/jerry.ai/e804d180-d752-46cd-bf9e-c85bfbf332f2/application?embed=true	1796342400	1.26			Product
-zapply-ng	zapply-ng	Google	Product Manager, Hiring and Onboarding -	United States	https://zapply.jobs/l/d/google-102758004486480582?s=gh-new-grad-jobs-2027					New Grad
-board:ashby	board:ashby	Gainsight	Integrated Marketing Manager	USA - MO - Remote	https://jobs.ashbyhq.com/gainsight/37253fe5-7c1b-4acf-97e4-15dfedb54050	2026-11-20	15.3			
-board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	3.3			
-board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4651950005	2026-12-04	1.3			
-board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Consumer & Retail	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4760899005	2026-12-04	1.3			
-board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Financial Services	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4760897005	2026-12-04	1.3			
-board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Healthcare	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4659407005	2026-12-04	1.3			
-board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Life Sciences	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4760878005	2026-12-04	1.3			
-board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Manufacturing	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4761010005	2026-12-04	1.3			
-board:ashby	board:ashby	Replit	Senior Field & Event Marketing Manager	Remote - US	https://jobs.ashbyhq.com/replit/673adeda-0d98-47a2-b737-071b2382d86b	2026-12-05	0.3			
-board:greenhouse	board:greenhouse	SoFi	Sports Marketing Manager	San Francisco, CA	https://sofi.com/careers/job/8222370003?gh_jid=8222370003	2026-12-04	1.3			
-linkedin	linkedin	Cisco	Senior Manager, Pricing Strategy and Monetization	San Jose, CA	https://www.linkedin.com/jobs/view/4497594030	2026-12-04	1.26			
-linkedin	linkedin	Cardinal Health	Sr. Product Manager, Commercial Technologies Marketing	United States	https://www.linkedin.com/jobs/view/4479435899	2026-12-04	1.26			
-linkedin	linkedin	Intuit	Staff, Brand Marketing Manager, Mid Market	Mountain View, CA	https://www.linkedin.com/jobs/view/4498549153	2026-12-04	1.26			
-linkedin	linkedin	Amazon Web Services (AWS)	Senior Cross-Category Marketing Manager, AWS Cross Category Marketing	Santa Clara, CA	https://www.linkedin.com/jobs/view/4455912455	2026-12-04	1.26			
-linkedin	linkedin	PlanetArt	Sr. Paid Search Marketing Manager (PPC)	Pleasanton, CA	https://www.linkedin.com/jobs/view/4498850298	2026-12-05	0.26			
-linkedin	linkedin	Redis	Lead, Growth Marketing	United States	https://www.linkedin.com/jobs/view/4472631611	2026-12-04	1.26			
-linkedin	linkedin	Cloudflare	Senior Growth Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498854495	2026-12-05	0.26			
-linkedin	linkedin	Crusoe	Commercial Strategy & Pricing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4473561199	2026-12-04	1.26			
-linkedin	linkedin	Eve	Senior Manager, Pricing and Packaging	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498586295	2026-12-04	1.26			
-linkedin	linkedin	Tesla	Sr. Sales Operations Analyst, Megapack	Palo Alto, CA	https://www.linkedin.com/jobs/view/4498836688	2026-12-05	0.26			
-linkedin	linkedin	inferra	Senior Solutions Engineer, BOM & Deal Desk	Menlo Park, CA	https://www.linkedin.com/jobs/view/4496578411	2026-12-05	0.26			
-linkedin	linkedin	Groq	Sr. GTM Strategy & Ops Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498821110	2026-12-04	1.26			
-linkedin	linkedin	DoorDash	Manager, Sales Strategy & Operations	San Francisco, CA	https://www.linkedin.com/jobs/view/4488578343	2026-12-04	1.26			
-linkedin	linkedin	Catenon India	Chief of Staff	Pune City, Maharashtra, India	https://www.linkedin.com/jobs/view/4497503413	2026-12-04	1.26			
-linkedin	linkedin	Amagi	Chief Of Staff - Technology & AI Transformation	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4496116255	2026-12-04	1.26			
-linkedin	linkedin	Karma Primary Healthcare	Manager – Founder's Office	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4497146232	2026-12-04	1.26			
-linkedin	linkedin	Kanerika Inc	Manager – Business Operations (CEO’s Office)	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4497515779	2026-12-04	1.26			
-linkedin	linkedin	Primetrace	Founder's Office Associate	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4496117265	2026-12-04	1.26			
-linkedin	linkedin	Armory	Founder's Office	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4497387996	2026-12-04	1.26			
-linkedin	linkedin	Chai Shots	Head of Growth	Greater Hyderabad Area	https://www.linkedin.com/jobs/view/4496113765	2026-12-04	1.26			
-linkedin	linkedin	Spice Money	Product Growth Head - Spice Money (Tier 1 Background)	Noida, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4498506262	2026-12-04	1.26			
-linkedin	linkedin	Riverstone Talent	Executive Assistant to CEO/ Founder's Office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4495797771	2026-12-04	1.26			
-linkedin	linkedin	Tessary	Founder's Office	Greater Bengaluru Area	https://www.linkedin.com/jobs/view/4497505306	2026-12-04	1.26			
-linkedin	linkedin	Airtribe	Founder's Office (Full-time) (1-4 years)	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4497507294	2026-12-04	1.26			
-linkedin	linkedin	Yucollective	Founders office	Kochi, Kerala, India	https://www.linkedin.com/jobs/view/4497504566	2026-12-04	1.26			
-linkedin	linkedin	Cornwill Realty	Analyst – Founder's Office	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4496152636	2026-12-05	0.26			
-linkedin	linkedin	Krishna's Herbal & Ayurveda	Executive Assistant to Founder & CEO | Founder’s Office	Jodhpur, Rajasthan, India	https://www.linkedin.com/jobs/view/4497593249	2026-12-05	0.26			
-linkedin	linkedin	Brand Monk Group	EA for Founders Office	Coimbatore, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4497596749	2026-12-05	0.26			
-linkedin	linkedin	Licious	Entrepreneur in Residence	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4497397585	2026-12-04	1.26			
-websearch-agent		Qrata (client)	Head of Growth	NCR (Delhi / Gurgaon / Noida), India	https://cutshort.io/job/Head-of-Growth-NCR-Delhi-Gurgaon-Noida-Qrata-SxriF6TP					
+zapply-ng	zapply-ng	Genentech	Autonomous Lab Science & Technology Product Manager, Autonomous Lab Accelerator	South San Francisco	https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131343?s=gh-new-grad-jobs-2027	1796466617	0.02			New Grad
+zapply-ng	zapply-ng	Apple	Outbound Product Manager (Enterprise Data Workflows & AI), AI & Data Platforms	Sunnyvale	https://zapply.jobs/l/d/apple-200697652?s=gh-new-grad-jobs-2027	1796428937	0.46			New Grad
+zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Manufacturing	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4761010005?s=gh-new-grad-jobs-2027	1796410937	0.67			New Grad
+zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Consumer & Retail	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4760899005?s=gh-new-grad-jobs-2027	1796410937	0.67			New Grad
+zapply-ng	zapply-ng	PayPal	Product Manager	San Jose, California, United...	https://zapply.jobs/l/d/workday-paypal-jobs-R0139163?s=gh-new-grad-jobs-2027	1796382137	1.00			New Grad
+board:ashby	board:ashby	Gainsight	Integrated Marketing Manager	USA - MO - Remote	https://jobs.ashbyhq.com/gainsight/37253fe5-7c1b-4acf-97e4-15dfedb54050	2026-11-20	15.5			
+board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	3.5			
+board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Consumer & Retail	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4760899005	2026-12-04	1.5			
+board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Financial Services	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4760897005	2026-12-04	1.5			
+board:greenhouse	board:greenhouse	Glean	Forward Deployed Product Manager, Manufacturing	Remote - US	https://job-boards.greenhouse.io/gleanwork/jobs/4761010005	2026-12-04	1.5			
+linkedin	linkedin	Google	Product Marketing Manager, YouTube Creator Legitimacy and Impact	San Bruno, CA	https://www.linkedin.com/jobs/view/4497519943	2026-12-04	1.46			
+linkedin	linkedin	Google	Product Marketing Manager, AI Safety, Global AI Marketing	Mountain View, CA	https://www.linkedin.com/jobs/view/4497538042	2026-12-04	1.46			
+linkedin	linkedin	Amazon Web Services (AWS)	Sr. Product Marketing Manager - Tech, Financial Services Industry, AWS Industry Marketing	San Francisco, CA	https://www.linkedin.com/jobs/view/4455904365	2026-12-04	1.46			
+linkedin	linkedin	Greptile	Founding Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497596560	2026-12-05	0.46			
+linkedin	linkedin	Applied Materials	Product Marketing Manager	Santa Clara, CA	https://www.linkedin.com/jobs/view/4484392151	2026-12-04	1.46			
+linkedin	linkedin	Siemens Healthineers	Global Product Marketing Manager, ROS - Remote	Palo Alto, CA	https://www.linkedin.com/jobs/view/4496138839	2026-12-04	1.46			
+linkedin	linkedin	Stealth Startup	Senior Product Marketing Manager	Redwood City, CA	https://www.linkedin.com/jobs/view/4495796566	2026-12-04	1.46			
+linkedin	linkedin	Oblq	Sr Product Marketing Mgr. GTM	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4497590407	2026-12-04	1.46			
+linkedin	linkedin	Cloudflare	Senior Growth Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498854495	2026-12-05	0.46			
+linkedin	linkedin	IBM	Senior Technical Product Marketing Manager (TMM)- Confluent	San Francisco, CA	https://www.linkedin.com/jobs/view/4480050440	2026-12-04	1.46			
+linkedin	linkedin	Kaye/Bassman International	Sr. Marketing Manager Workflow– AI Cardiology Medical Device	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498584620	2026-12-04	1.46			
+linkedin	linkedin	Groq	Sr. GTM Strategy & Ops Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498821110	2026-12-04	1.46			
+linkedin	linkedin	Crusoe	Commercial Strategy & Pricing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4473561199	2026-12-04	1.46			
+linkedin	linkedin	Eve	Senior Manager, Pricing and Packaging	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498586295	2026-12-04	1.46			
+linkedin	linkedin	Novolex	Pricing Manager	United States	https://www.linkedin.com/jobs/view/4497553424	2026-12-04	1.46			
+linkedin	linkedin	Visa	Analyst, Global Pricing Strategy	Foster City, CA	https://www.linkedin.com/jobs/view/4498579449	2026-12-05	0.46			
+linkedin	linkedin	Hyperbolic	Revenue Operations Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4497705604	2026-12-05	0.46			
+linkedin	linkedin	Rysein	Senior Revenue Operations Manager	United States	https://www.linkedin.com/jobs/view/4497732234	2026-12-05	0.46			
+linkedin	linkedin	Clinical ink	Managers, Sales Operations	United States	https://www.linkedin.com/jobs/view/4498525782	2026-12-04	1.46			
+linkedin	linkedin	Veeva Systems	Senior Product Manager - Vault CRM Suite	Pleasanton, CA	https://www.linkedin.com/jobs/view/4497512461	2026-12-04	1.46			
+linkedin	linkedin	Google	Senior Product Manager, Google Cloud Databases	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4497523630	2026-12-04	1.46			
+linkedin	linkedin	NVIDIA	Senior Product Manager, AI Inference - Dynamo	Santa Clara, CA	https://www.linkedin.com/jobs/view/4497732174	2026-12-05	0.46			
+linkedin	linkedin	Prime Video & Amazon MGM Studios	Senior Product Manager Tech, Prime Video Personalization & Discovery	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4498837811	2026-12-05	0.46			
+linkedin	linkedin	Workhelix	Senior Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4489291994	2026-12-04	1.46			
+linkedin	linkedin	Veeva Systems	Senior Product Manager - Vault QMS	Pleasanton, CA	https://www.linkedin.com/jobs/view/4472158551	2026-12-04	1.46			
+linkedin	linkedin	Stripe	Staff Product Manager, Custom Objects	San Francisco, CA	https://www.linkedin.com/jobs/view/4490520782	2026-12-04	1.46			
+linkedin	linkedin	NetSuite	Senior Product Manager, NetSuite AI-Enhanced Administration & Agent Management	Redwood City, CA	https://www.linkedin.com/jobs/view/4473187730	2026-12-05	0.46			
+linkedin	linkedin	DataHub	Senior Product Manager - Context for AI	Palo Alto, CA	https://www.linkedin.com/jobs/view/4497710555	2026-12-05	0.46			
+linkedin	linkedin	Notion	Product Manager, Connections	San Francisco, CA	https://www.linkedin.com/jobs/view/4474103856	2026-12-04	1.46			
+linkedin	linkedin	C3 AI	Product Manager, Asset Performance	Redwood City, CA	https://www.linkedin.com/jobs/view/4443641596	2026-12-04	1.46			
+linkedin	linkedin	Walmart	(USA) Staff, Product Manager - Ad Experiences	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4488584469	2026-12-04	1.46			
+linkedin	linkedin	Cloudflare	Senior Product Manager, New Database Product	San Francisco, CA	https://www.linkedin.com/jobs/view/4488500651	2026-12-04	1.46			
+linkedin	linkedin	JFrog	Senior Product Marketing Manager, Security	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4497583653	2026-12-04	1.46			
+linkedin	linkedin	Box	Senior Product Marketing Manager, Developer Platform	Redwood City, CA	https://www.linkedin.com/jobs/view/4498829067	2026-12-04	1.46			
+linkedin	linkedin	Franklin Fitch	Senior Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498525375	2026-12-04	1.46			
+linkedin	linkedin	IBM	Staff Product Marketing Manager - Confluent	San Francisco, CA	https://www.linkedin.com/jobs/view/4480046679	2026-12-04	1.46			
+linkedin	linkedin	Faire	Strategy & Operations Senior Lead, Brand Growth	San Francisco, CA	https://www.linkedin.com/jobs/view/4463558579	2026-12-04	1.46			
+websearch-agent		Michael Page client	CEO's Office, Strategy Manager	Delhi, India	https://www.michaelpage.co.in/job-detail/ceos-office-strategy-manager-delhi/ref/jn-082026-7076458					
