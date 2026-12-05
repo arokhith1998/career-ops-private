@@ -1,12 +1,14 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent		Confidential (via Michael Page)	Chief of Staff (GTM), AI	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727			unknown		chief_of_staff
-websearch-agent		Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff			unknown	INR 1.5M-2.4M	chief_of_staff
-websearch-agent		Confidential (via Michael Page), HR Tech	Chief of Staff to Co-Founder	Hyderabad, India	https://www.michaelpage.co.in/job-detail/chief-staff-co-founder-hyderabad-hr-tech/ref/jn-112026-7144583			unknown		chief_of_staff
-websearch-agent		Enerjazz	Chief of Staff	Delhi NCR, India	https://www.workatastartup.com/jobs/83448			unknown	INR 1.2M-3M	chief_of_staff
-websearch-agent		Gushwork	Founder's Office (New Products)	India	https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4/apply			unknown		founders_office
-websearch-agent		Ness Digital Engineering	Head - Strategic Initiatives (CEO's Office)	Bangalore, India	https://jobs.jobvite.com/ness/job/oqBWzfwg			unknown		ceo_office
-websearch-agent		Confidential (via Michael Page)	Chief of Staff to CEO	India	https://www.michaelpage.co.in/job-detail/chief-staff-ceo/ref/jn-102026-7125546			unknown		chief_of_staff
-websearch-agent		Confidential (via Michael Page), Fintech	CEO's Office	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489			unknown		ceo_office
-websearch-agent		Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply			unknown		marketing
-websearch-agent		Finch	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35			unknown		marketing
-websearch-agent		Vercel	Senior Deal Desk Analyst	San Francisco, CA	https://vercel.com/careers/senior-deal-desk-analyst-6142959004			unknown		pricing
+websearch-agent		Michael Page client	Chief of Staff (GTM, AI)	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727					
+websearch-agent		Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff					
+websearch-agent		Enerjazz	Chief of Staff	Delhi NCR, India	https://www.workatastartup.com/jobs/83448					
+websearch-agent		Gushwork	Founder's Office (New Products)	India	https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4/apply					
+websearch-agent		Ness	Head - Strategic Initiatives (CEO's Office)	Bengaluru, India	https://jobs.jobvite.com/ness/job/oqBWzfwg					
+websearch-agent		Karya	Entrepreneur in Residence	Bengaluru, India	https://job-boards.greenhouse.io/karya/jobs/5193321008					
+websearch-agent		Merito (client)	Head of Growth for India	Bengaluru / Navi Mumbai, India	https://cutshort.io/job/Head-of-Growth-for-India-Bengaluru-Bangalore-Navi-Mumbai-Merito-5XTGgWSL					
+websearch-agent		Qrata (client)	Head of Growth	NCR (Delhi / Gurgaon / Noida), India	https://cutshort.io/job/Head-of-Growth-NCR-Delhi-Gurgaon-Noida-Qrata-SxriF6TP					
+websearch-agent		Wilson Sonsini Goodrich & Rosati	Pricing Manager	San Francisco, CA	https://www.builtinsf.com/job/pricing-manager/9448889				131750-178250	
+websearch-agent		Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply					
+websearch-agent		Finch	Product Marketing Manager	San Francisco, CA / NYC	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35					
+websearch-agent		unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe/apply					
+websearch-agent		Vercel	Pricing Product Manager	San Francisco, CA (hybrid)	https://vercel.com/careers/5979660004					
