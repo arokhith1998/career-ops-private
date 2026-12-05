@@ -2,13 +2,13 @@ Subject: A deal desk and CPQ case built for Crusoe's usage-based pricing
 
 Hi {Recruiter, Commercial Strategy & Pricing},
 
-I do not normally reach out before applying, but a req asking one person to both defend a number on a usage-based GPU deal and keep CPQ from drifting is the exact seam I built PriceKeel to close.
+I do not normally reach out before applying, but a req asking one person to defend a usage-based GPU deal and keep CPQ from drifting is the exact seam I built PriceKeel to close.
 
 Built you a 6-slide pitch deck so the proof fits on one read.
 
-At PriceKeel I set up the company's own CRM and CPQ, deal-approval workflow and discount-guardrail engine from scratch, with the audit trail Finance can sign off on.
-At Sensata I built a pricing model ranking 1,200 opportunities against a $627M target, surfacing $433M in margin gaps and recovering $700K+ in two quarters.
-At Applied Materials I set competitive, value-based pricing for a fast-moving market while automating the recurring analysis with Claude AI agents.
+At PriceKeel I built the company's own CRM, CPQ, deal-approval workflow and discount-guardrail engine from scratch, with an audit trail Finance can sign off on.
+At Sensata I ran a pricing model across 1,200 opportunities against a $627M target, recovering $700K+ in two quarters.
+At Applied Materials I set competitive pricing for a fast-moving market while automating the recurring analysis with Claude AI agents.
 
 Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/crusoe
 
