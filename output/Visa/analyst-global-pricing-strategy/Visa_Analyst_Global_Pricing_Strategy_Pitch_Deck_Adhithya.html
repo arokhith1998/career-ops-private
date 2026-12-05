@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Visa Analyst, Global Pricing Strategy Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .cover h1 { font-size: 22pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .line { font-size: 9.6pt; color: #334155; line-height: 1.46; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .quote { background: #eff6ff; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #1e3a8a; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .bridge { margin-top: 14pt; background: #eff6ff; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #1e3a8a; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 21pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Visa Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Visa Analyst, Global Pricing Strategy</div>
+  <h1>Every new fee or rate change needs a pricing model, a business case and a recommendation that survives Finance, Legal and Product pushback. I have already built that exact loop twice: inside a multi-$100M industrial business, and now as my own product.</h1>
+  <div class="sub">A $700K margin recovery, a channel-margin lift from 53% to 61%, and the discount-guardrail engine I run at PriceKeel.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ recovered</strong> in two quarters via the Bleeders and Leakers program</div>
+    <div class="tag"><strong>53% to 61%</strong> channel margin lift by repricing distribution</div>
+    <div class="tag"><strong>$433M surfaced</strong> against a $627M pricing-opportunity target</div>
+    <div class="tag"><strong>PriceKeel</strong>: a pricing-model and business-case engine, built and run end to end</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring pricing analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/visa</div>
+  </div>
+  <div class="brand">GLOBAL PRICING STRATEGY PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>This analyst seat is not "run the pricing report." It is <span class="accent">building the model, the case and the recommendation</span> a business leader will actually act on.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">Pricing models, forecasts and business cases for new fees, services or rate changes, each one carrying a stakeholder impact assessment.</div>
+      <div class="line">Work across Product, Finance, Legal and Client Services that stays consistent enough that every pricing decision reads the same way.</div>
+      <div class="line">A recommendation presented to business leaders that holds up once they start asking questions.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Sensata</b>, I built the FY2026 Bleeders and Leakers dashboard from scratch, ranking 1,200 pricing opportunities against a $627M target across Finance, Sales and leadership.</div>
+      <div class="line">At <b>PriceKeel</b>, I build the pricing model and the audit trail behind every discount decision myself, the same "model plus case plus evidence" loop this seat runs.</div>
+      <div class="line">I negotiated <b>multimillion-dollar customer quotes</b> and AP26 revenue models directly with senior executives, the recommendation-to-leadership half of this role.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: every pricing case I have built had to survive Finance, Sales and executive pushback before it shipped, not just look right on a slide.</div></div>
+  <div class="brand">GLOBAL PRICING STRATEGY PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Building pricing models, forecasts, and business cases for new fees, services, or rate changes including stakeholder impact assessments."</div></div>
+      <div class="quote"><div class="q">"Working across Product, Finance, Legal, Client Services, and other teams; improving consistency in how pricing decisions are developed and communicated."</div></div>
+      <div class="quote"><div class="q">Seeks someone "AI-curious and AI-practical," who uses AI tools responsibly to speed analysis and improve workflows.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Sensata, model plus case:</b> designed the FY2026 pricing dashboard end to end, surfacing $433M in margin gaps for cross-functional leadership to prioritize.</div></div>
+      <div class="proof"><div class="p"><b>PriceKeel, the case in production:</b> I build the pricing model, the business case and the audit trail behind every discount decision, every day.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, stakeholder-facing:</b> negotiated multimillion-dollar customer quotes and AP26 revenue models directly with senior executives.</div></div>
+      <div class="proof"><div class="p"><b>Applied Materials, AI-practical:</b> AI agents built on Claude run my recurring pricing analysis today, not a future plan.</div></div>
+    </div>
+  </div>
+  <div class="brand">GLOBAL PRICING STRATEGY PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Find the margin, build the model, then <span class="accent">defend the number in the room that matters.</span></h2>
+  <div class="lede">The same pattern, run at Sensata and now at PriceKeel: find where the margin is leaking, build the model that quantifies it, then ship the recommendation that gets acted on.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Bleeders and Leakers Program</div>
+      <div class="desc">Margin recovered in two quarters via negotiations built on competitive gaps and customer willingness-to-pay data.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Channel Margin Lift</div>
+      <div class="desc">Distributor and channel-partner margins raised in under two quarters by repricing parts sold through distribution.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M Surfaced</div>
+      <div class="lbl">Against a $627M Target</div>
+      <div class="desc">1,200 pricing opportunities ranked across 3 regions and 20 product lines in a dashboard built from scratch.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these sat in a slide deck. Each one became a reprice, a guardrail, or a dashboard the business still runs on.</div>
+  <div class="brand">GLOBAL PRICING STRATEGY PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on a pricing-strategy workstream looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the current pricing decisions and data sources</div>
+      <div class="body">Learn how fees, services and rate changes get priced today and where the data for a stakeholder impact assessment already lives, the same first move behind the Bleeders and Leakers program.</div>
+      <div class="why"><strong>Why first:</strong> size what is known before building the next model.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Build the first pricing model and business case</div>
+      <div class="body">Build the forecast and business case for a live fee or rate-change question, pulling in Product, Finance and Legal early, the same cross-functional build behind the Sensata dashboard and PriceKeel's audit trail.</div>
+      <div class="why"><strong>Why now:</strong> consistency in how pricing decisions are communicated only works once the business signs off together.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Present the recommendation to business leaders</div>
+      <div class="body">Turn the model into a recommendation and present it, with AI tools used responsibly to speed the analysis, the same executive-facing habit I run today.</div>
+      <div class="why"><strong>Why this fast:</strong> the same operating cadence (OKRs, weekly and quarterly reviews) I run at Applied Materials.</div>
+    </div>
+  </div>
+  <div class="brand">GLOBAL PRICING STRATEGY PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You need someone who can build the pricing model, the business case and the recommendation, and have it survive the room. I have done that twice, with a number attached each time.</h2>
+  <div class="body">
+    <p>The margin half: <strong>$700K+ recovered in two quarters</strong> and channel margins lifted from <strong>53% to 61%</strong> at Sensata.</p>
+    <p>The model-and-case half: the <strong>FY2026 Bleeders and Leakers dashboard</strong> that surfaced $433M against a $627M target, and <strong>PriceKeel's own pricing-model and audit-trail workflow</strong>, which I build and run day to day.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/visa</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">GLOBAL PRICING STRATEGY PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
