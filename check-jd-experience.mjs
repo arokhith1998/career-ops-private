@@ -38,7 +38,23 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const REQUIREMENT_CUE = /(experience|exp\.|background|proficien|working with|hands[- ]on|minimum|at least|required|requirement|qualification|track record|practicing|professional)/i;
 
 // Lines that describe the company rather than the candidate.
-const NOT_A_REQUIREMENT = /(founded|since \d{4}|our (company|history)|years of growth|years in business|anniversary|over the (past|last) \d+ years of)/i;
+//
+// ADDED 2026-12-04: the extraction agent sometimes appends its own commentary
+// sentence to a JD file ("... above the US-track 6-year ceiling noted in
+// modes/nightly-rules.md. Flagging for the evaluator.") OUTSIDE any
+// "## Extraction notes" heading. That sentence restates the real requirement
+// next to the CAP figure (e.g. "6-year"), and because this scan takes the
+// LOWEST years figure across every requirement-shaped line, the cap number
+// in the agent's own flag silently became the new "binding minimum" and beat
+// the real 7+/8+ requirement above it - the exact failure mode the
+// "## Extraction notes" stripping above was built for, just not under that
+// heading. Confirmed on jds/cisco-senior-manager-pricing-strategy-and-monetization.md,
+// jds/replit-senior-field-event-marketing-manager.md,
+// jds/cardinal-health-sr-product-manager-commercial-technologies-marketing.md,
+// jds/intuit-staff-brand-marketing-manager-mid-market.md and
+// jds/redis-lead-growth-marketing.md, all of which passed the gate at a false
+// "6y" until this line was added.
+const NOT_A_REQUIREMENT = /(founded|since \d{4}|our (company|history)|years of growth|years in business|anniversary|over the (past|last) \d+ years of|ceiling noted in|flagging for the evaluator|nightly-rules\.md)/i;
 
 /**
  * Strip markup and pull out candidate requirement sentences containing a years
