@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crusoe Commercial Strategy and Pricing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0d5c8c; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 30pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0d5c8c; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d6e8f3 100%); }
+  .cover h1 { font-size: 30pt; max-width: 11.2in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0d5c8c; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #0d5c8c; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0d5c8c; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #e8f1f8; border-left: 3pt solid #0d5c8c; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0d5c8c; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0d5c8c; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #e8f1f8; border-left: 4pt solid #0d5c8c; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0d5c8c; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d5c8c; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #0d5c8c; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d5c8c; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0d5c8c; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0d5c8c; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d6e8f3 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.8in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.9in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0d5c8c; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Crusoe Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Crusoe Commercial Strategy &amp; Pricing Manager</div>
+  <h1>A deal desk built for usage-based pricing needs a CPQ owner who has already built one from scratch. I have.</h1>
+  <div class="sub">Deal desk, CPQ ownership and pricing strategy for a fast-moving, consumption-priced business, with the financial modeling to defend every number to Finance and Legal.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+</strong> in margin recovered in 2 quarters via a discount-governance program</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margin lift through repricing</div>
+    <div class="tag"><strong>$627M</strong> pricing-opportunity dashboard, $433M in gaps surfaced</div>
+    <div class="tag"><strong>Deal desk and CPQ</strong> built from scratch at PriceKeel, a growth-stage build</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating recurring pricing analysis at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/crusoe</div>
+  </div>
+  <div class="brand">CRUSOE COMMERCIAL STRATEGY</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A growth-stage deal desk does not lack pricing ideas. It lacks <span class="accent">someone who has already built the CPQ system those ideas have to survive inside.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What a deal desk at a usage-based business runs into</h4>
+      <div class="line">Pricing strategy for a dynamic, consumption-priced market only holds up if the deal-approval workflow, product bundles, discount schedules and quote templates underneath it stay in sync as the business moves.</div>
+      <div class="line">Account executives on complex, technical deals need a revenue operations partner who can advise on structure and negotiation in real time, not a quarterly pricing memo.</div>
+      <div class="line">Building that system from scratch at a growth-stage company is the hard part. Most deal desk hires inherit a CPQ; few have built one.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, at comparable scale</h4>
+      <div class="line">At <b>PriceKeel</b>, I built the deal desk from scratch: discount-approval workflow, approval matrix and CPQ setup for a brand-new B2B pricing platform, with an audit trail Finance can review for every exception.</div>
+      <div class="line">At <b>Sensata</b>, I ran the Bleeders and Leakers program end to end: market-rate and competitive analysis on 1,200 opportunities against a $627M target, recovering $700K+ in two quarters and lifting distributor margins 53% to 61%.</div>
+      <div class="line">At <b>Applied Materials</b> now, I set competitive, value-based pricing for a fast-moving semiconductor market and automate the recurring parts of that analysis with AI agents built on Claude.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">This req asks for CPQ ownership, deal desk leadership and a revenue operations partner for AEs on complex, technical deals in a usage-based market. That is the exact loop above, run on an industrial book of business and inside a pricing-native startup built from the ground up.</div>
+  </div>
+  <div class="brand">CRUSOE COMMERCIAL STRATEGY</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Commercial Strategy &amp; Pricing Manager opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Owns the deal desk and leads implementation, management, and optimization of the company's CPQ system... serves as the revenue operations partner for account executives on complex, technical deals."</div></div>
+      <div class="quote"><div class="q">"Proven pricing experience in a fast-moving market, including usage-based and consumption-based products."</div></div>
+      <div class="quote"><div class="q">"Experience building processes from scratch at a growth-stage company."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Deal desk and CPQ built from scratch at PriceKeel:</b> discount-approval workflow, approval matrix and CPQ setup, plus an audit trail Finance can review, the exact from-scratch build this req names.</div></div>
+      <div class="proof"><div class="p"><b>Bleeders and Leakers dashboard at Sensata:</b> market-rate and competitive analysis on 1,200 opportunities against a $627M target, surfacing $433M in margin gaps for leadership to prioritize.</div></div>
+      <div class="proof"><div class="p"><b>AE-facing deal support:</b> structured AP26 revenue models and multimillion-dollar customer quotes alongside senior executives on complex, technical deals, the same revenue-operations partnership this req asks for.</div></div>
+      <div class="proof"><div class="p"><b>Claude AI agents:</b> automate recurring pricing analysis at Applied Materials, the habit that keeps a price book and dashboards current as a dynamic market moves.</div></div>
+    </div>
+  </div>
+  <div class="brand">CRUSOE COMMERCIAL STRATEGY</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>Bleeders and Leakers: <span class="accent">market-rate analysis that turned into a number leadership acted on.</span></h2>
+  <div class="lede">Built as a BU-wide Power BI system covering 1,200 pricing opportunities against a $627M target across 3 regions, 4 product families and 20 product lines, with pipeline funnel, win rate and stage distribution by salesperson and product line.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin Gaps Surfaced</div>
+      <div class="desc">The dashboard's job: rank every discounting opportunity into one view instead of chasing anecdotes deal by deal.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin Recovered in 2 Quarters</div>
+      <div class="desc">Closed through structured deal negotiations grounded in competitive gaps and documented customer willingness to pay.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Distributor Margin Lift</div>
+      <div class="desc">Repricing parts sold through distribution, the price-book maintenance half of the same program.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The same role carried AP26 revenue models and multimillion-dollar customer quotes alongside senior executives on complex, technical deals. The common thread: every case started from a pricing question and ended in a number a deal desk could stand behind.</div>
+  <div class="brand">CRUSOE COMMERCIAL STRATEGY</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month owning Crusoe's deal desk and CPQ looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the CPQ and approval flow</div>
+      <div class="body">Sit with Sales, Finance and Legal to learn how a deal currently moves through product bundles, discount schedules, approval matrices and quote templates, and where data integrity already drifts.</div>
+      <div class="why"><strong>Why first:</strong> the same move that started the PriceKeel build, map what exists before changing anything.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Stand up the deal-desk dashboard</div>
+      <div class="body">Build the deal desk metrics and market-rate tracking view against real usage-based deal data, pressure-tested with 1 to 2 live account executive negotiations.</div>
+      <div class="why"><strong>Why now:</strong> building it against a real deal, not in a vacuum, is what made the 53% to 61% distributor gain at Sensata hold.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Train AEs on the price book</div>
+      <div class="body">Run the first round of AE and manager training on updated pricing rules and quote templates, and confirm a product-launch price book update cascades cleanly end to end.</div>
+      <div class="why"><strong>Why this fast:</strong> a deal desk only earns trust once AEs can self-serve a quote without a follow-up thread.</div>
+    </div>
+  </div>
+  <div class="brand">CRUSOE COMMERCIAL STRATEGY</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to own a deal desk and the CPQ underneath it. I have already built that pair from scratch, twice.</h2>
+  <div class="body">
+    <p>The core proof is Sensata: <strong>$700K+ recovered in 2 quarters</strong> and a <strong>53% to 61% distributor margin lift</strong>, both run through a market-rate analysis program built into a $627M-opportunity Power BI dashboard.</p>
+    <p>What is harder to find is someone who has also built the CPQ and deal-approval system as the product: at <strong>PriceKeel</strong>, the guardrail engine and Finance-reviewable audit trail solve the exact from-scratch build this req describes, and at Applied Materials today that same discipline runs on Claude AI agents.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/crusoe</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">CRUSOE COMMERCIAL STRATEGY</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
