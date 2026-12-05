@@ -1,11 +1,11 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 navan.com/careers/openings?gh_jid=8437992	Navan	Senior Revenue Operations Analyst, Data Quality	https://navan.com/careers/openings?gh_jid=8437992	queued		2026-12-03	2026-12-05	21	
 linkedin.com/jobs/view/4455912455	Amazon Web Services (AWS)	Senior Cross-Category Marketing Manager, AWS Cross Category Marketing	https://www.linkedin.com/jobs/view/4455912455	queued		2026-11-13	2026-12-05	24	
-linkedin.com/jobs/view/4488578343	DoorDash	Manager, Sales Strategy & Operations	https://www.linkedin.com/jobs/view/4488578343	queued		2026-11-13	2026-12-05	6	
+linkedin.com/jobs/view/4488578343	DoorDash	Manager, Sales Strategy & Operations	https://www.linkedin.com/jobs/view/4488578343	built	BUILT	2026-11-13	2026-12-05	7	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 linkedin.com/jobs/view/4479435899	Cardinal Health	Sr. Product Manager, Commercial Technologies Marketing	https://www.linkedin.com/jobs/view/4479435899	dropped	DROP:over-cap	2026-10-22	2026-12-05	5	
 zapply.jobs/l/d/greenhouse-gleanwork-4760899005	Glean	Forward Deployed Product Manager, Consumer & Retail	https://zapply.jobs/l/d/greenhouse-gleanwork-4760899005?s=gh-new-grad-jobs-2027	queued		2026-12-05	2026-12-05	8	
 zapply.jobs/l/d/apple-200697652	Apple	Outbound Product Manager (Enterprise Data Workflows & AI), AI & Data Platforms	https://zapply.jobs/l/d/apple-200697652?s=gh-new-grad-jobs-2027	built	BUILT	2026-12-05	2026-12-05	9	
-linkedin.com/jobs/view/4498850298	PlanetArt	Sr. Paid Search Marketing Manager (PPC)	https://www.linkedin.com/jobs/view/4498850298	queued		2026-12-05	2026-12-05	5	
+linkedin.com/jobs/view/4498850298	PlanetArt	Sr. Paid Search Marketing Manager (PPC)	https://www.linkedin.com/jobs/view/4498850298	built	BUILT	2026-12-05	2026-12-05	6	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 linkedin.com/jobs/view/4496578411	inferra	Senior Solutions Engineer, BOM & Deal Desk	https://www.linkedin.com/jobs/view/4496578411	dropped	DROP:below-3.0	2026-12-05	2026-12-05	5	
 job-boards.greenhouse.io/gleanwork/jobs/4760899005	Glean	Forward Deployed Product Manager, Consumer & Retail	https://job-boards.greenhouse.io/gleanwork/jobs/4760899005	dropped	DROP:duplicate-of-tracker-3507	2026-12-05	2026-12-05	7	
 jobs.ashbyhq.com/jerry.ai/e804d180-d752-46cd-bf9e-c85bfbf332f2/application	Jerry	Product Manager-in-Training	https://jobs.ashbyhq.com/jerry.ai/e804d180-d752-46cd-bf9e-c85bfbf332f2/application?embed=true	dropped	DROP:below-3.0	2026-12-05	2026-12-05	5	
@@ -33,7 +33,7 @@ linkedin.com/jobs/view/4497596749	Brand Monk Group	EA for Founders Office	https:
 linkedin.com/jobs/view/4498549153	Intuit	Staff, Brand Marketing Manager, Mid Market	https://www.linkedin.com/jobs/view/4498549153	dropped	DROP:over-cap	2026-12-05	2026-12-05	4	
 linkedin.com/jobs/view/4472631611	Redis	Lead, Growth Marketing	https://www.linkedin.com/jobs/view/4472631611	dropped	DROP:over-cap	2026-12-05	2026-12-05	4	
 linkedin.com/jobs/view/4473561199	Crusoe	Commercial Strategy & Pricing Manager	https://www.linkedin.com/jobs/view/4473561199	built	BUILT	2026-12-05	2026-12-05	9	
-linkedin.com/jobs/view/4498586295	Eve	Senior Manager, Pricing and Packaging	https://www.linkedin.com/jobs/view/4498586295	queued		2026-12-05	2026-12-05	8	
+linkedin.com/jobs/view/4498586295	Eve	Senior Manager, Pricing and Packaging	https://www.linkedin.com/jobs/view/4498586295	built	BUILT	2026-12-05	2026-12-05	9	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 linkedin.com/jobs/view/4498821110	Groq	Sr. GTM Strategy & Ops Manager	https://www.linkedin.com/jobs/view/4498821110	queued		2026-12-05	2026-12-05	8	
 linkedin.com/jobs/view/4497503413	Catenon India	Chief of Staff	https://www.linkedin.com/jobs/view/4497503413	dropped	DROP:below-3.0	2026-12-05	2026-12-05	5	
 linkedin.com/jobs/view/4498506262	Spice Money	Product Growth Head - Spice Money (Tier 1 Background)	https://www.linkedin.com/jobs/view/4498506262	queued		2026-12-05	2026-12-05	5	
@@ -1034,22 +1034,22 @@ linkedin.com/jobs/view/4477488505	Petra Security	Senior Product Marketing Manage
 linkedin.com/jobs/view/4484887050	KQED	Business Operations Analyst	https://www.linkedin.com/jobs/view/4484887050	built	BUILT	2026-10-31	2026-12-05	38	
 mongodb.com/careers/job?gh_jid=8274029	MongoDB	Staff Product Manager, Atlas Infinite	https://www.mongodb.com/careers/job/?gh_jid=8274029	dropped	DROP:below-3.0	2026-12-01	2026-12-05	9	
 zapply.jobs/l/d/ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b	OpenAI	Product Manager, Healthcare	https://zapply.jobs/l/d/ashby-openai-7f925a0c-c808-40ab-8daf-bbd5ea2aae2b?s=gh-new-grad-jobs-2027	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
-linkedin.com/jobs/view/4496263540	Vaia	Chief of Staff to the Founder	https://www.linkedin.com/jobs/view/4496263540	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	11	
+linkedin.com/jobs/view/4496263540	Vaia	Chief of Staff to the Founder	https://www.linkedin.com/jobs/view/4496263540	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	12	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 linkedin.com/jobs/view/4497034454	Intuit	Group Product Manager - TurboTax Embedded Experiences & Monetization	https://www.linkedin.com/jobs/view/4497034454	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4496609341	NVIDIA	Senior Product Manager, Internal AI and Employee Productivity	https://www.linkedin.com/jobs/view/4496609341	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4484488869	Stripe	Product Marketing Manager, Subscriptions	https://www.linkedin.com/jobs/view/4484488869	dropped	SKIP:over-6yr-cap	2026-12-02	2026-12-05	7	
 linkedin.com/jobs/view/4497260162	Martin	Product Marketing Manager	https://www.linkedin.com/jobs/view/4497260162	built	BUILT	2026-12-02	2026-12-05	7	
 linkedin.com/jobs/view/4497272753	Tanium	Senior Sales Operations Manager	https://www.linkedin.com/jobs/view/4497272753	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4496679598	Flexport	Senior Product Manager, Ops Tech	https://www.linkedin.com/jobs/view/4496679598	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
-coinbase.com/careers/positions/8434913?gh_jid=8434913	Coinbase	Marketing Insights Analyst, Growth Marketing	https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	12	
-careers.upstart.com/jobs?gh_jid=8433725	Upstart	Senior Lifecycle Marketing Manager, Activation	https://careers.upstart.com/jobs?gh_jid=8433725	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	11	
+coinbase.com/careers/positions/8434913?gh_jid=8434913	Coinbase	Marketing Insights Analyst, Growth Marketing	https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	13	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
+careers.upstart.com/jobs?gh_jid=8433725	Upstart	Senior Lifecycle Marketing Manager, Activation	https://careers.upstart.com/jobs?gh_jid=8433725	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	12	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 zapply.jobs/l/d/workday-adobe-external-experienced-r173650	Adobe	Product Manager, Channel Partners	https://zapply.jobs/l/d/workday-adobe-external-experienced-R173650?s=gh-new-grad-jobs-2027	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4492161987	ELLKAY	Pricing Manager	https://www.linkedin.com/jobs/view/4492161987	built	BUILT	2026-12-02	2026-12-05	7	
 linkedin.com/jobs/view/4494887409	Sumaria Systems, LLC	Pricing Manager	https://www.linkedin.com/jobs/view/4494887409	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4494894597	Workday	Senior Product Manager, Platform Infrastructure and Data - Pipedream	https://www.linkedin.com/jobs/view/4494894597	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 jobs.ashbyhq.com/incident/454b3476-a613-4041-8c84-0b87feb08522	IncidentIO	Field Marketing Manager	https://jobs.ashbyhq.com/incident/454b3476-a613-4041-8c84-0b87feb08522	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4495129272	Collegedunia	Entrepreneur In Residence	https://www.linkedin.com/jobs/view/4495129272	built	BUILT:repost-of-existing-pack	2026-12-02	2026-12-05	7	
-navan.com/careers/openings?gh_jid=8301939	Navan	Strategy & Operations Manager, Global Operations & Service	https://navan.com/careers/openings?gh_jid=8301939	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	11	
+navan.com/careers/openings?gh_jid=8301939	Navan	Strategy & Operations Manager, Global Operations & Service	https://navan.com/careers/openings?gh_jid=8301939	dropped	DROP:duplicate-already-tracked	2026-12-02	2026-12-05	12	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 fivetran.com/careers/job?gh_jid=8220869003	Fivetran	Competitive Intelligence Specialist	https://www.fivetran.com/careers/job?gh_jid=8220869003	dropped	DROP:below-3.0	2026-12-02	2026-12-05	6	
 linkedin.com/jobs/view/4494842314	Collegedunia	Entrepreneur In Residence (Graduate From Abroad)	https://www.linkedin.com/jobs/view/4494842314	built	BUILT	2026-12-02	2026-12-05	7	
 iimjobs.com/j/robokidz-eduventures-chief-of-staff-founder039s-office-1740507	Robokidz Eduventures	Chief of Staff, Founder's Office	https://www.iimjobs.com/j/robokidz-eduventures-chief-of-staff-founder039s-office-1740507	built	BUILT	2026-12-02	2026-12-05	6	
@@ -1091,9 +1091,9 @@ linkedin.com/jobs/view/4496365792	Tessitura	Revenue Operations Manager	https://w
 jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6	Hex	Product Manager, Agent Product	https://jobs.ashbyhq.com/hex/974dd244-24f8-4b1a-b799-2c7d93e33bc6	built	BUILT	2026-12-01	2026-12-05	10	
 jobs.lever.co/hive/46a2b956-a8e4-4b91-a404-08121e10bb62	Hive	Product Manager, Consumer Applications	https://jobs.lever.co/hive/46a2b956-a8e4-4b91-a404-08121e10bb62	queued		2026-12-01	2026-12-05	5	
 jobs.ashbyhq.com/plaid/61b376cf-3449-48d3-b85d-38c139f94b4a	Plaid	Lifecycle Marketing Specialist	https://jobs.ashbyhq.com/plaid/61b376cf-3449-48d3-b85d-38c139f94b4a	dropped	DROP:below-3.0	2026-11-20	2026-12-05	77	
-brex.com/careers/8949361002?gh_jid=8949361002	Brex	Customer Marketing Manager	https://www.brex.com/careers/8949361002?gh_jid=8949361002	dropped	DROP:below-3.0	2026-11-18	2026-12-05	90	
-jobs.ashbyhq.com/jerry.ai/9a2efccf-3dd9-4488-8422-0f0c4f86bdd5/application	Jerry	Product Manager-in-Training	https://jobs.ashbyhq.com/jerry.ai/9a2efccf-3dd9-4488-8422-0f0c4f86bdd5/application?embed=true	dropped	DROP:below-3.0	2026-11-28	2026-12-05	23	
-linkedin.com/jobs/view/4495397717	Scapia	Founders Office ( Reports to Chief of Staff)	https://www.linkedin.com/jobs/view/4495397717	queued		2026-11-29	2026-12-05	10	
+brex.com/careers/8949361002?gh_jid=8949361002	Brex	Customer Marketing Manager	https://www.brex.com/careers/8949361002?gh_jid=8949361002	dropped	DROP:below-3.0	2026-11-18	2026-12-05	91	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
+jobs.ashbyhq.com/jerry.ai/9a2efccf-3dd9-4488-8422-0f0c4f86bdd5/application	Jerry	Product Manager-in-Training	https://jobs.ashbyhq.com/jerry.ai/9a2efccf-3dd9-4488-8422-0f0c4f86bdd5/application?embed=true	dropped	DROP:below-3.0	2026-11-28	2026-12-05	24	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
+linkedin.com/jobs/view/4495397717	Scapia	Founders Office ( Reports to Chief of Staff)	https://www.linkedin.com/jobs/view/4495397717	built	BUILT	2026-11-29	2026-12-05	11	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 linkedin.com/jobs/view/4494299404	Applied Materials	Senior Product Manager, Applied Global Services	https://www.linkedin.com/jobs/view/4494299404	dropped	DROP:below-3.0	2026-11-30	2026-12-05	8	
 linkedin.com/jobs/view/4495909140	Z47 Portfolio Company	EIR/Founder's office	https://www.linkedin.com/jobs/view/4495909140	built	BUILT	2026-11-30	2026-12-05	8	
 linkedin.com/jobs/view/4495624123	Cadence	PCIe and CXL Controller IP Senior Product Manager	https://www.linkedin.com/jobs/view/4495624123	dropped	DROP:below-3.0	2026-11-30	2026-12-05	8	
@@ -1127,7 +1127,7 @@ linkedin.com/jobs/view/4488457551	LaunchDarkly	Pricing and Packaging Insights Le
 linkedin.com/jobs/view/4462332148	QuinStreet	Senior Marketing Manager, B2B	https://www.linkedin.com/jobs/view/4462332148	built	BUILT	2026-11-29	2026-12-05	8	
 linkedin.com/jobs/view/4488468523	GitLab	Lead, Community Growth Marketing Manager	https://www.linkedin.com/jobs/view/4488468523	queued		2026-11-29	2026-12-05	7	
 linkedin.com/jobs/view/4434928344	Ramp	Manager, Scaled Customer Activation Strategy & Operations	https://www.linkedin.com/jobs/view/4434928344	built	BUILT	2026-11-29	2026-12-05	8	
-linkedin.com/jobs/view/4472187780	MGT Insurance	Insurance Product Manager	https://www.linkedin.com/jobs/view/4472187780	dropped	DROP:below-3.0	2026-10-01	2026-12-05	44	
+linkedin.com/jobs/view/4472187780	MGT Insurance	Insurance Product Manager	https://www.linkedin.com/jobs/view/4472187780	dropped	DROP:below-3.0	2026-10-01	2026-12-05	45	bookkeeping fix: complete pack found on disk during cloud build run 2, not rebuilt
 linkedin.com/jobs/view/4484944253	PropSarathi	Founder’s Office Lead	https://www.linkedin.com/jobs/view/4484944253	dropped	SKIP:below-35lpa-floor-JD-stated-3-6lpa	2026-10-30	2026-12-05	34	
 linkedin.com/jobs/view/4486864406	Amazon Web Services (AWS)	Senior Product Manager - Technical, AWS Identity and Access Management	https://www.linkedin.com/jobs/view/4486864406	built	BUILT	2026-11-04	2026-12-05	12	
 getmereferred.com/in/job-listing/chief-of-staff-early-stage-b2b-startup-z47-inkabengaluru-2-to-4-years-experience-00be8d21-5e61-48f5-bd69-8ef8e1fa193d	Z47	Chief of Staff (Early Stage B2B Start-up)	https://getmereferred.com/in/job-listing/chief-of-staff-early-stage-b2b-startup-z47-inkabengaluru-2-to-4-years-experience-00be8d21-5e61-48f5-bd69-8ef8e1fa193d	built	BUILT	2026-11-10	2026-12-05	20	jd extracted 2026-11-10 nightly run, agent2
