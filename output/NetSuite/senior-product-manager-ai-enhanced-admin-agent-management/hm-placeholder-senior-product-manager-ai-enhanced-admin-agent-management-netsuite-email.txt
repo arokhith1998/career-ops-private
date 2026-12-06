@@ -1,0 +1,16 @@
+Subject: Senior Product Manager, AI-Enhanced Administration and Agent Management, NetSuite: the control an admin actually trusts
+
+Hi {Hiring Manager, NetSuite AI-Enhanced Administration and Agent Management},
+
+I joined Applied Materials recently and was not looking, but this req, paired with the audit-trail problem I'm already solving at PriceKeel, made me reach out anyway.
+
+At PriceKeel I built the system that watches a human make a pricing call: an explainable discount guardrail learned from closed-won and closed-lost deals, with an audit trail Finance can review before the decision ships, close to the question your agent approval step answers before an administrator turns it on. At Sensata I owned the product roadmap and a 100+-feature backlog across 3 regions, and ran 30+ interviews with OEMs and distributors who configured these systems day to day, turning setup friction into changes that raised CSAT 22%, the same feedback loop that tells NetSuite which agent controls administrators trust. At Applied Materials I run AI agents built on Claude under that build-monitor-retire discipline.
+
+If the team is still scoping this seat, I would like 15 minutes on what makes an agent control trustworthy enough to ship. A pointer elsewhere helps just as much.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
