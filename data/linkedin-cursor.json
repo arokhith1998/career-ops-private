@@ -1,38 +1,6 @@
 {
-  "cursor": 8,
+  "cursor": 9,
   "runs": [
-    {
-      "at": "2026-11-25T11:05:06.102Z",
-      "terms": [
-        "india:CEO Office",
-        "india:Entrepreneur in Residence",
-        "us:Product Marketing Manager",
-        "us:Pricing Manager",
-        "us:Pricing Strategy",
-        "us:Revenue Operations",
-        "us:Product Manager",
-        "us:Strategic Marketing"
-      ],
-      "queries": 28,
-      "rows": 150,
-      "health": "ok"
-    },
-    {
-      "at": "2026-11-26T06:10:37.178Z",
-      "terms": [
-        "us:Market Strategy",
-        "us:Competitive Intelligence",
-        "us:Growth Marketing Manager",
-        "us:Deal Desk",
-        "india:Chief of Staff",
-        "india:Head of Growth",
-        "india:Founder's Office",
-        "india:CEO Office"
-      ],
-      "queries": 24,
-      "rows": 193,
-      "health": "ok"
-    },
     {
       "at": "2026-11-26T11:06:57.038Z",
       "terms": [
@@ -319,6 +287,38 @@
       ],
       "queries": 32,
       "rows": 194,
+      "health": "ok"
+    },
+    {
+      "at": "2026-12-06T06:10:32.681Z",
+      "terms": [
+        "us:Growth Marketing Manager",
+        "us:Deal Desk",
+        "india:Chief of Staff",
+        "india:Head of Growth",
+        "india:Founder's Office",
+        "india:CEO Office",
+        "india:Entrepreneur in Residence",
+        "us:Product Marketing Manager"
+      ],
+      "queries": 22,
+      "rows": 118,
+      "health": "ok"
+    },
+    {
+      "at": "2026-12-06T06:11:41.829Z",
+      "terms": [
+        "us:Pricing Manager",
+        "us:Pricing Strategy",
+        "us:Revenue Operations",
+        "us:Product Manager",
+        "us:Strategic Marketing",
+        "us:Market Strategy",
+        "us:Competitive Intelligence",
+        "us:Growth Marketing Manager"
+      ],
+      "queries": 32,
+      "rows": 143,
       "health": "ok"
     }
   ]
