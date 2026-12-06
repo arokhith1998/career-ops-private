@@ -1,22 +1,25 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	PayPal	Product Manager	San Jose, California, United...	https://zapply.jobs/l/d/workday-paypal-jobs-R0139163?s=gh-new-grad-jobs-2027	1796451055	1.00			New Grad
-zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Manufacturing	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4761010005?s=gh-new-grad-jobs-2027	1796451055	1.00			New Grad
-zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Consumer & Retail	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4760899005?s=gh-new-grad-jobs-2027	1796451055	1.00			New Grad
-board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	4.3			
-board:greenhouse	board:greenhouse	Figma	Product Manager, Figma Pattern Library	San Francisco, CA • New York, NY • United States	https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004	2026-10-27	40.3			
-board:greenhouse	board:greenhouse	Robinhood	Senior Product Manager, Advisor Marketplace	Menlo Park, CA; New York, NY	https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728	2026-10-30	37.3			
-linkedin	linkedin	Lyft	Data Scientist, Algorithms - Dynamic Pricing	San Francisco County, CA	https://www.linkedin.com/jobs/view/4474556180	2026-12-05	1.26			
-linkedin	linkedin	CSC Generation	Staff Data Scientist– Pricing Science	San Francisco, CA	https://www.linkedin.com/jobs/view/4370032685	2026-12-05	1.26			
-linkedin	linkedin	Lyft	Data Scientist, Algorithms - Pricing - Rider Engagement	San Francisco County, CA	https://www.linkedin.com/jobs/view/4482742243	2026-12-05	1.26			
-linkedin	linkedin	Lyra Health	Global Pricing Operations Senior Associate	United States	https://www.linkedin.com/jobs/view/4497786084	2026-12-06	0.26			
-linkedin	linkedin	Affirm	Staff Product Manager, Credit & Pricing	San Francisco, CA	https://www.linkedin.com/jobs/view/4472816136	2026-12-05	1.26			
-linkedin	linkedin	ŌURA	Staff Product Manager, Hardware *	San Francisco, CA	https://www.linkedin.com/jobs/view/4488998531	2026-12-05	1.26			
-linkedin	linkedin	EvenUp	Senior/Staff Product Manager, New Data Products	San Francisco, CA	https://www.linkedin.com/jobs/view/4317485721	2026-12-05	1.26			
-linkedin	linkedin	Walmart	(USA) Staff, Product Manager - Spark Driver Earnings Experience	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4472993849	2026-12-05	1.26			
-linkedin	linkedin	Digivance Solutions	Growth Marketing Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4498888416	2026-12-05	1.26			
-linkedin	linkedin	Lyft	Growth Marketing Manager, Lifecycle	San Francisco County, CA	https://www.linkedin.com/jobs/view/4438115297	2026-12-05	1.26			
-linkedin	linkedin	AirGarage	Performance Marketing Manager	United States	https://www.linkedin.com/jobs/view/4473980371	2026-12-05	1.26			
-websearch-agent	websearch-agent	Qrata (client)	General Manager, Founder's Office	Mumbai, India	https://cutshort.io/job/General-Manager-Founder-s-Office-Mumbai-Qrata-uoljrhYT					
-websearch-agent	websearch-agent	Redox	Senior Pricing Manager	Remote - US	https://www.builtinsf.com/job/senior-pricing-manager/11155046					
-websearch-agent	websearch-agent	Ashby	Revenue Operations Specialist	San Francisco, CA	https://jobs.lererhippeau.com/companies/ashby/jobs/34007761-revenue-operations-specialist					
-websearch-agent	websearch-agent	Innodata	Strategic Partnership Manager	San Francisco, CA (remote)	https://jobs.lever.co/innodata/c4e20ce5-95f4-485f-b101-9d0c081bdb2e					
+zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Manufacturing	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4761010005?s=gh-new-grad-jobs-2027	1796468616	1.00			New Grad
+zapply-ng	zapply-ng	Glean	Forward Deployed Product Manager, Consumer & Retail	Remote - US	https://zapply.jobs/l/d/greenhouse-gleanwork-4760899005?s=gh-new-grad-jobs-2027	1796468616	1.00			New Grad
+zapply-ng	zapply-ng	Visa	Product Manager - Data Platform	Foster City, CA	https://zapply.jobs/l/d/workday-visa-visa-REF087798W?s=gh-new-grad-jobs-2027	1796382216	2.00			New Grad
+zapply-ng	zapply-ng	Visa	Product Manager, AI/ML Reconciliation Platforms	Foster City, CA	https://zapply.jobs/l/d/workday-visa-visa-REF091174W?s=gh-new-grad-jobs-2027	1796382216	2.00			New Grad
+zapply-ng	zapply-ng	PayPal	Product Manager	San Jose, California, United...	https://zapply.jobs/l/d/workday-paypal-jobs-R0139163?s=gh-new-grad-jobs-2027	1796382216	2.00			New Grad
+zapply-ng	zapply-ng	NVIDIA	Product Manager, AI Platform Kernels and Communication Libraries	US, CA, Santa Clara	https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2019227?s=gh-new-grad-jobs-2027	1796209416	4.00			New Grad
+board:greenhouse	board:greenhouse	Navan	Senior Revenue Operations Analyst, Data Quality	Palo Alto, CA or San Francisco, CA	https://navan.com/careers/openings?gh_jid=8437992	2026-12-02	4.5			
+board:greenhouse	board:greenhouse	Figma	Product Manager, Figma Pattern Library	San Francisco, CA • New York, NY • United States	https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004	2026-10-27	40.5			
+board:greenhouse	board:greenhouse	Robinhood	Senior Product Manager, Advisor Marketplace	Menlo Park, CA; New York, NY	https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728	2026-10-30	37.5			
+linkedin	linkedin	EvenUp	Senior/Staff Product Manager, New Data Products	San Francisco, CA	https://www.linkedin.com/jobs/view/4317485721	2026-12-05	1.46			
+linkedin	linkedin	Checkr, Inc.	Staff Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4483132935	2026-12-06	0.46			
+linkedin	linkedin	Meta	Product Manager, Machine Learning	San Francisco, CA	https://www.linkedin.com/jobs/view/4498880026	2026-12-05	1.46			
+linkedin	linkedin	Amazon Web Services (AWS)	Senior Product Marketing Manager - Tech, AWS Marketing	Santa Clara, CA	https://www.linkedin.com/jobs/view/4491029345	2026-12-05	1.46			
+linkedin	linkedin	Amazon Web Services (AWS)	Sr. Product Marketing Manager, Tech, AWS Marketing, Amazon	San Francisco, CA	https://www.linkedin.com/jobs/view/4455904537	2026-12-05	1.46			
+linkedin	linkedin	Molex	Technical Marketing Manager	Fremont, CA	https://www.linkedin.com/jobs/view/4408891205	2026-12-05	1.46			
+linkedin	linkedin	Serval	Senior Field Marketing Manager, Majors West	San Francisco, CA	https://www.linkedin.com/jobs/view/4489843321	2026-12-05	1.46			
+linkedin	linkedin	Lyft	Growth Marketing Manager, Lifecycle	San Francisco County, CA	https://www.linkedin.com/jobs/view/4438115297	2026-12-05	1.46			
+linkedin	linkedin	TalnFlo	Marketing Manager	United States	https://www.linkedin.com/jobs/view/4498941041	2026-12-05	1.46			
+linkedin	linkedin	AirGarage	Performance Marketing Manager	United States	https://www.linkedin.com/jobs/view/4473980371	2026-12-05	1.46			
+linkedin	linkedin	Haystack	Digital Marketing Manager	United States	https://www.linkedin.com/jobs/view/4497779239	2026-12-06	0.46			
+websearch-agent	websearch-agent	Vercel	Pricing Strategy	Remote - US	https://vercel.com/careers/pricing-strategy-us-5356941004					
+websearch-agent	websearch-agent	Greenhouse Software	Product Marketing Manager, Product Launches	Remote - US	https://job-boards.greenhouse.io/greenhouse/jobs/7010910					
+websearch-agent	websearch-agent	Greenhouse Software	Senior Product Marketing Manager, B2C	Remote - US	https://job-boards.greenhouse.io/greenhouse/jobs/7315810					
+websearch-agent	websearch-agent	Greenhouse Software	Growth Marketing Manager	Remote - US	https://job-boards.greenhouse.io/greenhouse/jobs/7749035					
