@@ -2,15 +2,15 @@ job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 navan.com/careers/openings?gh_jid=8437992	Navan	Senior Revenue Operations Analyst, Data Quality	https://navan.com/careers/openings?gh_jid=8437992	queued		2026-12-03	2026-12-07	36	
 zapply.jobs/l/d/greenhouse-gleanwork-4760899005	Glean	Forward Deployed Product Manager, Consumer & Retail	https://zapply.jobs/l/d/greenhouse-gleanwork-4760899005?s=gh-new-grad-jobs-2027	queued		2026-12-05	2026-12-07	22	
 zapply.jobs/l/d/greenhouse-gleanwork-4761010005	Glean	Forward Deployed Product Manager, Manufacturing	https://zapply.jobs/l/d/greenhouse-gleanwork-4761010005?s=gh-new-grad-jobs-2027	queued		2026-12-05	2026-12-07	22	
-zapply.jobs/l/d/workday-paypal-jobs-r0139163	PayPal	Product Manager	https://zapply.jobs/l/d/workday-paypal-jobs-R0139163?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-05	2026-12-07	17	
+zapply.jobs/l/d/workday-paypal-jobs-r0139163	PayPal	Product Manager	https://zapply.jobs/l/d/workday-paypal-jobs-R0139163?s=gh-new-grad-jobs-2027	dropped	DROP:below-3.0	2026-12-05	2026-12-07	19	
 boards.greenhouse.io/robinhood/jobs/8265728?gh_jid=8265728	Robinhood	Senior Product Manager, Advisor Marketplace	https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728	jd_extracted		2026-12-06	2026-12-07	12	
 linkedin.com/jobs/view/4497785450	Optimum Solutions Pte Ltd	Chief of Staff - AI COE	https://www.linkedin.com/jobs/view/4497785450	dropped	DROP:below-3.0	2026-12-06	2026-12-07	5	
-zapply.jobs/l/d/workday-visa-visa-ref091174w	Visa	Product Manager, AI/ML Reconciliation Platforms	https://zapply.jobs/l/d/workday-visa-visa-REF091174W?s=gh-new-grad-jobs-2027	shortlisted		2026-12-06	2026-12-07	7	
+zapply.jobs/l/d/workday-visa-visa-ref091174w	Visa	Product Manager, AI/ML Reconciliation Platforms	https://zapply.jobs/l/d/workday-visa-visa-REF091174W?s=gh-new-grad-jobs-2027	dropped	DROP:below-3.0	2026-12-06	2026-12-07	9	
 zapply.jobs/l/d/workday-visa-visa-ref087798w	Visa	Product Manager - Data Platform	https://zapply.jobs/l/d/workday-visa-visa-REF087798W?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-06	2026-12-07	6	
 linkedin.com/jobs/view/4498070000	Aarvi Decor Studio	Marketplace & D2C Growth Head	https://www.linkedin.com/jobs/view/4498070000	queued		2026-12-07	2026-12-07	4	
 linkedin.com/jobs/view/4318547435	ClassDojo	Monetization Growth Product Manager	https://www.linkedin.com/jobs/view/4318547435	queued		2026-12-07	2026-12-07	4	
 linkedin.com/jobs/view/4498977167	Otavo.ai	Founder's office	https://www.linkedin.com/jobs/view/4498977167	queued		2026-12-07	2026-12-07	4	
-zapply.jobs/l/d/workday-abb-external-career-page-jr00054060	ABB	Technical Product Manager – Instrument Transformers & Sensors:	https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054060?s=gh-new-grad-jobs-2027	shortlisted		2026-12-07	2026-12-07	4	
+zapply.jobs/l/d/workday-abb-external-career-page-jr00054060	ABB	Technical Product Manager – Instrument Transformers & Sensors:	https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054060?s=gh-new-grad-jobs-2027	dropped	DROP:over-cap	2026-12-07	2026-12-07	5	
 linkedin.com/jobs/view/4495767993	LG Innotek	Sales Marketing Manager	https://www.linkedin.com/jobs/view/4495767993	dropped	DROP:over-cap	2026-12-07	2026-12-07	4	
 linkedin.com/jobs/view/4497785242	Nexbit Media	Founder’s Office	https://www.linkedin.com/jobs/view/4497785242	dropped	DROP:below-comp-floor	2026-12-07	2026-12-07	4	
 linkedin.com/jobs/view/4497786861	Super Trading App	Chief of Staff	https://www.linkedin.com/jobs/view/4497786861	queued		2026-12-07	2026-12-07	4	
@@ -498,20 +498,20 @@ linkedin.com/jobs/view/4494168860	Revive	Revenue Operations Manager	https://www.
 jobs.workable.com/jobs/a855f1e9-1ef6-4563-af7d-95ea4938e3ff.md	Confidential (Workable)	Head of Growth and Marketing	https://jobs.workable.com/jobs/a855f1e9-1ef6-4563-af7d-95ea4938e3ff.md	queued		2026-11-25	2026-12-07	10	
 getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years-experience-5b5ce194-9e3c-4d4a-a157-85a78770296a	Caegrid LLP	Head of Growth	https://getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years-experience-5b5ce194-9e3c-4d4a-a157-85a78770296a	queued		2026-11-28	2026-12-07	7	
 linkedin.com/jobs/view/4454143147	Robinhood	Staff Product Manager, Banking	https://www.linkedin.com/jobs/view/4454143147	dropped	DROP:duplicate-of-tracker-202	2026-10-02	2026-12-07	7	
-linkedin.com/jobs/view/4496444229	TalentHop	Senior Demand Generation Manager	https://www.linkedin.com/jobs/view/4496444229	shortlisted		2026-12-07	2026-12-07	2	
-linkedin.com/jobs/view/4455798666	Amazon Web Services (AWS)	Senior Product Manager - Technical, External Services, Amazon, AWS Interactive Video Service (IVS)	https://www.linkedin.com/jobs/view/4455798666	shortlisted		2026-12-07	2026-12-07	2	
-linkedin.com/jobs/view/4473358389	Waymo	Product Manager, Network Flows Optimization	https://www.linkedin.com/jobs/view/4473358389	shortlisted		2026-12-07	2026-12-07	2	
-linkedin.com/jobs/view/4481046184	Meta	Business Operations Associate, Wearables	https://www.linkedin.com/jobs/view/4481046184	shortlisted		2026-12-07	2026-12-07	2	
-linkedin.com/jobs/view/4497793543	Haystack	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4497793543	shortlisted		2026-12-07	2026-12-07	2	
-linkedin.com/jobs/view/4498984573	Blacksmith Agency	Growth Marketing Manager (Remote, Orlando)	https://www.linkedin.com/jobs/view/4498984573	shortlisted		2026-12-07	2026-12-07	2	
-linkedin.com/jobs/view/4498982693	Blacksmith Agency	Growth Marketing Manager (Remote, Atlanta)	https://www.linkedin.com/jobs/view/4498982693	shortlisted		2026-12-07	2026-12-07	2	
-jobs.ashbyhq.com/demandbase/97e337ab-a0bd-4ea9-8d83-80f63acfbe7d	Demandbase	Senior Product Manager, AI Adoption & Growth	https://jobs.ashbyhq.com/demandbase/97e337ab-a0bd-4ea9-8d83-80f63acfbe7d	shortlisted		2026-12-07	2026-12-07	2	
-thrivemarketjobs.com/job_posting.html?gh_jid=4436333009&id=4436333009	ThriveMarket	Senior Product Manager, Consumer	https://thrivemarketjobs.com/job_posting.html?id=4436333009&gh_jid=4436333009	shortlisted		2026-12-07	2026-12-07	2	
-navan.com/careers/openings?gh_jid=8263515	Navan	Senior Email Marketing Manager	https://navan.com/careers/openings?gh_jid=8263515	shortlisted		2026-12-07	2026-12-07	2	
-jobs.ashbyhq.com/snowflake/88348d29-0ec4-475f-a54e-c6b247cbc6a8	Snowflake	AI Associate, Office of the CEO	https://jobs.ashbyhq.com/snowflake/88348d29-0ec4-475f-a54e-c6b247cbc6a8	shortlisted		2026-12-07	2026-12-07	2	
-job-boards.greenhouse.io/vercel/jobs/6228301004	Vercel	Product Manager, Storage	https://job-boards.greenhouse.io/vercel/jobs/6228301004	shortlisted		2026-12-07	2026-12-07	2	
-fivetran.com/careers/job?gh_jid=8042288003	Fivetran	Marketing Strategy Insights Lead	https://www.fivetran.com/careers/job?gh_jid=8042288003	shortlisted		2026-12-07	2026-12-07	2	
-job-boards.greenhouse.io/gleanwork/jobs/4579657005	Glean	Product Manager, Agent Security & Governance	https://job-boards.greenhouse.io/gleanwork/jobs/4579657005	shortlisted		2026-12-07	2026-12-07	2	
+linkedin.com/jobs/view/4496444229	TalentHop	Senior Demand Generation Manager	https://www.linkedin.com/jobs/view/4496444229	dropped	SKIP:employer-hidden-no-build	2026-12-07	2026-12-07	4	
+linkedin.com/jobs/view/4455798666	Amazon Web Services (AWS)	Senior Product Manager - Technical, External Services, Amazon, AWS Interactive Video Service (IVS)	https://www.linkedin.com/jobs/view/4455798666	dropped	DROP:below-3.0	2026-12-07	2026-12-07	4	
+linkedin.com/jobs/view/4473358389	Waymo	Product Manager, Network Flows Optimization	https://www.linkedin.com/jobs/view/4473358389	dropped	DROP:over-cap	2026-12-07	2026-12-07	3	
+linkedin.com/jobs/view/4481046184	Meta	Business Operations Associate, Wearables	https://www.linkedin.com/jobs/view/4481046184	dropped	DROP:below-3.0	2026-12-07	2026-12-07	4	
+linkedin.com/jobs/view/4497793543	Haystack	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4497793543	dropped	SKIP:employer-hidden-agency	2026-12-07	2026-12-07	4	
+linkedin.com/jobs/view/4498984573	Blacksmith Agency	Growth Marketing Manager (Remote, Orlando)	https://www.linkedin.com/jobs/view/4498984573	queued		2026-12-07	2026-12-07	4	
+linkedin.com/jobs/view/4498982693	Blacksmith Agency	Growth Marketing Manager (Remote, Atlanta)	https://www.linkedin.com/jobs/view/4498982693	queued		2026-12-07	2026-12-07	4	
+jobs.ashbyhq.com/demandbase/97e337ab-a0bd-4ea9-8d83-80f63acfbe7d	Demandbase	Senior Product Manager, AI Adoption & Growth	https://jobs.ashbyhq.com/demandbase/97e337ab-a0bd-4ea9-8d83-80f63acfbe7d	queued		2026-12-07	2026-12-07	4	
+thrivemarketjobs.com/job_posting.html?gh_jid=4436333009&id=4436333009	ThriveMarket	Senior Product Manager, Consumer	https://thrivemarketjobs.com/job_posting.html?id=4436333009&gh_jid=4436333009	dropped	DROP:below-3.0	2026-12-07	2026-12-07	4	
+navan.com/careers/openings?gh_jid=8263515	Navan	Senior Email Marketing Manager	https://navan.com/careers/openings?gh_jid=8263515	dropped	DROP:below-3.0	2026-12-07	2026-12-07	4	
+jobs.ashbyhq.com/snowflake/88348d29-0ec4-475f-a54e-c6b247cbc6a8	Snowflake	AI Associate, Office of the CEO	https://jobs.ashbyhq.com/snowflake/88348d29-0ec4-475f-a54e-c6b247cbc6a8	queued		2026-12-07	2026-12-07	4	
+job-boards.greenhouse.io/vercel/jobs/6228301004	Vercel	Product Manager, Storage	https://job-boards.greenhouse.io/vercel/jobs/6228301004	dropped	DROP:below-3.0	2026-12-07	2026-12-07	5	
+fivetran.com/careers/job?gh_jid=8042288003	Fivetran	Marketing Strategy Insights Lead	https://www.fivetran.com/careers/job?gh_jid=8042288003	dropped	DROP:dead-posting-shell	2026-12-07	2026-12-07	3	
+job-boards.greenhouse.io/gleanwork/jobs/4579657005	Glean	Product Manager, Agent Security & Governance	https://job-boards.greenhouse.io/gleanwork/jobs/4579657005	dropped	DROP:over-cap	2026-12-07	2026-12-07	3	
 linkedin.com/jobs/view/4490203945	NVIDIA	Senior Product Manager - NVIDIA Sentry and DOCA Security	https://www.linkedin.com/jobs/view/4490203945	dropped	DROP:seniority-out-of-band	2026-11-16	2026-12-07	4	
 zapply.jobs/l/d/workday-swa-external-r-2026-75444	Southwest Airlines	Customer & Brand Consultant - HDQ	https://zapply.jobs/l/d/workday-swa-external-R-2026-75444?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-07	2026-12-07	1	
 zapply.jobs/l/d/workday-swa-external-r-2026-74843	Southwest Airlines	SeMS Program Manager	https://zapply.jobs/l/d/workday-swa-external-R-2026-74843?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-07	2026-12-07	1	
