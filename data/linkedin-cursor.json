@@ -1,22 +1,6 @@
 {
-  "cursor": 10,
+  "cursor": 3,
   "runs": [
-    {
-      "at": "2026-11-27T11:04:25.154Z",
-      "terms": [
-        "us:Product Marketing Manager",
-        "us:Pricing Manager",
-        "us:Pricing Strategy",
-        "us:Revenue Operations",
-        "us:Product Manager",
-        "us:Strategic Marketing",
-        "us:Market Strategy",
-        "us:Competitive Intelligence"
-      ],
-      "queries": 32,
-      "rows": 171,
-      "health": "ok"
-    },
     {
       "at": "2026-11-28T06:12:32.147Z",
       "terms": [
@@ -319,6 +303,22 @@
       ],
       "queries": 32,
       "rows": 168,
+      "health": "ok"
+    },
+    {
+      "at": "2026-12-07T06:09:12.157Z",
+      "terms": [
+        "india:Chief of Staff",
+        "india:Head of Growth",
+        "india:Founder's Office",
+        "india:CEO Office",
+        "india:Entrepreneur in Residence",
+        "us:Product Marketing Manager",
+        "us:Pricing Manager",
+        "us:Pricing Strategy"
+      ],
+      "queries": 22,
+      "rows": 105,
       "health": "ok"
     }
   ]
