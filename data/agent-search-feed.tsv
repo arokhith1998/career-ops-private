@@ -1,24 +1,16 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent	websearch-agent	Gushwork	Chief of Staff, Founder's Office	Bengaluru, India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685
-websearch-agent	websearch-agent	Ness	Head of Strategic Initiatives (CEO's Office)	Bangalore, India	https://jobs.jobvite.com/ness/job/oqBWzfwg
-websearch-agent	websearch-agent	Karya	Entrepreneur in Residence	Bengaluru, India	https://job-boards.greenhouse.io/karya/jobs/5193321008
-websearch-agent	websearch-agent	Merito (client)	Head of Growth	Bengaluru, India	https://cutshort.io/job/Head-of-Growth-for-India-Bengaluru-Bangalore-Navi-Mumbai-Merito-5XTGgWSL
-websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff
-websearch-agent	websearch-agent	Checkr	Pricing Strategy Manager	San Francisco, CA	https://job-boards.greenhouse.io/checkr/jobs/8384206
-websearch-agent	websearch-agent	Vercel	Pricing Strategy	Remote - US	https://vercel.com/careers/pricing-strategy-us-5356941004
-websearch-agent	websearch-agent	Greenhouse Software	Product Marketing Manager, Product Launches	Remote - US	https://job-boards.greenhouse.io/greenhouse/jobs/7010910
-websearch-agent	websearch-agent	Greenhouse Software	Senior Product Marketing Manager, B2C	Remote - US	https://job-boards.greenhouse.io/greenhouse/jobs/7315810
-websearch-agent	websearch-agent	Greenhouse Software	Growth Marketing Manager	Remote - US	https://job-boards.greenhouse.io/greenhouse/jobs/7749035
-websearch-agent		Elevation Capital (portfolio co)	Chief of Staff	Bengaluru, India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893.md					
-websearch-agent		Confidential (Michael Page)	Chief of Staff (GTM) AI	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727					
-websearch-agent		BeatO (Xponentiate)	Chief of Staff	Delhi, India	https://apply.workable.com/xponentiate/jobs/view/A20372F19B.md					
-websearch-agent		Confidential (Michael Page)	Head of Growth Marketing	Bengaluru, India	https://www.michaelpage.co.in/job-detail/head-growth-marketing-fintech-bengaluru/ref/jn-072026-7067569					
-websearch-agent		Qureos	Head of Growth	Remote, India	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth					
-websearch-agent		Lenskart	CEO's Office (General Manager)	Gurugram, India	https://lenskartcareers.recruitee.com/o/ceos-office-4					
-websearch-agent		Confidential (Michael Page)	CEO's Office | Fintech	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489					
-websearch-agent		Vananam	Chief of Staff (Founder's Office)	Bangalore, India	https://www.iimjobs.com/j/vananam-chief-of-staff-founder039s-office-1643841					
-websearch-agent		Lumin Digital	Product Marketing Manager	Remote, United States	https://jobs.lever.co/LuminDigital/d96affe1-9ce7-4c3b-b40e-223e6c82a537/apply					
-websearch-agent		Windfall	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply					
-websearch-agent		Robokidz Eduventures	Chief of Staff (Founder's Office)	Pune, India	https://www.iimjobs.com/j/robokidz-eduventures-chief-of-staff-founder039s-office-1740507					
-websearch-agent		Hevo	Chief of Staff (Founder's Office)	Bangalore, India	https://www.iimjobs.com/j/hevo-chief-of-staff-founders-office-1644167					
-websearch-agent		Intercom	Senior Deal Desk Manager	San Francisco, CA	https://job-boards.greenhouse.io/intercom/jobs/7958991					
+websearch-agent	websearch-agent	Gushwork	Chief of Staff (Founder's Office, New Products)	India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	Confidential (AI, Bangalore)	Chief of Staff (GTM)	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	Elevation Capital portfolio company	Chief of Staff	India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893.md	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	Weekday client	Chief of Staff, Office of CEO	Hyderabad, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F.md	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	Qureos	Head of Growth	Remote, India	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth	2026-12-07				head_of_growth
+websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram, India	https://careers.kula.ai/zamp-ai/14858/	2026-12-07				founders_office
+websearch-agent	websearch-agent	Confidential (Fintech, Bengaluru)	CEO's Office	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	2026-12-07				ceo_office
+websearch-agent	websearch-agent	Lenskart	CEO's Office	Gurugram / Delhi NCR / Bengaluru, India	https://lenskartcareers.recruitee.com/o/ceos-office-4	2026-12-07				ceo_office
+websearch-agent	websearch-agent	Velocity	Chief of Staff	Bengaluru, India	https://cutshort.io/job/Chief-of-Staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	Qrata (agency)	Chief of Staff	Bengaluru / Noida / Gurugram, India	https://cutshort.io/job/Chief-of-staff-Bengaluru-Bangalore-Noida-Gurugram-Qrata-jgGMaose	2026-12-07				chief_of_staff
+websearch-agent	websearch-agent	HeliT Consulting (via iimjobs)	Chief of Staff, Founder's Office	Gurugram, India	https://www.iimjobs.com/j/chief-of-staff-founder039s-office-1730908	2026-12-07				founders_office
+websearch-agent	websearch-agent	Vananam (via iimjobs)	Chief of Staff, Founder's Office	Bangalore, India	https://www.iimjobs.com/j/vananam-chief-of-staff-founder039s-office-1643841	2026-12-07				founders_office
+websearch-agent	websearch-agent	Hevo (via iimjobs)	Chief of Staff, Founder's Office	Bangalore, India	https://www.iimjobs.com/j/hevo-chief-of-staff-founders-office-1644167	2026-12-07				founders_office
+websearch-agent	websearch-agent	Meolaa	Head of Growth	Bengaluru, India	https://jobs.generalcatalyst.com/companies/meolaa/jobs/90896562-head-of-growth	2026-08-22				head_of_growth
