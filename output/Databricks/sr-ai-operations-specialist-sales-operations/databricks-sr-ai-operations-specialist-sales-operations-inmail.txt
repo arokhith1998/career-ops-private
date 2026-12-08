@@ -1,0 +1,16 @@
+Subject: The agent-to-human escalation design in your Sales Operations AI req
+
+Hi {Name},
+
+Your posting's framing of an "AI-first operating model" for Sales Operations is close to a literal description of PriceKeel, the company I founded: an agent that reads a live discount exception, recommends a guardrail learned from a company's own deal history, and escalates what it should not decide alone, with an audit trail Finance can check.
+
+At Sensata I ran the other half of the role, systems improvement: traced the data-quality issues behind $433M in margin gaps across 1,200 opportunities to their source and recovered $700K in margin in two quarters, while negotiating multimillion-dollar quotes directly with senior executives. At Applied Materials I automate recurring analysis with Claude agents today.
+
+Would you have 15 minutes to talk through how the agent design maps onto the portfolio you are building, or point me to whoever owns it?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

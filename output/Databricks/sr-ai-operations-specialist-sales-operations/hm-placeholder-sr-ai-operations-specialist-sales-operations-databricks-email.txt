@@ -1,0 +1,16 @@
+Subject: Sr. AI Operations Specialist, Sales Operations - the agent-to-human escalation design
+
+Hi {Hiring Manager, Sales Operations},
+
+I don't normally reach out before applying, but your posting's line on "agent-to-human escalation paths and performance optimization" is a design decision I had to make myself, not a feature I read about.
+
+At PriceKeel I own that full lifecycle: an agent reads a live discount exception, recommends a guardrail learned from a company's own closed-won and closed-lost deals, and escalates the cases it should not decide alone, with an audit trail Finance can check. At Sensata I led the systems-improvement side of this role: traced the data-quality issues behind $433M in margin gaps across 1,200 opportunities to their source and recovered $700K in margin in two quarters, while negotiating multimillion-dollar customer quotes directly with senior executives. That cross-functional, find-the-root-cause pattern is what I would bring to your agent portfolio.
+
+I would like 15 minutes to walk through the agent design if this req is still open, or a pointer to whoever is leading it.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
