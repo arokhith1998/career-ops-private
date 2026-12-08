@@ -1,16 +1,7 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent	websearch-agent	Gushwork	Chief of Staff (Founder's Office, New Products)	India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	Confidential (AI, Bangalore)	Chief of Staff (GTM)	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	Elevation Capital portfolio company	Chief of Staff	India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893.md	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	Weekday client	Chief of Staff, Office of CEO	Hyderabad, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F.md	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	Qureos	Head of Growth	Remote, India	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth	2026-12-07				head_of_growth
-websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram, India	https://careers.kula.ai/zamp-ai/14858/	2026-12-07				founders_office
-websearch-agent	websearch-agent	Confidential (Fintech, Bengaluru)	CEO's Office	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	2026-12-07				ceo_office
-websearch-agent	websearch-agent	Lenskart	CEO's Office	Gurugram / Delhi NCR / Bengaluru, India	https://lenskartcareers.recruitee.com/o/ceos-office-4	2026-12-07				ceo_office
-websearch-agent	websearch-agent	Velocity	Chief of Staff	Bengaluru, India	https://cutshort.io/job/Chief-of-Staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	Qrata (agency)	Chief of Staff	Bengaluru / Noida / Gurugram, India	https://cutshort.io/job/Chief-of-staff-Bengaluru-Bangalore-Noida-Gurugram-Qrata-jgGMaose	2026-12-07				chief_of_staff
-websearch-agent	websearch-agent	HeliT Consulting (via iimjobs)	Chief of Staff, Founder's Office	Gurugram, India	https://www.iimjobs.com/j/chief-of-staff-founder039s-office-1730908	2026-12-07				founders_office
-websearch-agent	websearch-agent	Vananam (via iimjobs)	Chief of Staff, Founder's Office	Bangalore, India	https://www.iimjobs.com/j/vananam-chief-of-staff-founder039s-office-1643841	2026-12-07				founders_office
-websearch-agent	websearch-agent	Hevo (via iimjobs)	Chief of Staff, Founder's Office	Bangalore, India	https://www.iimjobs.com/j/hevo-chief-of-staff-founders-office-1644167	2026-12-07				founders_office
-websearch-agent	websearch-agent	Meolaa	Head of Growth	Bengaluru, India	https://jobs.generalcatalyst.com/companies/meolaa/jobs/90896562-head-of-growth	2026-08-22				head_of_growth
+websearch-agent	websearch-agent	Gushwork	Chief of Staff	Bengaluru, India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685					role:chief_of_staff
+websearch-agent	websearch-agent	Gushwork	Founder's Office (New Products)	Bengaluru, India	https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4/apply					role:founders_office
+websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff					role:chief_of_staff
+websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram, India	https://careers.kula.ai/zamp-ai/14858/					role:founders_office
+websearch-agent	websearch-agent	Timble Technologies	Founder's Office	Delhi / Gurugram / Noida / Ghaziabad / Faridabad, India	https://cutshort.io/job/Founder-s-Office-Delhi-Gurugram-Noida-Ghaziabad-Faridabad-Timble-Technologies-ZZ3FaK7I					role:founders_office
+websearch-agent	websearch-agent	Ness	Head - Strategic Initiatives (CEO's Office)	Bangalore, India	https://jobs.jobvite.com/ness/job/oqBWzfwg					role:ceo_office
