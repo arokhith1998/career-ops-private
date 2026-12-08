@@ -54,7 +54,17 @@ const REQUIREMENT_CUE = /(experience|exp\.|background|proficien|working with|han
 // jds/intuit-staff-brand-marketing-manager-mid-market.md and
 // jds/redis-lead-growth-marketing.md, all of which passed the gate at a false
 // "6y" until this line was added.
-const NOT_A_REQUIREMENT = /(founded|since \d{4}|our (company|history)|years of growth|years in business|anniversary|over the (past|last) \d+ years of|ceiling noted in|flagging for the evaluator|nightly-rules\.md)/i;
+// WIDENED 2026-12-08: the 2026-12-04 fix only matched the exact wording
+// "ceiling noted in" / "flagging for the evaluator" from the agent notes it
+// was built on. A later extraction wrote "well above a <=6 year US-track
+// ceiling; flagging for the experience-check step." on
+// jds/meta-product-manager-4254365961.md - a paraphrase that slipped past
+// both exact phrases, so the scan read the self-noted "6" as the binding
+// minimum and passed a 10+-year req as "ok 6y". Real JD text does not use
+// the word "ceiling" to describe a requirement, so matching it bare (plus a
+// generic "flagging for" catch-all) covers this wording and future
+// paraphrases of the same self-commentary, not just the two seen so far.
+const NOT_A_REQUIREMENT = /(founded|since \d{4}|our (company|history)|years of growth|years in business|anniversary|over the (past|last) \d+ years of|\bceiling\b|flagging for|nightly-rules\.md)/i;
 
 /**
  * Strip markup and pull out candidate requirement sentences containing a years
