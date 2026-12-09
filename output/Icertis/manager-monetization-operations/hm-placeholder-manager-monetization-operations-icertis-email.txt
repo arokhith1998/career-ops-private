@@ -1,0 +1,19 @@
+Subject: Owning the SKU lifecycle and the discount matrix, by role and region
+
+Hi {Hiring Manager, Monetization Operations / GTM Systems},
+
+I do not normally email a hiring manager, but owning "the end-to-end SKU lifecycle" alongside a discount and approval matrix "by role and region" is close to the exact motion I ran last year.
+
+At Sensata I ran a pricing change intake process with impact analysis, release notes, and an auditable change log, recovering $700K+ in margin in two quarters and raising distributor margins from 53% to 61% by tightening discount-approval rules. I built the Power BI dashboard behind those decisions, tracking 1,200 opportunities against a $627M target across 3 regions and 4 product families. As founder of PriceKeel I run CRM and CPQ configuration myself, with a discount-guardrail engine and an audit trail built for the revenue-recognition sign-off Revenue Accounting would want before a bundle ships. At Applied Materials I already automate that analysis with Claude agents, not a new habit to pick up here.
+
+Here's the portfolio
+https://adhi-pricing-ai.vercel.app/ref/icertis
+
+Open to 15 minutes if the timing works, and no worries if this sits with someone else on your team.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
