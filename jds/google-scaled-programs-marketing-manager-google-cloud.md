@@ -616,24 +616,54 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
+ 
+ 
+ 
+ 
  
 
+ Use AI to assess how you fit
+ Get AI-powered advice on this job and more exclusive features.
  
  
  
  
+
+ 
+ 
  
+ 
 
+ Am I a good fit for this job?
+ 
+ 
  
  
 
+ Tailor my resume
+ 
+ 
+ 
+ 
+ 
+ 
  
  
  
+
  
+
  
 
+ 
  
 
  
@@ -641,101 +671,180 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
+ 
+ 
 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  
  
- In accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:Health, dental, vision, life, disability insuranceRetirement Benefits: 401(k) with company matchPaid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employmentSick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance Maternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeksBaby Bonding Leave: 18 weeksHolidays: 13 paid days per yearApplicants in San Francisco: Qualified applications with arrest or conviction records will be considered for employment in accordance with the San Francisco Fair Chance Ordinance for Employers and the California Fair Chance Act.Note: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA; Seattle, WA, USA; San Francisco, CA, USA.Minimum qualifications:Bachelor's degree or equivalent practical experience.6 years of experience in marketing working across one or more marketing fields (i.e. growth, product marketing, brand marketing, social).Experience managing cross-functional or cross-team projects.Experience in B2B marketing.Experience in marketing analytics, return on investment/financial modeling, or statistical analysis.Experience in communications or events marketing.Preferred qualifications:Experience planning and executing physical and digital B2B events, multi-city roadshows, or scaled field programs.Experience utilizing Salesforce, Marketo, or CRM and marketing automation platforms for event operations and pipeline tracking.Experience analyzing marketing data, budget ROI, and full-funnel metrics to evaluate performance and inform executive strategy.Experience in AI-fluent marketing and event operations, leveraging AI tools/automation to optimize workflows and sales enablement.Experience supporting field, regional, or partner marketing across enterprise cloud, AI/ML technologies, ISVs, or technology segments.Ability to influence and partner with executive Sales leadership, Regional Marketing Leads, Customer Engineering, and cross-functional teams.About The JobWhether you're on a consumer product (like Gmail, Search, Maps, Chrome, Android) or a business product (Google Ads, AdSense, Google Marketing Platform, Analytics), you take part in a complete marketing experience as you lead every facet of the product's journey. From determining positioning, naming, competitive analysis, feature prioritization and external communications, you help shape the product and help it grow a consumer base. This means you work with a cross-functional team across Sales, corporate communications, legal, webmasters, product development, engineering and more. In this role, you'll be involved with product marketing strategy from beginning to end.Know the user. Know the magic. Connect the two. At its core, marketing at Google starts with technology and ends with the user, bringing both together in unconventional ways. Our job is to demonstrate how Google's products solve the world's problems--from the everyday to the epic, from the mundane to the monumental. And we approach marketing in a way that only Google can--changing the game, redefining the medium, making the user the priority, and ultimately, letting the technology speak for itself.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.US: $141000 - $205000 (USD) + 15% bonus target + equity + benefitsResponsibilitiesLearn more about benefits at Google .Lead operational planning, logistics, and production for high-volume roadshows and scalable horizontal field programs across priority growth markets, maximizing reach, revenue and pipeline acceleration.Architect and execute targeted audience acquisition strategies for regional programs; managing registration pacing, promotional email cadences, and direct outreach toolkits to drive high-converting enterprise attendance and minimize event attrition.Direct external event production agencies and steward program budgets while governing end-to-end campaign operations across CRM and marketing automation platforms (Salesforce, Marketo), managing data integrity, full-funnel attribution, and post-event lead routing to accelerate pipeline velocity.Partner closely with Regional Marketing Leads, Sales teams, and Customer Engineering to align regional event calendars, deliver enablement toolkits, and drive post-event follow-up.Source, evaluate, and execute key third-party conference sponsorships and tech association partnerships across growth markets, owning sponsorship agreements, booth/lounge production, and lead capture.Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form .
  
+ 
+ Sign in to access AI-powered advices
+ 
+ 
+ 
+ 
+ 
+ 
 
+ 
+ 
  
+ 
+ 
 
+ 
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
+ 
  
+ 
+ 
 
+ 
  
- Show more
  
+ 
+ 
 
+ 
  
  
  
+ 
+ 
 
+ 
  
 
  
  
  
-
+ 
+ 
+ Email or phone
+ 
+ 
+ 
  
+ 
+ 
 
+ 
  
- Show less
  
 
  
  
  
  
+ Password
  
  
-
+ 
+ 
+ Show
  
  
  
- Seniority level
+
  
  
- Not Applicable
+ 
+
  
+
  
+
  
+ Forgot password?
+
  
- Employment type
  
+ Sign in
  
- Full-time
  
  
  
+
  
- Industries
  
  
- Information Services and Technology, Information and Internet
+
+ Sign in with Email
  
+
  
  
+ or
  
  
+
  
  
  
 
+ 
+ 
  
  
+ 
 
  
+ New to LinkedIn? Join now
+ 
 
+ 
+ 
+ 
+ 
  
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
+ 
+ 
+ 
+ 
+ 
 
  
  
  
  
  
+ 
+ 
 
+ 
  
  
  
  
+ 
+ 
+
  
+
  
+
  
  
+
  
  
  
@@ -743,11 +852,10 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
+
  
  
- Referrals increase your chances of interviewing at Google by 2x
  
- See who you know
  
  
  
@@ -756,6 +864,7 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
+ Sign in to evaluate your skills
  
  
  
@@ -763,52 +872,92 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
 
+ 
+ 
  
+ 
+ 
 
+ 
+ 
+ 
+ 
  
  
  
+ 
+ 
+ 
+ 
 
  
  
  
+ 
 
  
  
  
  
- Get notified about new Marketing Manager jobs in Sunnyvale, CA.
  
 
+ 
  
- Sign in to create job alert
  
  
  
  
 
+ 
+ 
+
+ 
+ 
+ 
  
  
+ Email or phone
  
  
+ 
+ 
+ 
+ 
 
  
  
+ 
 
+ 
  
  
  
+ Password
  
  
  
+ 
+ Show
+ 
+ 
+ 
 
+ 
+ 
  
+
  
 
  
- Similar jobs
+
  
+ Forgot password?
 
+ 
+ 
+ Sign in
+ 
+ 
  
  
 
@@ -816,14 +965,18 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
 
+ Sign in with Email
  
 
  
  
+ or
  
  
 
  
+ 
+ 
 
  
  
@@ -832,16 +985,17 @@ Scaled Programs Marketing Manager, Google Cloud
  
 
  
+ New to LinkedIn? Join now
  
+
  
  
  
- Global Partner Marketing Manager, AI Transformation Partners
  
  
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
-
  
  
  
@@ -850,27 +1004,33 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
- Global Partner Marketing Manager, AI Transformation Partners
  
  
  
+ 
 
+ 
  
  
  
- Google
  
  
  
 
  
+
  
+
  
- Sunnyvale, CA
  
 
+ 
+ 
+ 
+ 
  
  
+ 
 
  
  
@@ -883,17 +1043,20 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
+ Sign in to tailor your resume
  
  
  
  
  
+ 
 
  
  
  
  
  
+
  
  
  
@@ -903,19 +1066,20 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
-
- 2 weeks ago
  
  
 
  
  
  
+ 
 
+ 
  
  
  
  
+
  
  
  
@@ -924,20 +1088,21 @@ Scaled Programs Marketing Manager, Google Cloud
  
 
  
+ 
 
  
  
  
  
  
-
+ Email or phone
  
  
  
  
  
- Senior Product Marketing Manager, Gemini for Knowledge Work
  
+
  
  
  
@@ -946,11 +1111,12 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
-
+ Password
+ 
  
  
  
- Senior Product Marketing Manager, Gemini for Knowledge Work
+ Show
  
  
  
@@ -958,45 +1124,55 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
  
- Google
+
  
+
  
+
  
+ Forgot password?
 
  
  
+ Sign in
  
- Sunnyvale, CA
  
-
  
  
 
  
  
  
+
+ Sign in with Email
  
+
  
  
+ or
  
  
+
  
  
  
+
  
  
  
  
  
 
- 
  
+ New to LinkedIn? Join now
  
+
  
  
  
  
  
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
  
@@ -1004,16 +1180,14 @@ Scaled Programs Marketing Manager, Google Cloud
  
  
 
- 2 weeks ago
  
  
-
  
  
  
-
  
  
+
  
  
  
@@ -1033,21 +1207,21 @@ Scaled Programs Marketing Manager, Google Cloud
 
  
  
- 
+
  
  
- Partner Marketing Manager, Google and Oracle
  
  
  
+
  
 
  
  
  
  
-
  
+
  
  
- Partner Marketing Manager, Google and O…
+ In accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:Health, dental, vision, life, disability insuranceRetirement Benefits: 401(k) with company matchPaid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employmentSick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance Maternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeksBaby Bonding Leave: 18 weeksHolidays: 13 paid days per yearApplicants in San Francisco: Qualified applications with arrest or conviction records will be considered for employment in accordance with the San Francisco Fair Chance Ordinance for Employers and the California Fair Chance Act.Note: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA; Seattle, WA, USA; San Francisco, CA, USA.Minimum qualifications:Bachelor's degree or equivalent practical experience.6 years of experience in marketing working across one or more marketing fields (i.e. growth, product marketing, brand marketing, social).Experience managing cross-functional or cross-team projects.Experience in B2B marketing.Experience in marketing analytics, return on investment/financial modeling, or statistical analysis.Experience in communications or events marketing.Preferred qualifications:Experience planning and executing physical and digital B2B events, multi-city roadshows, or scaled field programs.Experience utilizing Salesforce, Marketo, or CRM and marketing automation platforms for event operations and pipeline tracking.Experience analyzing marketing data, budget ROI, and full-funnel metrics to evaluate performance and inform executive strategy.Experience in AI-fluent marketing and event operations, leveraging AI tools/automation to optimize workflows and sales enablement.Experience supporting field, regional, or partner marketing across enterprise cloud, AI/ML technologies, ISVs, or technology segments.Ability to influence and partner with executive Sales leadership, Regional Marketing Leads, Customer Engineering, and cross-functional teams.About The JobWhether you're on a consumer product (like Gmail, Search, Maps, Chrome, Android) or a business product (Google Ads, AdSense, Google Marketing Platform, Analytics), you take part in a complete marketing experience as you lead every facet of the product's journey. From determining positioning, naming, competitive analysis, feature prioritization and external communications, you help shape the product and help it grow a consumer base. This means you work with a cross-functional team across Sales, corporate communications, legal, webmasters, product development, engineering and more. In this role, you'll be involved with product marketing strategy from beginning to end.Know the user. Know the magic. Connect the two. At its core, marketing at Google starts with technology and ends with the user, bringing both together in unconventional ways. Our job is to demonstrate how Google's products solve the world's problems--from the everyday to the epic, from the mundane to the monumental. And we approach marketing in a way that only Google can--changing the game, redefining the medium, making the user the priority, and ultimately, letting the technology speak for itself.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.US: $141000 - $205000 (USD) + 15% bonus target + equity + benefitsResponsibilitiesLearn more about benefits at Google .Lead operational planning, logistics, and production for high-volume roadshows and scalable horizontal field programs across priority growth markets, maximizing reach, revenue and pipeline acceleration.Architect and execute targeted audience acquisition strategies for regional programs; managing registration pacing, promotional email cadences, and direct outreach toolkits to drive high-converting enterprise attendance and minimize event attrition.Direct external event production agencies and steward program budgets while governing end-to-end campaign operations across CRM and marketing automation platforms (Salesforce, Marketo), managing data integrity, full-funnel attribution, and post-event lead routing to accelerate pipeline velocity.Partner closely with Regional Marketing Leads, Sales teams, and Customer Engineering to align regional event calendars, deliver enablement toolkits, and drive post-event follow-up.Source, evaluate, and execute key third-party conference sponsorships and tech association partnerships across growth markets, owning sponsorship agreements, booth/lounge production, and lead capture.Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportun…
