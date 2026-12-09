@@ -9,6 +9,8 @@
 **PDF:** not generated — discover phase, build runs separately
 **Track:** us | **Band:** no_deck
 
+> **Duplicate-requisition note (added post-write):** this is the exact same requisition (gh_jid 8371294, same URL) as `reports/2579-mongodb-growth-marketing-lead-2026-11-11.md`, already evaluated 2026-11-11 (score 3.9/5), already BUILT (resume, cover letter, outreach drafted, "Candidate to send"). `merge-tracker.mjs` correctly declined to create a duplicate tracker row for this report and left the existing #2579 row untouched; this report is kept on disk for audit but no new tracker row or build-queue entry exists for it. The seen-jobs ledger already carried this URL at `stage=built`/`verdict=BUILT`, which correctly took precedence over this run's `--record ... --stage queued` call (monotonic stage logic never regresses from `built`).
+
 ---
 
 ## Machine Summary

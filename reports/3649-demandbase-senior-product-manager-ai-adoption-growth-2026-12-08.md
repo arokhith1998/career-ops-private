@@ -9,6 +9,8 @@
 **PDF:** not generated — discover phase, build runs separately
 **Track:** us | **Band:** no_deck
 
+> **Duplicate-requisition note (added post-write):** this is the same requisition as tracker row #449 (`reports/3606-demandbase-senior-product-manager-ai-adoption-and-growth-2026-12-07.md`, itself a re-eval of an earlier pass), already scored 3.1/5 and already sitting in `data/build-queue.tsv` (tracker_row 449) from a prior run tonight. `merge-tracker.mjs` correctly declined to create a duplicate tracker row for this report; this report is kept on disk for audit but no new tracker row or build-queue entry exists for it. The seen-jobs ledger already carried this URL at `stage=queued` (times_seen=14 before this run), confirming it has been resurfacing across multiple prior runs.
+
 ---
 
 ## Machine Summary
