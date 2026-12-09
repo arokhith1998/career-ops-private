@@ -1,10 +1,41 @@
-# Welcome to your professional community
+# Product Growth Marketing Manager
 
 **Company:** Zoom
 **URL:** https://www.linkedin.com/jobs/view/4471124976
 **Track:** us
 
-Welcome to your professional community
+Product Growth Marketing Manager
+ 
+ Zoom
+
+ San Jose, CA
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Apply
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
  
 
  
@@ -20,9 +51,140 @@ Welcome to your professional community
  
  
  
- Sign in with email
  
  
+ 
+ 
+ 
+ 
+ Join or sign in to find your next job
+ 
+ 
+ 
+ Join to apply for the Product Growth Marketing Manager role at Zoom
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
  
  
  
@@ -33,34 +195,336 @@ Welcome to your professional community
  
  
  
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Product Growth Marketing Manager
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Zoom
+ 
+ 
+ 
+ San Jose, CA
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 17 hours ago
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Over 200 applicants
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ See who Zoom has hired for this role
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Apply
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Join or sign in to find your next job
+ 
+ 
+ 
+ Join to apply for the Product Growth Marketing Manager role at Zoom
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
  New to LinkedIn? Join now
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Explore top LinkedIn content
- 
- 
- Discover relevant posts and expert insights — curated by topic and in one place.
- 
 
  
  
-
  
  
-
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
  
  
  
@@ -73,34 +537,37 @@ Welcome to your professional community
  
  
  
- Career
  
+
  
  
+ Save
  
  
  
  
  
- Productivity
  
  
+
  
+
  
+
  
  
+
  
  
- Finance
  
  
  
  
  
+
  
  
  
- Soft Skills & Emotional Intelligence
  
  
  
@@ -109,57 +576,24 @@ Welcome to your professional community
  
  
  
- Project Management
+ Join or sign in to save this job
  
  
  
+ Join to save Product Growth Marketing Manager at Zoom
  
  
  
  
  
- Education
  
+
  
  
  
  
  
- 
- 
- Technology
- 
- 
- 
- 
- 
- 
- 
- 
- Leadership
- 
- 
- 
- 
- 
- 
- 
- 
- Ecommerce
- 
- 
- 
- 
- 
- 
- 
- 
- Show all
- 
- 
- 
- 
- 
+
  
  
  
@@ -176,50 +610,7 @@ Welcome to your professional community
  
  
  
- Find the right job or internship for you
- 
 
- 
- 
-
- 
- 
-
- 
- 
- 
-
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -230,312 +621,18 @@ Welcome to your professional community
  
  
  
- Engineering
- 
- 
- 
- 
- 
- 
- 
- 
- Business Development
- 
- 
- 
- 
- 
- 
- 
- 
- Finance
- 
- 
- 
- 
- 
- 
- 
- 
- Administrative Assistant
- 
- 
- 
- 
- 
- 
- 
- 
- Retail Associate
- 
- 
- 
- 
- 
- 
- 
- 
- Customer Service
- 
- 
- 
- 
- 
- 
- 
- 
- Operations
- 
- 
- 
- 
- 
- 
- 
- 
- Information Technology
- 
- 
- 
- 
- 
- 
- 
- 
- Marketing
- 
- 
- 
- 
- 
- 
- 
- 
- Human Resources
- 
- 
- 
- 
- 
- 
- 
- 
- Healthcare Service
- 
- 
- 
- 
- 
- 
- 
- 
- Sales
- 
- 
- 
- 
- 
- 
- 
- 
- Program and Project Management
- 
- 
- 
- 
- 
- 
- 
- 
- Accounting
- 
- 
- 
- 
- 
- 
- 
- 
- Arts and Design
- 
- 
- 
- 
- 
- 
- 
- 
- Community and Social Services
- 
- 
- 
- 
- 
- 
- 
- 
- Consulting
- 
- 
- 
- 
- 
- 
- 
- 
- Education
- 
- 
- 
- 
- 
- 
- 
- 
- Entrepreneurship
- 
- 
- 
- 
- 
- 
- 
- 
- Legal
- 
- 
- 
- 
- 
- 
- 
- 
- Media and Communications
- 
- 
- 
- 
- 
- 
- 
- 
- Military and Protective Services
- 
- 
- 
- 
- 
- 
- 
- 
- Product Management
- 
- 
- 
- 
- 
- 
- 
- 
- Purchasing
- 
- 
- 
- 
- 
- 
- 
- 
- Quality Assurance
- 
- 
- 
- 
- 
- 
- 
- 
- Real Estate
- 
- 
- 
- 
- 
- 
- 
- 
- Research
- 
- 
- 
- 
- 
- 
- 
- 
- Support
- 
- 
- 
- 
- 
- 
- 
- 
- Administrative
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- Show more
- 
- 
-
- 
- Show less
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
 
  
  
- Post your job for millions of people to see
- 
- 
- 
- 
- Post a job
+
  
  
  
  
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ Email or phone
  
  
  
@@ -546,16 +643,50 @@ Welcome to your professional community
  
  
  
+
  
- Discover the best software tools
  
  
- Connect with buyers who have first-hand experience to find the best products for you.
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
  
 
  
  
+ 
 
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
  
  
 
@@ -568,125 +699,20 @@ Welcome to your professional community
  
  
  
+
  
- 
- 
- E-Commerce Platforms
- 
- 
- 
- 
- 
- 
- 
- 
- CRM Software
- 
- 
- 
- 
- 
- 
- 
- 
- Human Resources Management Systems
- 
- 
- 
- 
- 
- 
- 
- 
- Recruiting Software
- 
- 
- 
- 
- 
- 
- 
- 
- Sales Intelligence Software
- 
- 
- 
- 
- 
- 
- 
- 
- Project Management Software
- 
- 
- 
- 
- 
- 
- 
- 
- Help Desk Software
- 
- 
- 
- 
- 
- 
- 
- 
- Social Networking Software
- 
- 
- 
- 
- 
- 
- 
- 
- Desktop Publishing Software
- 
- 
- 
- 
- 
- 
- 
- 
- Show all
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ New to LinkedIn? Join now
  
 
  
  
  
  
- Keep your mind sharp with games
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
- Take a break and reconnect with your network through quick daily games.
  
-
- 
- 
-
- 
- 
-
  
  
  
@@ -699,62 +725,13 @@ Welcome to your professional community
  
  
  
- Patches
  
  
+
  
+
  
- 
- 
- 
- 
- Zip
- 
- 
- 
- 
- 
- 
- 
- 
- Mini Sudoku
- 
- 
- 
- 
- 
- 
- 
- 
- Queens
- 
- 
- 
- 
- 
- 
- 
- 
- Tango
- 
- 
- 
- 
- 
- 
- 
- 
- Pinpoint
- 
- 
- 
- 
- 
- 
- 
- 
- Crossclimb
- 
+
  
  
  
@@ -774,16 +751,7 @@ Welcome to your professional community
  
 
  
- 
 
- 
- 
-
- 
- 
-
- 
- 
  
  
  
@@ -796,71 +764,15 @@ Welcome to your professional community
  
  
  
- No more previous content
- 
- 
+
  
  
 
  
  
- 
 
  
- 
- 
- 
- 
- 
- 
- Let the right people know you’re open to work
- 
- 
- With the Open To Work feature, you can privately tell recruiters or publicly share with the LinkedIn community that you are looking for new job opportunities.
- 
- 
- 
- 
 
- 
- 
- 
- 
- Conversations today could lead to opportunity tomorrow
- 
- 
- Sending messages to people you know is a great way to strengthen relationships as you take the next step in your career.
- 
- 
- 
- 
-
- 
- 
- 
- 
- Stay up to date on your industry
- 
- 
- From live videos, to stories, to newsletters and more, LinkedIn is full of ways to stay up to date on the latest discussions in your industry.
- 
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- No more next content
- 
- 
- 
- 
- 
  
 
  
@@ -868,30 +780,23 @@ Welcome to your professional community
  
  
  
+
+ Report this job
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Connect with people who can help
  
 
  
  
  
  
+
  
  
+
  
- Find people you know
+ 
+
+ 
  
  
  
@@ -908,28 +813,9 @@ Welcome to your professional community
  
  
  
- Learn the skills you need to succeed
- 
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
-
- 
- 
- 
- 
- Choose a topic to learn about
+ Use AI to assess how you fit
+ Get AI-powered advice on this job and more exclusive features.
  
  
  
@@ -939,299 +825,31 @@ Welcome to your professional community
  
  
  
+
+ Am I a good fit for this job?
  
  
- Business Analysis and Strategy
  
- 2,290+ courses
  
+
+ Tailor my resume
  
  
  
  
- Business Software and Tools
  
- 3,330+ courses
  
  
  
  
+
  
- Career Development
+
  
- 750+ courses
+
  
  
- 
- 
- 
- Customer Service
- 
- 370+ courses
- 
- 
- 
- 
- 
- Diversity, Equity, and Inclusion (DEI)
- 
- 340+ courses
- 
- 
- 
- 
- 
- Finance and Accounting
- 
- 450+ courses
- 
- 
- 
- 
- 
- Human Resources
- 
- 960+ courses
- 
- 
- 
- 
- 
- Leadership and Management
- 
- 3,020+ courses
- 
- 
- 
- 
- 
- Marketing
- 
- 1,270+ course
- 
- 
- 
- 
- 
- Professional Development
- 
- 2,970+ courses
- 
- 
- 
- 
- 
- Project Management
- 
- 850+ courses
- 
- 
- 
- 
- 
- Sales
- 
- 400+ courses
- 
- 
- 
- 
- 
- Small Business and Entrepreneurship
- 
- 450+ courses
- 
- 
- 
- 
- 
- Training and Education
- 
- 390+ courses
- 
- 
- 
- 
- 
- AEC
- 
- 1,570+ course
- 
- 
- 
- 
- 
- Animation and Illustration
- 
- 1,880+ course
- 
- 
- 
- 
- 
- Audio and Music
- 
- 430+ courses
- 
- 
- 
- 
- 
- Graphic Design
- 
- 1,170+ course
- 
- 
- 
- 
- 
- Motion Graphics and VFX
- 
- 930+ courses
- 
- 
- 
- 
- 
- Photography
- 
- 1,190+ course
- 
- 
- 
- 
- 
- Product and Manufacturing
- 
- 1,580+ course
- 
- 
- 
- 
- 
- User Experience
- 
- 720+ courses
- 
- 
- 
- 
- 
- Video
- 
- 730+ courses
- 
- 
- 
- 
- 
- Visualization and Real-Time
- 
- 1,370+ course
- 
- 
- 
- 
- 
- Web Design
- 
- 590+ courses
- 
- 
- 
- 
- 
- Artificial Intelligence (AI)
- 
- 710+ courses
- 
- 
- 
- 
- 
- Cloud Computing
- 
- 1,980+ course
- 
- 
- 
- 
- 
- Cybersecurity
- 
- 1,560+ course
- 
- 
- 
- 
- 
- Data Science
- 
- 2,150+ courses
- 
- 
- 
- 
- 
- Database Management
- 
- 670+ courses
- 
- 
- 
- 
- 
- DevOps
- 
- 740+ courses
- 
- 
- 
- 
- 
- Hardware
- 
- 120+ courses
- 
- 
- 
- 
- 
- IT Help Desk
- 
- 440+ courses
- 
- 
- 
- 
- 
- Mobile Development
- 
- 520+ courses
- 
- 
- 
- 
- 
- Network and System Administration
- 
- 1,440+ course
- 
- 
- 
- 
- 
- Software Development
- 
- 3,860+ courses
- 
- 
- 
- 
- 
- Web Development
- 
- 2,220+ courses
+
  
  
  
@@ -1251,8 +869,7 @@ Welcome to your professional community
  
  
  
- 
- 
+ Sign in to access AI-powered advices
  
  
  
@@ -1266,105 +883,6 @@ Welcome to your professional community
  
  
 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- Who is LinkedIn for?
- 
- 
- Anyone looking to navigate their professional life.
- 
- 
- 
- 
- 
- 
- 
- 
- Find a coworker or classmate
- 
- 
- 
- 
-
- 
- 
- 
- 
- Find a new job
- 
- 
- 
- 
-
- 
- 
- 
- 
- Find a course or training
- 
- 
- 
- 
-
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- Join your colleagues, classmates, and friends on LinkedIn
- 
-
- 
- 
- 
- 
- Get started
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -1381,191 +899,513 @@ Welcome to your professional community
  
  
  
+
  
- General
  
  
  
  
- Sign Up
+
  
  
  
  
- Help Center
  
  
+
  
  
- About
+
  
  
  
  
- Press
  
+ Email or phone
  
  
  
- Blog
  
  
  
+
  
- Careers
  
  
+
  
  
- Developers
  
  
+ Password
  
  
  
  
- Browse LinkedIn
+ Show
  
  
  
+
  
- Learning
  
  
+
  
+
  
- Jobs
+
  
+ Forgot password?
+
  
  
+ Sign in
  
- Games
  
  
  
+
  
- Mobile
  
  
+
+ Sign in with Email
  
+
  
- Services
  
+ or
  
  
+
  
- Products
  
  
+
  
  
- Top Companies
  
  
  
+
  
- Top Startups
+ New to LinkedIn? Join now
  
+
  
  
  
- Top Colleges
  
  
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
  
  
- Business Solutions
  
  
+
  
  
- Talent
  
  
  
  
- Marketing
  
+
  
  
  
- Sales
  
  
  
  
- Learning
+
  
+
  
+
  
  
+
  
  
- Directories
  
  
  
  
- Members
  
+
  
  
  
- Jobs
  
  
  
  
- Companies
  
  
  
  
- Featured
+ Sign in to evaluate your skills
  
  
  
  
- Learning
  
  
+
  
  
- Posts
  
  
  
+
  
- Articles
  
  
  
  
- Schools
  
  
  
  
- News
  
  
+
  
  
- News Letters
  
  
+
  
  
- Services
  
  
  
+
  
- Products
  
  
  
  
- People Search
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
+ 
+ 
+ 
+ 
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sign in to tailor your resume
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
+ 
+ 
+ 
+ 
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ What You Can ExpectZoom's AI products are growing fast - and we need someone equally fast to help fuel that growth. We're hiring a Product Growth Marketing Manager who thinks like a founder, moves like a creator, and lives at the intersection of AI and user obsession. You'll be marketing Zoom AI Services (ZAS) - which means you need to deeply understand how AI works, how people adopt it, and how to make cutting-edge technology feel approachable. This is not a "make the deck pretty" gig. This is a build-it, ship-it, measure-it, do-it-again kind of role - and we want someone who wouldn't have it any other way.About The TeamZoom is building a new AI-native way to work—helping users move faster from conversation and ideation to polished, editable deliverables. As these products grow, this role will help more users understand its value and adopt it in their daily work. We're a product-led team looking for someone with sharp product judgment, hands-on content execution, and a genuine understanding of how people work and what earns their attention.ResponsibilitiesRunning growth experiments from zero to results - you own the idea, the launch, the data, and the next move. No red tape, no waiting around.Showing up where our users already are - TikTok, Instagram, LinkedIn, YouTube, podcasts, niche communities. You know the landscape because you live in it.Creating content that people actually stop scrolling for - short-form video, social posts, blogs, threads, whatever format wins. You'll figure it out, then do more of it.Partnering with Product, Engineering, and Design to turn product features into stories real people care about.Leveraging AI tools to move faster and smarter - you'll use generative AI, automation platforms, and AI-driven analytics to supercharge your workflow. If you're not already experimenting with AI in your day-to-day, this isn't the role for you.Living in the data - funnel metrics, engagement rates, conversion signals. You'll know what's working, what's not, and you'll act on it fast.Being the voice of the user in every room you walk into - bringing outside-in perspective to launches, campaigns, and strategy.What We're Looking ForYou have a computer science/engineering degree or relevant experience in software development / developer relations. You have 2+ years of experience in growth marketing, product marketing, community building, content creation, or a related entrepreneurial hustle - with real, measurable results across the full funnel.Startup DNA runs in your blood. You've worked at a small company, launched a side project, built something from nothing, freelanced your way through a problem - whatever it was, you operated like "creating a startup."You have hands-on experience with AI-generated content, workflows, and analytics.You're social-media native and understand how audiences, content formats, and distribution differ across TikTok, Instagram Reels, YouTube, X, Reddit, and LinkedIn—with demonstrated depth on multiple platforms.You bias toward action. You ship fast, learn faster, and aren't afraid to fail in public. You're comfortable operating in ambiguity with minimal hand-holding.You communicate with clarity and impact. Written, verbal, visual - you can make complex ideas simple and compelling.Location: We are open to remote candidates in the US, or hybrid at our San Jose or Seattle offices.Salary Range Or On Target Earnings$76,800.00 - $186,200.00In addition to the base salary and/or OTE listed Zoom has a Total Direct Compensation philosophy that takes into consideration; base salary, bonus and equity value.Note: Starting pay will be based on a number of factors and commensurate with qualifications & experience.We also have a location based compensation structure; there may be a different range for candidates in this and other locations.Ways of WorkingOur structured hybrid approach is centered around our offices and remote work environments. The work style of each role, Hybrid, Remote, or In-Person is indicated in the job description/posting.BenefitsAs part of our award-winning workplace culture and commitment to delivering happiness, our benefits program offers a variety of perks, benefits, and options to help employees maintain their physical, mental, emotional, and financial health; support work-life balance; and contribute to their community in meaningful ways. Click Learn for more information.About UsZoomies help people …

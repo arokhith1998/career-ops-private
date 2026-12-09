@@ -1,10 +1,41 @@
-# Welcome to your professional community
+# Senior Product Marketing Manager, Construction
 
 **Company:** Hover
 **URL:** https://www.linkedin.com/jobs/view/4500222956
 **Track:** us
 
-Welcome to your professional community
+Senior Product Marketing Manager, Construction
+ 
+ Hover
+
+ San Francisco, CA
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Apply
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
  
 
  
@@ -20,9 +51,140 @@ Welcome to your professional community
  
  
  
- Sign in with email
  
  
+ 
+ 
+ 
+ 
+ Join or sign in to find your next job
+ 
+ 
+ 
+ Join to apply for the Senior Product Marketing Manager, Construction role at Hover
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
  
  
  
@@ -33,34 +195,336 @@ Welcome to your professional community
  
  
  
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Senior Product Marketing Manager, Construction
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Hover
+ 
+ 
+ 
+ San Francisco, CA
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 49 minutes ago
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Be among the first 25 applicants
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ See who Hover has hired for this role
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Apply
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Join or sign in to find your next job
+ 
+ 
+ 
+ Join to apply for the Senior Product Marketing Manager, Construction role at Hover
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
  New to LinkedIn? Join now
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Explore top LinkedIn content
- 
- 
- Discover relevant posts and expert insights — curated by topic and in one place.
- 
 
  
  
-
  
  
-
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
  
  
  
@@ -73,34 +537,37 @@ Welcome to your professional community
  
  
  
- Career
  
+
  
  
+ Save
  
  
  
  
  
- Productivity
  
  
+
  
+
  
+
  
  
+
  
  
- Finance
  
  
  
  
  
+
  
  
  
- Soft Skills & Emotional Intelligence
  
  
  
@@ -109,57 +576,24 @@ Welcome to your professional community
  
  
  
- Project Management
+ Join or sign in to save this job
  
  
  
+ Join to save Senior Product Marketing Manager, Construction at Hover
  
  
  
  
  
- Education
  
+
  
  
  
  
  
- 
- 
- Technology
- 
- 
- 
- 
- 
- 
- 
- 
- Leadership
- 
- 
- 
- 
- 
- 
- 
- 
- Ecommerce
- 
- 
- 
- 
- 
- 
- 
- 
- Show all
- 
- 
- 
- 
- 
+
  
  
  
@@ -176,50 +610,7 @@ Welcome to your professional community
  
  
  
- Find the right job or internship for you
- 
 
- 
- 
-
- 
- 
-
- 
- 
- 
-
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -230,312 +621,18 @@ Welcome to your professional community
  
  
  
- Engineering
- 
- 
- 
- 
- 
- 
- 
- 
- Business Development
- 
- 
- 
- 
- 
- 
- 
- 
- Finance
- 
- 
- 
- 
- 
- 
- 
- 
- Administrative Assistant
- 
- 
- 
- 
- 
- 
- 
- 
- Retail Associate
- 
- 
- 
- 
- 
- 
- 
- 
- Customer Service
- 
- 
- 
- 
- 
- 
- 
- 
- Operations
- 
- 
- 
- 
- 
- 
- 
- 
- Information Technology
- 
- 
- 
- 
- 
- 
- 
- 
- Marketing
- 
- 
- 
- 
- 
- 
- 
- 
- Human Resources
- 
- 
- 
- 
- 
- 
- 
- 
- Healthcare Service
- 
- 
- 
- 
- 
- 
- 
- 
- Sales
- 
- 
- 
- 
- 
- 
- 
- 
- Program and Project Management
- 
- 
- 
- 
- 
- 
- 
- 
- Accounting
- 
- 
- 
- 
- 
- 
- 
- 
- Arts and Design
- 
- 
- 
- 
- 
- 
- 
- 
- Community and Social Services
- 
- 
- 
- 
- 
- 
- 
- 
- Consulting
- 
- 
- 
- 
- 
- 
- 
- 
- Education
- 
- 
- 
- 
- 
- 
- 
- 
- Entrepreneurship
- 
- 
- 
- 
- 
- 
- 
- 
- Legal
- 
- 
- 
- 
- 
- 
- 
- 
- Media and Communications
- 
- 
- 
- 
- 
- 
- 
- 
- Military and Protective Services
- 
- 
- 
- 
- 
- 
- 
- 
- Product Management
- 
- 
- 
- 
- 
- 
- 
- 
- Purchasing
- 
- 
- 
- 
- 
- 
- 
- 
- Quality Assurance
- 
- 
- 
- 
- 
- 
- 
- 
- Real Estate
- 
- 
- 
- 
- 
- 
- 
- 
- Research
- 
- 
- 
- 
- 
- 
- 
- 
- Support
- 
- 
- 
- 
- 
- 
- 
- 
- Administrative
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- Show more
- 
- 
-
- 
- Show less
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
 
  
  
- Post your job for millions of people to see
- 
- 
- 
- 
- Post a job
+
  
  
  
  
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ Email or phone
  
  
  
@@ -546,16 +643,50 @@ Welcome to your professional community
  
  
  
+
  
- Discover the best software tools
  
  
- Connect with buyers who have first-hand experience to find the best products for you.
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
  
 
  
  
+ 
 
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
  
  
 
@@ -568,125 +699,20 @@ Welcome to your professional community
  
  
  
+
  
- 
- 
- E-Commerce Platforms
- 
- 
- 
- 
- 
- 
- 
- 
- CRM Software
- 
- 
- 
- 
- 
- 
- 
- 
- Human Resources Management Systems
- 
- 
- 
- 
- 
- 
- 
- 
- Recruiting Software
- 
- 
- 
- 
- 
- 
- 
- 
- Sales Intelligence Software
- 
- 
- 
- 
- 
- 
- 
- 
- Project Management Software
- 
- 
- 
- 
- 
- 
- 
- 
- Help Desk Software
- 
- 
- 
- 
- 
- 
- 
- 
- Social Networking Software
- 
- 
- 
- 
- 
- 
- 
- 
- Desktop Publishing Software
- 
- 
- 
- 
- 
- 
- 
- 
- Show all
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ New to LinkedIn? Join now
  
 
  
  
  
  
- Keep your mind sharp with games
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
- Take a break and reconnect with your network through quick daily games.
  
-
- 
- 
-
- 
- 
-
  
  
  
@@ -699,62 +725,13 @@ Welcome to your professional community
  
  
  
- Patches
  
  
+
  
+
  
- 
- 
- 
- 
- Zip
- 
- 
- 
- 
- 
- 
- 
- 
- Mini Sudoku
- 
- 
- 
- 
- 
- 
- 
- 
- Queens
- 
- 
- 
- 
- 
- 
- 
- 
- Tango
- 
- 
- 
- 
- 
- 
- 
- 
- Pinpoint
- 
- 
- 
- 
- 
- 
- 
- 
- Crossclimb
- 
+
  
  
  
@@ -774,491 +751,6 @@ Welcome to your professional community
  
 
  
- 
-
- 
- 
-
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
-
- 
- 
- 
- No more previous content
- 
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- Let the right people know you’re open to work
- 
- 
- With the Open To Work feature, you can privately tell recruiters or publicly share with the LinkedIn community that you are looking for new job opportunities.
- 
- 
- 
- 
-
- 
- 
- 
- 
- Conversations today could lead to opportunity tomorrow
- 
- 
- Sending messages to people you know is a great way to strengthen relationships as you take the next step in your career.
- 
- 
- 
- 
-
- 
- 
- 
- 
- Stay up to date on your industry
- 
- 
- From live videos, to stories, to newsletters and more, LinkedIn is full of ways to stay up to date on the latest discussions in your industry.
- 
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- No more next content
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Connect with people who can help
- 
-
- 
- 
- 
- 
- 
- 
- 
- Find people you know
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- Learn the skills you need to succeed
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
-
- 
- 
- 
- 
- Choose a topic to learn about
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- Business Analysis and Strategy
- 
- 2,290+ courses
- 
- 
- 
- 
- 
- Business Software and Tools
- 
- 3,330+ courses
- 
- 
- 
- 
- 
- Career Development
- 
- 750+ courses
- 
- 
- 
- 
- 
- Customer Service
- 
- 370+ courses
- 
- 
- 
- 
- 
- Diversity, Equity, and Inclusion (DEI)
- 
- 340+ courses
- 
- 
- 
- 
- 
- Finance and Accounting
- 
- 450+ courses
- 
- 
- 
- 
- 
- Human Resources
- 
- 960+ courses
- 
- 
- 
- 
- 
- Leadership and Management
- 
- 3,020+ courses
- 
- 
- 
- 
- 
- Marketing
- 
- 1,270+ course
- 
- 
- 
- 
- 
- Professional Development
- 
- 2,970+ courses
- 
- 
- 
- 
- 
- Project Management
- 
- 850+ courses
- 
- 
- 
- 
- 
- Sales
- 
- 400+ courses
- 
- 
- 
- 
- 
- Small Business and Entrepreneurship
- 
- 450+ courses
- 
- 
- 
- 
- 
- Training and Education
- 
- 390+ courses
- 
- 
- 
- 
- 
- AEC
- 
- 1,570+ course
- 
- 
- 
- 
- 
- Animation and Illustration
- 
- 1,880+ course
- 
- 
- 
- 
- 
- Audio and Music
- 
- 430+ courses
- 
- 
- 
- 
- 
- Graphic Design
- 
- 1,170+ course
- 
- 
- 
- 
- 
- Motion Graphics and VFX
- 
- 930+ courses
- 
- 
- 
- 
- 
- Photography
- 
- 1,190+ course
- 
- 
- 
- 
- 
- Product and Manufacturing
- 
- 1,580+ course
- 
- 
- 
- 
- 
- User Experience
- 
- 720+ courses
- 
- 
- 
- 
- 
- Video
- 
- 730+ courses
- 
- 
- 
- 
- 
- Visualization and Real-Time
- 
- 1,370+ course
- 
- 
- 
- 
- 
- Web Design
- 
- 590+ courses
- 
- 
- 
- 
- 
- Artificial Intelligence (AI)
- 
- 710+ courses
- 
- 
- 
- 
- 
- Cloud Computing
- 
- 1,980+ course
- 
- 
- 
- 
- 
- Cybersecurity
- 
- 1,560+ course
- 
- 
- 
- 
- 
- Data Science
- 
- 2,150+ courses
- 
- 
- 
- 
- 
- Database Management
- 
- 670+ courses
- 
- 
- 
- 
- 
- DevOps
- 
- 740+ courses
- 
- 
- 
- 
- 
- Hardware
- 
- 120+ courses
- 
- 
- 
- 
- 
- IT Help Desk
- 
- 440+ courses
- 
- 
- 
- 
- 
- Mobile Development
- 
- 520+ courses
- 
- 
- 
- 
- 
- Network and System Administration
- 
- 1,440+ course
- 
- 
- 
- 
- 
- Software Development
- 
- 3,860+ courses
- 
- 
- 
- 
- 
- Web Development
- 
- 2,220+ courses
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
 
  
  
@@ -1275,42 +767,21 @@ Welcome to your professional community
 
  
  
- 
- Who is LinkedIn for?
- 
- 
- Anyone looking to navigate their professional life.
+
  
  
+
  
- 
- 
- 
- 
- 
- Find a coworker or classmate
- 
- 
- 
+
  
 
  
  
  
  
- Find a new job
- 
- 
- 
  
 
- 
- 
- 
- 
- Find a course or training
- 
- 
+ Report this job
  
  
 
@@ -1321,23 +792,17 @@ Welcome to your professional community
 
  
  
+
  
- 
- 
- 
- 
- 
- Join your colleagues, classmates, and friends on LinkedIn
  
 
  
  
  
  
- Get started
+
  
- 
- 
+
  
  
  
@@ -1346,31 +811,15 @@ Welcome to your professional community
 
  
  
+
  
  
  
  
  
+
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
  
  
  
@@ -1379,193 +828,4 @@ Welcome to your professional community
 
  
  
- 
- 
- 
- General
- 
- 
- 
- 
- Sign Up
- 
- 
- 
- 
- Help Center
- 
- 
- 
- 
- About
- 
- 
- 
- 
- Press
- 
- 
- 
- 
- Blog
- 
- 
- 
- 
- Careers
- 
- 
- 
- 
- Developers
- 
- 
- 
- 
- 
- 
- Browse LinkedIn
- 
- 
- 
- 
- Learning
- 
- 
- 
- 
- Jobs
- 
- 
- 
- 
- Games
- 
- 
- 
- 
- Mobile
- 
- 
- 
- 
- Services
- 
- 
- 
- 
- Products
- 
- 
- 
- 
- Top Companies
- 
- 
- 
- 
- Top Startups
- 
- 
- 
- 
- Top Colleges
- 
- 
- 
- 
- 
- 
- Business Solutions
- 
- 
- 
- 
- Talent
- 
- 
- 
- 
- Marketing
- 
- 
- 
- 
- Sales
- 
- 
- 
- 
- Learning
- 
- 
- 
- 
- 
- 
- Directories
- 
- 
- 
- 
- Members
- 
- 
- 
- 
- Jobs
- 
- 
- 
- 
- Companies
- 
- 
- 
- 
- Featured
- 
- 
- 
- 
- Learning
- 
- 
- 
- 
- Posts
- 
- 
- 
- 
- Articles
- 
- 
- 
- 
- Schools
- 
- 
- 
- 
- News
- 
- 
- 
- 
- News Letters
- 
- 
- 
- 
- Services
- 
- 
- 
- 
- Products
- 
- 
- 
- 
- People Search
+ Hover helps people design, improve, and protect the properties they love. With proprietary AI built on over a decade of real property data, Hover answers age-old questions like “What will it look like?” and “What will it cost?” Homeowners, contractors, and insurance professionals rely on Hover to get fully measured, accurate, and interactive 3D models of any property — all from a smartphone scan in minutes.At Hover, we’re driven by curiosity, purpose, and a shared commitment to serving our customers, communities, and each other. We believe the best ideas come from diverse perspectives and are proud to cultivate an inclusive, high-performance culture that inspires growth, accountability, and excellence. Backed by leading investors like Google Ventures and Menlo Ventures, and trusted by industry leaders including Travelers, State Farm, and Nationwide — we’re redefining how people understand and interact with their spaces.Why Hover wants youContractors use Hover to go from first visit to signed contract: design the project in 3D, build an estimate in minutes, and close with an agreement. Product moves fast across all three, and every launch has to land with sales reps in the field, with customer success, and with the contractors who use it every day. We are hiring a Senior Product Marketing Manager to own go-to-market for that whole workflow.You will be the marketing partner to our Principal Product Manager for the construction suite. That means you own the launch calendar, the narrative, and the enablement that turn roadmap into adoption and revenue. This is a senior role with a lot of autonomy on a small team. The messaging, the launch tiering, and the enablement playbooks are yours to shape, and the work reaches the executive team because construction revenue depends on it. Sit within the Marketing organization and work directly with product, sales, customer success, growth marketing, and enablement.You will contribute byYou Will Turn The Construction Roadmap Into Adoption And Revenue, Owning The Narrative, The Launch Plan, And The Enablement Behind Every Release. Day To Day, You WillOwn go-to-market for our construction product suite across Design, Estimates, and Agreements, from positioning and launch planning through enablement and adoption.Partner with Product to stay close to the roadmap, tier each release, and decide what needs a full launch and what needs a quiet rollout.Build the construction narrative and messaging framework, then turning it into sales decks, one-pagers, demo scripts, web copy, email, and in-app messaging.Enable sales and customer success on every launch with talk tracks, objection handling, product training, and rollout briefs they can use without asking for help.Run campaign kickoffs that give channel owners the framing, structure, and language, then work with growth, lifecycle, events, and enterprise marketing to carry it across channels.Build competitive and market intelligence through win/loss reviews, customer calls, and field feedback, and turning it into recommendations for Product and for messaging.Track adoption, funnel, and revenue impact for every launch, manage feature rollouts and sunsets with care, and adjust plans based on what the numbers say. Using AI tooling to scale briefs, content, and enablement without scaling headcount to match.Lead projects that span both construction and insurance, including brand-level work, and keeping the story consistent across both verticals.Your background includes5+ years of B2B product marketing experience, with a track record of taking products and features from concept to adoption.Hands-on go-to-market experience, including positioning, messaging, launch planning, and inputs to pricing and packaging.Experience enabling sales teams, ideally on a workflow or technical product where reps need to explain value quickly.Experience in a high growth environment where you owned a broad scope and executed independently.Exceptional written communication and the ability to turn complex product detail into clear, audience-specific stories.Comfort working shoulder to shoulder with product managers and engineers on roadmap tradeoffs, including pushing back when it matters.A data-driven approach to measuring adoption, funnel conversion, and campaign performance.Genuine curiosity and eagerness to use AI tools to boost and optimize marketing execution.Nice-to-havesConstruction, building products, home services, or field service software industry experience.Experience marketing a product with both a self-serve motion and a sales-led motion.Familiarity with estimating, proposal, CRM, or design visualization tools.Experience building launch tiering or enablement programs from the ground up.BenefitsCompensation - Competitive salary and meaningful equity in a fast-growing companyHealthcare - Comprehensive medical, dental, and vision coverage for you and dependentsPaid Time Off - Unlimited and flexible vacation policy Paid Family Leave - We support work/life balance and offer generous paid parental and new child bonding leave Mandatory Self-Care Days - A day set aside each month to allow employees to recharge Remote Wellbeing Resources - We provide recurring fitness classes, meditation/ mindfulness tools, virtual therapy, and family planning assistance Learning - We encourage continued education and will help cover the cost of management training, conferences, workshops, or certificationsHybrid roles at HoverHover has Hubs in San Francisco and New York City, where we expect that all employees living within a 50-mile radius of our offices will come into their local Hover office at least three times a week to build rapport and foster organic connection. At this time, Hover is not considering fully remote roles.The US base salary range for this full-time position is $179,000-$221,000 annually. Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all applicable US locations. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruiter can shar…

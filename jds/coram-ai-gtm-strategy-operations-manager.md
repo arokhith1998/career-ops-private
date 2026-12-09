@@ -1,10 +1,26 @@
-# Welcome to your professional community
+# GTM Strategy & Operations Manager
 
 **Company:** Coram AI
 **URL:** https://www.linkedin.com/jobs/view/4500041266
 **Track:** us
 
-Welcome to your professional community
+GTM Strategy & Operations Manager
+ 
+ Coram AI
+
+ Sunnyvale, CA
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Apply
+ 
  
 
  
@@ -16,13 +32,159 @@ Welcome to your professional community
  
 
  
- Continue with GoogleContinue with Google
+
+ 
+
+ 
+ 
+
  
  
  
- Sign in with email
  
  
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Join or sign in to find your next job
+ 
+ 
+ 
+ Join to apply for the GTM Strategy & Operations Manager role at Coram AI
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
  
  
  
@@ -33,34 +195,333 @@ Welcome to your professional community
  
  
  
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ GTM Strategy & Operations Manager
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Coram AI
+ 
+ 
+ 
+ Sunnyvale, CA
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 12 hours ago
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 54 applicants
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ See who Coram AI has hired for this role
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ Apply
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Join or sign in to find your next job
+ 
+ 
+ 
+ Join to apply for the GTM Strategy & Operations Manager role at Coram AI
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
  New to LinkedIn? Join now
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Explore top LinkedIn content
- 
- 
- Discover relevant posts and expert insights — curated by topic and in one place.
- 
 
  
  
-
  
  
-
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
  
  
  
@@ -73,34 +534,37 @@ Welcome to your professional community
  
  
  
- Career
  
+
  
  
+ Save
  
  
  
  
  
- Productivity
  
  
+
  
+
  
+
  
  
+
  
  
- Finance
  
  
  
  
  
+
  
  
  
- Soft Skills & Emotional Intelligence
  
  
  
@@ -109,57 +573,24 @@ Welcome to your professional community
  
  
  
- Project Management
+ Join or sign in to save this job
  
  
  
+ Join to save GTM Strategy & Operations Manager at Coram AI
  
  
  
  
  
- Education
  
+
  
  
  
  
  
- 
- 
- Technology
- 
- 
- 
- 
- 
- 
- 
- 
- Leadership
- 
- 
- 
- 
- 
- 
- 
- 
- Ecommerce
- 
- 
- 
- 
- 
- 
- 
- 
- Show all
- 
- 
- 
- 
- 
+
  
  
  
@@ -176,50 +607,7 @@ Welcome to your professional community
  
  
  
- Find the right job or internship for you
- 
 
- 
- 
-
- 
- 
-
- 
- 
- 
-
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -230,312 +618,18 @@ Welcome to your professional community
  
  
  
- Engineering
- 
- 
- 
- 
- 
- 
- 
- 
- Business Development
- 
- 
- 
- 
- 
- 
- 
- 
- Finance
- 
- 
- 
- 
- 
- 
- 
- 
- Administrative Assistant
- 
- 
- 
- 
- 
- 
- 
- 
- Retail Associate
- 
- 
- 
- 
- 
- 
- 
- 
- Customer Service
- 
- 
- 
- 
- 
- 
- 
- 
- Operations
- 
- 
- 
- 
- 
- 
- 
- 
- Information Technology
- 
- 
- 
- 
- 
- 
- 
- 
- Marketing
- 
- 
- 
- 
- 
- 
- 
- 
- Human Resources
- 
- 
- 
- 
- 
- 
- 
- 
- Healthcare Service
- 
- 
- 
- 
- 
- 
- 
- 
- Sales
- 
- 
- 
- 
- 
- 
- 
- 
- Program and Project Management
- 
- 
- 
- 
- 
- 
- 
- 
- Accounting
- 
- 
- 
- 
- 
- 
- 
- 
- Arts and Design
- 
- 
- 
- 
- 
- 
- 
- 
- Community and Social Services
- 
- 
- 
- 
- 
- 
- 
- 
- Consulting
- 
- 
- 
- 
- 
- 
- 
- 
- Education
- 
- 
- 
- 
- 
- 
- 
- 
- Entrepreneurship
- 
- 
- 
- 
- 
- 
- 
- 
- Legal
- 
- 
- 
- 
- 
- 
- 
- 
- Media and Communications
- 
- 
- 
- 
- 
- 
- 
- 
- Military and Protective Services
- 
- 
- 
- 
- 
- 
- 
- 
- Product Management
- 
- 
- 
- 
- 
- 
- 
- 
- Purchasing
- 
- 
- 
- 
- 
- 
- 
- 
- Quality Assurance
- 
- 
- 
- 
- 
- 
- 
- 
- Real Estate
- 
- 
- 
- 
- 
- 
- 
- 
- Research
- 
- 
- 
- 
- 
- 
- 
- 
- Support
- 
- 
- 
- 
- 
- 
- 
- 
- Administrative
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- Show more
- 
- 
-
- 
- Show less
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
 
  
  
- Post your job for millions of people to see
- 
- 
- 
- 
- Post a job
+
  
  
  
  
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ Email or phone
  
  
  
@@ -546,16 +640,50 @@ Welcome to your professional community
  
  
  
+
  
- Discover the best software tools
  
  
- Connect with buyers who have first-hand experience to find the best products for you.
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
  
 
  
  
+ 
 
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
  
  
 
@@ -568,125 +696,20 @@ Welcome to your professional community
  
  
  
+
  
- 
- 
- E-Commerce Platforms
- 
- 
- 
- 
- 
- 
- 
- 
- CRM Software
- 
- 
- 
- 
- 
- 
- 
- 
- Human Resources Management Systems
- 
- 
- 
- 
- 
- 
- 
- 
- Recruiting Software
- 
- 
- 
- 
- 
- 
- 
- 
- Sales Intelligence Software
- 
- 
- 
- 
- 
- 
- 
- 
- Project Management Software
- 
- 
- 
- 
- 
- 
- 
- 
- Help Desk Software
- 
- 
- 
- 
- 
- 
- 
- 
- Social Networking Software
- 
- 
- 
- 
- 
- 
- 
- 
- Desktop Publishing Software
- 
- 
- 
- 
- 
- 
- 
- 
- Show all
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ New to LinkedIn? Join now
  
 
  
  
  
  
- Keep your mind sharp with games
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
- Take a break and reconnect with your network through quick daily games.
  
-
- 
- 
-
- 
- 
-
  
  
  
@@ -699,62 +722,13 @@ Welcome to your professional community
  
  
  
- Patches
  
  
+
  
+
  
- 
- 
- 
- 
- Zip
- 
- 
- 
- 
- 
- 
- 
- 
- Mini Sudoku
- 
- 
- 
- 
- 
- 
- 
- 
- Queens
- 
- 
- 
- 
- 
- 
- 
- 
- Tango
- 
- 
- 
- 
- 
- 
- 
- 
- Pinpoint
- 
- 
- 
- 
- 
- 
- 
- 
- Crossclimb
- 
+
  
  
  
@@ -774,16 +748,7 @@ Welcome to your professional community
  
 
  
- 
 
- 
- 
-
- 
- 
-
- 
- 
  
  
  
@@ -796,71 +761,15 @@ Welcome to your professional community
  
  
  
- No more previous content
- 
- 
+
  
  
 
  
  
- 
 
  
- 
- 
- 
- 
- 
- 
- Let the right people know you’re open to work
- 
- 
- With the Open To Work feature, you can privately tell recruiters or publicly share with the LinkedIn community that you are looking for new job opportunities.
- 
- 
- 
- 
 
- 
- 
- 
- 
- Conversations today could lead to opportunity tomorrow
- 
- 
- Sending messages to people you know is a great way to strengthen relationships as you take the next step in your career.
- 
- 
- 
- 
-
- 
- 
- 
- 
- Stay up to date on your industry
- 
- 
- From live videos, to stories, to newsletters and more, LinkedIn is full of ways to stay up to date on the latest discussions in your industry.
- 
- 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- No more next content
- 
- 
- 
- 
- 
  
 
  
@@ -868,30 +777,23 @@ Welcome to your professional community
  
  
  
+
+ Report this job
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Connect with people who can help
  
 
  
  
  
  
+
  
  
+
  
- Find people you know
+ 
+
+ 
  
  
  
@@ -908,28 +810,9 @@ Welcome to your professional community
  
  
  
- Learn the skills you need to succeed
- 
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
-
- 
- 
- 
- 
- Choose a topic to learn about
+ Use AI to assess how you fit
+ Get AI-powered advice on this job and more exclusive features.
  
  
  
@@ -939,299 +822,31 @@ Welcome to your professional community
  
  
  
+
+ Am I a good fit for this job?
  
  
- Business Analysis and Strategy
  
- 2,290+ courses
  
+
+ Tailor my resume
  
  
  
  
- Business Software and Tools
  
- 3,330+ courses
  
  
  
  
+
  
- Career Development
+
  
- 750+ courses
+
  
  
- 
- 
- 
- Customer Service
- 
- 370+ courses
- 
- 
- 
- 
- 
- Diversity, Equity, and Inclusion (DEI)
- 
- 340+ courses
- 
- 
- 
- 
- 
- Finance and Accounting
- 
- 450+ courses
- 
- 
- 
- 
- 
- Human Resources
- 
- 960+ courses
- 
- 
- 
- 
- 
- Leadership and Management
- 
- 3,020+ courses
- 
- 
- 
- 
- 
- Marketing
- 
- 1,270+ course
- 
- 
- 
- 
- 
- Professional Development
- 
- 2,970+ courses
- 
- 
- 
- 
- 
- Project Management
- 
- 850+ courses
- 
- 
- 
- 
- 
- Sales
- 
- 400+ courses
- 
- 
- 
- 
- 
- Small Business and Entrepreneurship
- 
- 450+ courses
- 
- 
- 
- 
- 
- Training and Education
- 
- 390+ courses
- 
- 
- 
- 
- 
- AEC
- 
- 1,570+ course
- 
- 
- 
- 
- 
- Animation and Illustration
- 
- 1,880+ course
- 
- 
- 
- 
- 
- Audio and Music
- 
- 430+ courses
- 
- 
- 
- 
- 
- Graphic Design
- 
- 1,170+ course
- 
- 
- 
- 
- 
- Motion Graphics and VFX
- 
- 930+ courses
- 
- 
- 
- 
- 
- Photography
- 
- 1,190+ course
- 
- 
- 
- 
- 
- Product and Manufacturing
- 
- 1,580+ course
- 
- 
- 
- 
- 
- User Experience
- 
- 720+ courses
- 
- 
- 
- 
- 
- Video
- 
- 730+ courses
- 
- 
- 
- 
- 
- Visualization and Real-Time
- 
- 1,370+ course
- 
- 
- 
- 
- 
- Web Design
- 
- 590+ courses
- 
- 
- 
- 
- 
- Artificial Intelligence (AI)
- 
- 710+ courses
- 
- 
- 
- 
- 
- Cloud Computing
- 
- 1,980+ course
- 
- 
- 
- 
- 
- Cybersecurity
- 
- 1,560+ course
- 
- 
- 
- 
- 
- Data Science
- 
- 2,150+ courses
- 
- 
- 
- 
- 
- Database Management
- 
- 670+ courses
- 
- 
- 
- 
- 
- DevOps
- 
- 740+ courses
- 
- 
- 
- 
- 
- Hardware
- 
- 120+ courses
- 
- 
- 
- 
- 
- IT Help Desk
- 
- 440+ courses
- 
- 
- 
- 
- 
- Mobile Development
- 
- 520+ courses
- 
- 
- 
- 
- 
- Network and System Administration
- 
- 1,440+ course
- 
- 
- 
- 
- 
- Software Development
- 
- 3,860+ courses
- 
- 
- 
- 
- 
- Web Development
- 
- 2,220+ courses
+
  
  
  
@@ -1251,8 +866,7 @@ Welcome to your professional community
  
  
  
- 
- 
+ Sign in to access AI-powered advices
  
  
  
@@ -1266,105 +880,6 @@ Welcome to your professional community
  
  
 
- 
- 
-
- 
- 
- 
-
- 
- 
- 
- Who is LinkedIn for?
- 
- 
- Anyone looking to navigate their professional life.
- 
- 
- 
- 
- 
- 
- 
- 
- Find a coworker or classmate
- 
- 
- 
- 
-
- 
- 
- 
- 
- Find a new job
- 
- 
- 
- 
-
- 
- 
- 
- 
- Find a course or training
- 
- 
- 
- 
-
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- Join your colleagues, classmates, and friends on LinkedIn
- 
-
- 
- 
- 
- 
- Get started
- 
- 
- 
- 
- 
- 
- 
- 
-
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
  
  
  
@@ -1381,191 +896,513 @@ Welcome to your professional community
  
  
  
+
  
- General
  
  
  
  
- Sign Up
+
  
  
  
  
- Help Center
  
  
+
  
  
- About
+
  
  
  
  
- Press
  
+ Email or phone
  
  
  
- Blog
  
  
  
+
  
- Careers
  
  
+
  
  
- Developers
  
  
+ Password
  
  
  
  
- Browse LinkedIn
+ Show
  
  
  
+
  
- Learning
  
  
+
  
+
  
- Jobs
+
  
+ Forgot password?
+
  
  
+ Sign in
  
- Games
  
  
  
+
  
- Mobile
  
  
+
+ Sign in with Email
  
+
  
- Services
  
+ or
  
  
+
  
- Products
  
  
+
  
  
- Top Companies
  
  
  
+
  
- Top Startups
+ New to LinkedIn? Join now
  
+
  
  
  
- Top Colleges
  
  
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
  
  
  
  
- Business Solutions
  
  
+
  
  
- Talent
  
  
  
  
- Marketing
  
+
  
  
  
- Sales
  
  
  
  
- Learning
+
  
+
  
+
  
  
+
  
  
- Directories
  
  
  
  
- Members
  
+
  
  
  
- Jobs
  
  
  
  
- Companies
  
  
  
  
- Featured
+ Sign in to evaluate your skills
  
  
  
  
- Learning
  
  
+
  
  
- Posts
  
  
  
+
  
- Articles
  
  
  
  
- Schools
  
  
  
  
- News
  
  
+
  
  
- News Letters
  
  
+
  
  
- Services
  
  
  
+
  
- Products
  
  
  
  
- People Search
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
+ 
+ 
+ 
+ 
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sign in to tailor your resume
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Email or phone
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Password
+ 
+ 
+ 
+ 
+ Show
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ Forgot password?
+
+ 
+ 
+ Sign in
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ Sign in with Email
+ 
+
+ 
+ 
+ or
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ New to LinkedIn? Join now
+ 
+
+ 
+ 
+ 
+ 
+ 
+ By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ At Coram AI, we’re reimagining video security for the modern world. Our cloud-native platform uses computer vision and AI to help businesses stay safe, make smarter decisions, and move faster; from real-time alerts to seamless clip sharing and multi-site visibility.You’ll be joining an ambitious, fast-moving team that values clarity, craftsmanship, and impact. Every person here has a voice, ships meaningful work, and helps shape how AI can make the world safer and more connected.The RoleAs a GTM Strategy & Operations Manager, you’ll report directly to the leader of Strategy & Operations and lead complex, cross-functional initiatives that shape how Coram scales its go-to-market organization. You’ll identify business challenges, define priorities, and build and lead workstreams from initial problem framing through implementation, adoption, and measurable results.This role combines strategic thinking with hands-on execution. You’ll partner with senior stakeholders across sales, marketing, finance, and leadership to solve ambiguous problems, improve critical GTM processes, and build the systems and automation that support our next stage of growth.ResponsibilitiesIndependently define and lead strategic GTM work-streams end-to-end, establishing objectives, scope, success metrics, execution plans, and accountabilitySolve complex GTM challenges by combining data analysis, stakeholder input, and business judgment to identify root causes and recommend practical solutionsPartner with senior stakeholders to align on priorities, navigate tradeoffs, secure decisions, and drive execution across teamsDesign and scale processes and systems that improve revenue team productivity, operational visibility, and the customer journeyBuild and deploy AI agents and automations that reduce manual work and improve the speed and quality of GTM executionLead implementation and change management, ensuring new processes and tools are adopted, maintained, and delivering their intended impactAnticipate risks, resolve dependencies, and keep cross-functional initiatives moving in a fast-paced environmentCommunicate clear recommendations, progress, and results to leadership, connecting operational improvements to business outcomesSkills And Qualifications5–7 years of experience in strategy & operations, revenue/sales operations, business operations, or a related field, with meaningful experience at a B2B technology companyDemonstrated ability to create and lead complex, cross-functional workstreams from an ambiguous starting point through implementation and measurable resultsExperience partnering with senior stakeholders, influencing decisions without formal authority, and building alignment across competing prioritiesStrong analytical and structured problem-solving skills, with advanced spreadsheet fluency and the ability to translate data into actionable recommendationsStrong understanding of GTM motions, revenue processes, and the operational challenges of scaling a B2B organizationExperience designing and implementing tools, systems, and processes that teams adopt and rely onHands-on experience using AI tools and building agents or automations to improve business workflowsExperience with HubSpot or Salesforce, including CRM architecture, workflows, data quality, reporting, and best practicesExceptional written and verbal communication skills, including the ability to distill complex issues into clear recommendations for senior audiencesStrong ownership and judgment, with the ability to prioritize independently and balance long-term improvements with immediate business needsAdaptability and resilience in fast-paced environments with evolving prioritiesCurrent or recent experience at a high-growth, Series A–C company is a plusBA/BS degree required; MBA preferredAble to work onsiteWhat We Offer100% Employer-paid medical, dental, vision, and base life insuranceFlexible paid time off and 10 paid holidays401(k) with both Traditional and Roth optionsEarly-stage equity in a rapidly growing companyReferral bonusesDaily team breakfast and dinner, and regular team off-sitesThe latest Apple products and unlimited tech stack (Claude Cowork, Perplexity Computer, Nooks, Clay, Instantly, etc.)We're on a mission to transform a $50B+ legacy industry by bringing the power of cutting-edge multimodal LLMs and computer vision to real-world security and operations. From firearm detection …
