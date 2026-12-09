@@ -1,11 +1,13 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent	websearch-agent	Gushwork	Chief of Staff	Bengaluru, India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685					role:chief_of_staff
-websearch-agent	websearch-agent	Weekday (confidential client)	Chief of Staff, Office of CEO	Hyderabad, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F.md					role:chief_of_staff
-websearch-agent	websearch-agent	Clinikally	Chief of Staff to CEO	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff					role:chief_of_staff
-websearch-agent	websearch-agent	Elevation Capital portfolio co (confidential)	Chief of Staff	Bengaluru, India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893.md					role:chief_of_staff
-websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram, India	https://careers.kula.ai/zamp-ai/14858/					role:founders_office
-websearch-agent	websearch-agent	Lenskart	CEO's Office (General Manager)	Gurugram / Delhi / Bengaluru, India	https://lenskartcareers.recruitee.com/o/ceos-office-4					role:ceo_office
-websearch-agent	websearch-agent	Velocity	Chief of Staff	Bengaluru, India	https://cutshort.io/job/Chief-of-Staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ					role:chief_of_staff
-websearch-agent	websearch-agent	Qrata (agency - client confidential)	Chief of Staff	Bengaluru / Noida / Gurugram, India	https://cutshort.io/job/Chief-of-staff-Bengaluru-Bangalore-Noida-Gurugram-Qrata-jgGMaose					role:chief_of_staff
-websearch-agent	websearch-agent	Qureos	Head of Growth	India (remote)	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth					role:head_of_growth
-websearch-agent	websearch-agent	Hive	Chief of Staff	San Francisco, CA	https://jobs.lever.co/hive/2a9865a6-7673-46ee-807c-113b1eac78f3					role:chief_of_staff
+websearch-agent	websearch-agent	Gushwork	Chief of Staff (Founder's Office)	Bengaluru, India	https://jobs.lever.co/gushwork/d9e8217c-24f8-41d9-bef1-5af93bb65685	2026-12-08				
+websearch-agent	websearch-agent	Weekday (client)	Chief of Staff, Office of CEO	Hyderabad, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F.md	2026-12-08				
+websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff	2026-12-08				
+websearch-agent	websearch-agent	Michael Page (client)	Head of Growth Marketing, FinTech	Bengaluru, India	https://www.michaelpage.co.in/job-detail/head-growth-marketing-fintech-bengaluru/ref/jn-072026-7067569	2026-12-08				
+websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram, India	https://careers.kula.ai/zamp-ai/14858/	2026-12-08				
+websearch-agent	websearch-agent	Michael Page (client)	CEO's Office, Fintech	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	2026-12-08				
+websearch-agent	websearch-agent	Michael Page (client)	CEO's Office, Strategy Manager	Delhi, India	https://www.michaelpage.co.in/job-detail/ceos-office-strategy-manager-delhi/ref/jn-082026-7076458	2026-12-08				
+websearch-agent	websearch-agent	Velocity	Chief of Staff	Bengaluru, India	https://cutshort.io/job/Chief-of-staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ	2026-12-08				
+websearch-agent	websearch-agent	Spenza	Chief of Staff (Founder's Office)	India	https://wellfound.com/jobs/3084935-chief-of-staff-founder-s-office	2026-12-08				
+websearch-agent	websearch-agent	Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply	2026-12-08				
+websearch-agent	websearch-agent	unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe/apply	2026-12-08				
+websearch-agent	websearch-agent	Demandbase	Manager, Deal Desk	Remote, US	https://jobs.firstmark.com/companies/demandbase/jobs/70343755-manager-deal-desk	2026-12-08				
