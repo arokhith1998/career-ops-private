@@ -128,6 +128,13 @@ Never draft anything that sends PII, bank details, ID documents, or check deposi
   seamless, cutting-edge, innovative, best-in-class, "I am writing to express my
   interest". Vary sentence length. Never open three bullets with the same verb.
   Contractions are fine in cover letters.
+- **Never write the literal phrase "the gap" / "the gaps"** in a deck or cover
+  letter, even to mean a market or product gap, not a personal one.
+  `check-outreach-rules.mjs`'s `gap-talk` rule flags it regardless of intent, and
+  the same boilerplate "before building the gap" deck line and "the gap between
+  proposing... and adoption" cover-letter line were independently generated and
+  had to be reworded on three separate packs the night of 2026-12-09. Say
+  "what's next," "what's missing," or name the thing directly instead.
 - **Lead with strengths only.** Never name a gap, a missing tool, a "week-one
   ramp", or an "honest gap" paragraph. If a JD tool is missing, show the closest
   real analog and let the reader infer.
