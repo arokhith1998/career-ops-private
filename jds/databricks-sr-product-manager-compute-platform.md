@@ -54,3 +54,10 @@ Compliance: If access to export-controlled technology or source code is required
 
 ## Extraction notes
 Fetched via the Greenhouse public API (boards-api.greenhouse.io), confirmed live (full content returned). No off-platform redirect, no mandated subject line, req number (RDQ127R236) present. This is one of ten active Databricks product/strategy reqs on the shortlist; four sibling reqs (gh_jid 8679974002, 7110499002, 8420607002, 8439170002) were dropped for stating 7+ or 15+ years required, over the us-track 6-year cap.
+
+**Cross-post confirmed (2026-12-10 discover run):** LinkedIn job id 4309206886
+(https://www.linkedin.com/jobs/view/4309206886) was independently fetched and is
+word-for-word identical to this Greenhouse posting (same description, same "5+ years"
+line, same export-control clause, same Zone 1 pay range $156,600-$215,250). Treated as ONE
+requisition; no second JD file written for the LinkedIn id, and only this file's jd_path is
+carried forward to data/extracted.tsv.

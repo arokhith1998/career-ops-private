@@ -43,3 +43,12 @@ Base Pay Range: $184,000.00 - $253,000.00 USD Annual. Also eligible for Equity C
 
 ## Liveness
 Confirmed live: LinkedIn guest API returned full title, company, description body, requirements, and comp band; no "no longer accepting applications" tell.
+
+**Cross-post confirmed (2026-12-10 discover run):** LinkedIn job id 4500497326
+(https://www.linkedin.com/jobs/view/4500497326) was independently fetched (via
+browser-extract.mjs after WebFetch returned HTTP 429) and is word-for-word identical to
+this posting (same description, same "8+ years in product marketing... 5+ years in SaaS"
+line - that stated experience band exceeds the standing entry-level ceiling, flagging for
+the experience-check step - same $184,000-$253,000 comp band, same VP Product reporting
+line). Treated as ONE requisition; no second JD file written for this LinkedIn id, and only
+this file's jd_path is carried forward to data/extracted.tsv.
