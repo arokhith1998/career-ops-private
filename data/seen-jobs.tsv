@@ -6,7 +6,7 @@ linkedin.com/jobs/view/4484458486	Amazon Web Services (AWS)	Sr Product Marketing
 linkedin.com/jobs/view/4491020177	Reevo	Builder - Founding Lifecycle Marketing Leader	https://www.linkedin.com/jobs/view/4491020177	dropped	DROP:over-cap	2026-11-14	2026-12-10	5	
 zapply.jobs/l/d/apple-200698824	Apple	Technical Product Manager, eCommerce	https://zapply.jobs/l/d/apple-200698824?s=gh-new-grad-jobs-2027	dropped	DROP:below-3.0	2026-12-10	2026-12-10	5	
 linkedin.com/jobs/view/4500610271	Snowflake	Senior Deal Desk Manager	https://www.linkedin.com/jobs/view/4500610271	dropped	DROP:over-cap	2026-12-10	2026-12-10	4	
-navan.com/careers/openings?gh_jid=8465507	Navan	Senior Deal Desk Analyst	https://navan.com/careers/openings?gh_jid=8465507	jd_extracted		2026-12-10	2026-12-10	6	
+navan.com/careers/openings?gh_jid=8465507	Navan	Senior Deal Desk Analyst	https://navan.com/careers/openings?gh_jid=8465507	dropped	DROP:duplicate-already-evaluated - same title/company/comp band ($86,250-$145,000) as tracker row #923 (2026-10-07, 4.3/5, full pack BUILT); gh_jid differs (8465507 vs 8239885) but evidence points to the same evergreen req resurfacing; merge-tracker.mjs correctly skipped re-adding	2026-12-10	2026-12-10	7	
 linkedin.com/jobs/view/4500482920	Navan	Senior Deal Desk Analyst	https://www.linkedin.com/jobs/view/4500482920	jd_extracted		2026-12-10	2026-12-10	6	
 linkedin.com/jobs/view/4499375482	Klaviyo	Deal Desk Specialist	https://www.linkedin.com/jobs/view/4499375482	queued		2026-12-10	2026-12-10	7	
 linkedin.com/jobs/view/4467281896	Grok Build	Deal Desk Analyst - Americas	https://www.linkedin.com/jobs/view/4467281896	dropped	DROP:duplicate-existing-row-144-cursor-mislabel	2026-12-10	2026-12-10	4	
@@ -874,22 +874,22 @@ getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years
 linkedin.com/jobs/view/4455798666	Amazon Web Services (AWS)	Senior Product Manager - Technical, External Services, Amazon, AWS Interactive Video Service (IVS)	https://www.linkedin.com/jobs/view/4455798666	dropped	DROP:below-3.0	2026-12-07	2026-12-10	5	
 linkedin.com/jobs/view/4481046184	Meta	Business Operations Associate, Wearables	https://www.linkedin.com/jobs/view/4481046184	dropped	DROP:below-3.0	2026-12-07	2026-12-10	5	
 linkedin.com/jobs/view/4492035597	Freshworks	Deal Desk Strategy Manager	https://www.linkedin.com/jobs/view/4492035597	dropped	DROP:repost-already-decided	2026-12-10	2026-12-10	4	
-linkedin.com/jobs/view/4498308912	Sovos	Senior Manager, Pricing & Monetization	https://www.linkedin.com/jobs/view/4498308912	jd_extracted		2026-12-10	2026-12-10	3	
-job-boards.greenhouse.io/gleanwork/jobs/4525519005	Glean	Product Manager, AI	https://job-boards.greenhouse.io/gleanwork/jobs/4525519005	jd_extracted		2026-12-10	2026-12-10	3	
+linkedin.com/jobs/view/4498308912	Sovos	Senior Manager, Pricing & Monetization	https://www.linkedin.com/jobs/view/4498308912	queued		2026-12-10	2026-12-10	4	
+job-boards.greenhouse.io/gleanwork/jobs/4525519005	Glean	Product Manager, AI	https://job-boards.greenhouse.io/gleanwork/jobs/4525519005	built	BUILT (historical) - job id 4525519005 (Model Hub req) already evaluated and full pack built at tracker row #1683 on 2026-10-23; ledger had gone stale showing jd_extracted only, corrected here to stop re-extraction	2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4498365208	ShipBob	Senior Enterprise Pricing Manager	https://www.linkedin.com/jobs/view/4498365208	dropped	DROP:over-cap	2026-12-10	2026-12-10	4	
-linkedin.com/jobs/view/4309206886	Databricks	Sr. Product Manager, Compute Platform	https://www.linkedin.com/jobs/view/4309206886	jd_extracted		2026-12-10	2026-12-10	3	
+linkedin.com/jobs/view/4309206886	Databricks	Sr. Product Manager, Compute Platform	https://www.linkedin.com/jobs/view/4309206886	dropped	DROP:below-3.0	2026-12-10	2026-12-10	5	
 linkedin.com/jobs/view/4500497326	Procore Technologies	Group Product Marketing Manager - Reality Capture & Robotics	https://www.linkedin.com/jobs/view/4500497326	dropped	DROP:over-cap	2026-12-10	2026-12-10	4	
-linkedin.com/jobs/view/4497988794	Meta	Product Marketing Manager	https://www.linkedin.com/jobs/view/4497988794	jd_extracted		2026-12-10	2026-12-10	3	
+linkedin.com/jobs/view/4497988794	Meta	Product Marketing Manager	https://www.linkedin.com/jobs/view/4497988794	queued		2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4497990657	Meta	Finance and Business Operations Manager, Facebook	https://www.linkedin.com/jobs/view/4497990657	dropped	DROP:over-cap	2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4473697097	Palo Alto Networks	Senior Manager, Revenue Operations - Quote To Cash (QTC)	https://www.linkedin.com/jobs/view/4473697097	dropped	DROP:over-cap	2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4499362201	Jobgether	Manager, Marketing & Pricing (Generics)	https://www.linkedin.com/jobs/view/4499362201	dropped	NO-BUILD:hidden-employer	2026-12-10	2026-12-10	4	
-linkedin.com/jobs/view/4476117960	Factory	Product Manager, Scale	https://www.linkedin.com/jobs/view/4476117960	jd_extracted		2026-12-10	2026-12-10	3	
+linkedin.com/jobs/view/4476117960	Factory	Product Manager, Scale	https://www.linkedin.com/jobs/view/4476117960	dropped	DROP:duplicate-already-evaluated - identical title/company/post-date (2026-10-06) and substance (SF 5-day office, Enterprise NDR angle, 1yr-engineering requirement) as tracker row #864 (2.8/5, digest_only); treated as same posting resurfaced under a new LinkedIn job id	2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4497952791	Thermo Fisher Scientific	Sr. Product Manager Real Time PCR Instrument	https://www.linkedin.com/jobs/view/4497952791	dropped	SKIP:no-sponsorship-stated	2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4500439348	Intuit	Staff Product Marketing Manager	https://www.linkedin.com/jobs/view/4500439348	dropped	DROP:over-cap	2026-12-10	2026-12-10	4	
 linkedin.com/jobs/view/4500488365	Mintive	Founding Product Marketing Manager	https://www.linkedin.com/jobs/view/4500488365	dropped	DROP:repost-already-decided	2026-12-10	2026-12-10	3	
 linkedin.com/jobs/view/4500487370	Mintive	Founding Product Marketing Manager	https://www.linkedin.com/jobs/view/4500487370	dropped	DROP:repost-already-decided	2026-12-10	2026-12-10	3	
-linkedin.com/jobs/view/4498332258	KLA	KLAS Product Marketing Manager	https://www.linkedin.com/jobs/view/4498332258	jd_extracted		2026-12-10	2026-12-10	3	
-linkedin.com/jobs/view/4499612020	Maayon Group	Founder's Office Associate	https://www.linkedin.com/jobs/view/4499612020	jd_extracted		2026-12-10	2026-12-10	3	
+linkedin.com/jobs/view/4498332258	KLA	KLAS Product Marketing Manager	https://www.linkedin.com/jobs/view/4498332258	queued		2026-12-10	2026-12-10	4	
+linkedin.com/jobs/view/4499612020	Maayon Group	Founder's Office Associate	https://www.linkedin.com/jobs/view/4499612020	dropped	DROP:below-comp-floor - JD states CTC 2-3 LPA (in-hand), far below the India-track 35 LPA floor (config/profile.yml -> compensation.india); not scored	2026-12-10	2026-12-10	4	
 zapply.jobs/l/d/workday-wf-wellsfargojobs-r-591440	Wells Fargo	Personal Banker Ottumwa	https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591440?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-10	2026-12-10	1	
 zapply.jobs/l/d/workday-wf-wellsfargojobs-r-591340	Wells Fargo	Personal Banker Green Bay Mason	https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591340?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-10	2026-12-10	1	
 zapply.jobs/l/d/workday-kla-search-2643159	KLA	Mgr, IT Project/Programs	https://zapply.jobs/l/d/workday-kla-search-2643159?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-10	2026-12-10	1	
