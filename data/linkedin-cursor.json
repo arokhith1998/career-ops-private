@@ -1,22 +1,6 @@
 {
-  "cursor": 14,
+  "cursor": 7,
   "runs": [
-    {
-      "at": "2026-12-01T11:03:22.233Z",
-      "terms": [
-        "us:Product Manager",
-        "us:Strategic Marketing",
-        "us:Market Strategy",
-        "us:Competitive Intelligence",
-        "us:Growth Marketing Manager",
-        "us:Deal Desk",
-        "india:Chief of Staff",
-        "india:Head of Growth"
-      ],
-      "queries": 28,
-      "rows": 130,
-      "health": "ok"
-    },
     {
       "at": "2026-12-02T06:11:11.099Z",
       "terms": [
@@ -319,6 +303,22 @@
       ],
       "queries": 24,
       "rows": 92,
+      "health": "ok"
+    },
+    {
+      "at": "2026-12-10T11:03:43.220Z",
+      "terms": [
+        "india:Entrepreneur in Residence",
+        "us:Product Marketing Manager",
+        "us:Pricing Manager",
+        "us:Pricing Strategy",
+        "us:Revenue Operations",
+        "us:Product Manager",
+        "us:Strategic Marketing",
+        "us:Market Strategy"
+      ],
+      "queries": 30,
+      "rows": 133,
       "health": "ok"
     }
   ]
