@@ -1,18 +1,8 @@
 {
   "cursor": 0,
-  "sweep": 172,
+  "sweep": 173,
   "universe_rows": 173,
   "runs": [
-    {
-      "at": "2026-12-01T06:11:06.081Z",
-      "from": 0,
-      "to": 0,
-      "sweep": 152,
-      "considered": 173,
-      "probed": 44,
-      "resolved": 0,
-      "emitted": 129
-    },
     {
       "at": "2026-12-01T11:02:36.075Z",
       "from": 0,
@@ -198,6 +188,16 @@
       "from": 0,
       "to": 0,
       "sweep": 171,
+      "considered": 173,
+      "probed": 44,
+      "resolved": 0,
+      "emitted": 129
+    },
+    {
+      "at": "2026-12-10T06:09:55.332Z",
+      "from": 0,
+      "to": 0,
+      "sweep": 172,
       "considered": 173,
       "probed": 44,
       "resolved": 0,
