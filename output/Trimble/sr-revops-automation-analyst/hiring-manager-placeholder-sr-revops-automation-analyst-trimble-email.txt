@@ -1,0 +1,18 @@
+Subject: Human-in-the-loop controls for close automation
+
+Hi {Hiring Manager, Corporate Revenue},
+
+Your posting's requirement that every agentic workflow keeps a human sign-off before it touches close or reconciliation is the detail that made me write in before applying. That design choice, not the automation itself, is what decides whether an agent earns trust from Finance.
+
+I built that exact control at PriceKeel, the company I founded: a guardrail engine checks every discount exception against a company's own closed-won and closed-lost history and recommends a limit, but it never approves anything itself, it hands the decision to a person and logs an audit trail Finance can defend. At Applied Materials I run Claude-based AI agents against repetitive revenue analysis today, the same pattern this req wants applied to data validation and reconciliations. At Sensata I configured and validated repriced distribution structures, raising distributor margins from 53% to 61%, the SSP-logic discipline your pricing-model work asks for.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/trimble
+
+Would 15 minutes work to see if this is a fit? If it's not your req, a pointer to whoever owns it would help just as much.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
