@@ -1,0 +1,20 @@
+Subject: Building one vertical playbook that scales, not five generic ones
+
+Hi {Hiring Manager, Demand Gen - Industries},
+
+The bet behind a Financial Services-specific demand gen seat is that a vertical buyer responds to a different message than a generalist one, and that the playbook is worth building once so it transfers cleanly to Life Sciences next. I ran a version of that at Pixis, building vertical playbooks across an 8-client, $15K-$90K/month portfolio and using Amplitude and Tableau to lift ROAS 40%.
+
+Before Pixis, I closed the loop across Salesforce, Adobe Analytics, GA and Google Tag Manager at Plug Power so campaign and pipeline reporting lived in one view, and at Sensata I built the lead-scoring and KPI frameworks in SQL and GA4 that routed high-intent accounts into MQL/SQL handoff.
+
+At Applied Materials I automate my own recurring forecasting and campaign analysis with Claude AI agents instead of rebuilding the same report every cycle, the same instinct a scaling vertical program needs.
+
+Here's the portfolio: https://adhi-growth.vercel.app/ref/box
+
+Open to 15 minutes on how the Financial Services motion is scoped?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
