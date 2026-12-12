@@ -1,46 +1,35 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	ClickHouse	Product Manager, Growth	United States	https://zapply.jobs/l/d/ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5?s=gh-new-grad-jobs-2027	1797019758	0.42	repo-badge:sponsor		New Grad
-zapply-ng	zapply-ng	Anthropic	Product Manager, Compute	San Francisco, CA New York...	https://zapply.jobs/l/d/greenhouse-anthropic-5504455008?s=gh-new-grad-jobs-2027	1797016158	0.46	repo-badge:sponsor		New Grad
-board:greenhouse	board:greenhouse	TogetherAI	Staff Product Manager, AI Infrastructure (Fleet Management)	San Francisco	https://job-boards.greenhouse.io/togetherai/jobs/5324038007	2026-12-11	1.3			
-board:lever	board:lever	ModelN	Sr. Revenue Management Services Advisor	Remote, US	https://jobs.lever.co/modeln/3f73fb84-43c4-4801-8aff-2e7c99cc5698	2026-12-08	4.3			
-board:greenhouse	board:greenhouse	Affirm	Analytics Lead, Full Stack (Merchant Pricing)	Remote US	https://job-boards.greenhouse.io/affirm/jobs/8223054003	2026-12-11	1.3			
-linkedin	linkedin	Hyperbolic	Demand Generation Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4500066831	2026-12-11	1.26			
-linkedin	linkedin	Figma	Demand Generation Campaign Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4492513407	2026-12-11	1.26			
-linkedin	linkedin	Box	Demand Generation Manager, Industries – Financial Services	San Francisco, CA	https://www.linkedin.com/jobs/view/4501509816	2026-12-11	1.26			
-linkedin	linkedin	A10 Networks, Inc	Campaign Marketing Manager Americas	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4484796867	2026-12-11	1.26			
-linkedin	linkedin	Box	Demand Generation Manager, Industries – Public Sector	San Francisco, CA	https://www.linkedin.com/jobs/view/4501528231	2026-12-11	1.26			
-linkedin	linkedin	JFrog	Senior Field Channel Marketing Manager	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4500535152	2026-12-11	1.26			
-linkedin	linkedin	Yelp	Senior Growth Marketing Manager, Consumer	United States	https://www.linkedin.com/jobs/view/4484762766	2026-12-11	1.26			
-linkedin	linkedin	Dimond Connect	Growth Marketing Manager	United States	https://www.linkedin.com/jobs/view/4499037991	2026-12-11	1.26			
-linkedin	linkedin	Blacksmith Agency	Growth Marketing Manager (Remote, Detroit)	United States	https://www.linkedin.com/jobs/view/4501505682	2026-12-11	1.26			
-linkedin	linkedin	Affirm	Analytics Lead, Full Stack (Merchant Pricing)	Palo Alto, CA	https://www.linkedin.com/jobs/view/4500513441	2026-12-11	1.26			
-linkedin	linkedin	Flychem	Head of Growth & Marketing	Telangana, India	https://www.linkedin.com/jobs/view/4499198233	2026-12-11	1.26			
-linkedin	linkedin	Z47 Portfolio Company	Chief of Staff	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4500110484	2026-12-11	1.26			
-linkedin	linkedin	Divisa Herbals Private Limited	Founder's Office – Associate	Chandigarh, Chandigarh, India	https://www.linkedin.com/jobs/view/4500539736	2026-12-12	0.26			
-linkedin	linkedin	Avangarde	CEO's Office	New Delhi, Delhi, India	https://www.linkedin.com/jobs/view/4501349241	2026-12-11	1.26			
-linkedin	linkedin	Sure	Founder's Office	Mumbai Metropolitan Region	https://www.linkedin.com/jobs/view/4499516980	2026-12-12	0.26			
-linkedin	linkedin	Qrata	Chief of Staff – Finance (Finance Operations & AI Automation)	South Delhi, Delhi, India	https://www.linkedin.com/jobs/view/4500142191	2026-12-11	1.26			
-linkedin	linkedin	Uplers	Founder's Office Associate	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4501350487	2026-12-11	1.26			
-linkedin	linkedin	Wholsum Foods (Slurrp Farm and Mille)	Chief of Staff	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4500111747	2026-12-11	1.26			
-linkedin	linkedin	Senora Asset Management	Founder office	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4499113748	2026-12-11	1.26			
-linkedin	linkedin	ClimMaTech	Business Development, Sales, Marketing & Growth Associate - Founder's Office	Mandi, Himachal Pradesh, India	https://www.linkedin.com/jobs/view/4500132942	2026-12-11	1.26			
-linkedin	linkedin	Unicel Greens	Entrepreneur in Residence	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4500124871	2026-12-11	1.26			
-linkedin	linkedin	Lumafield	Technical Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4500503647	2026-12-11	1.26			
-linkedin	linkedin	Fragment	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4501591147	2026-12-12	0.26			
-linkedin	linkedin	Workday	Product Marketing Manager, Data Platform	Pleasanton, CA	https://www.linkedin.com/jobs/view/4499504586	2026-12-11	1.26			
-linkedin	linkedin	Siemens Healthineers	Global Product Marketing Manager, ROS - Remote	Palo Alto, CA	https://www.linkedin.com/jobs/view/4499132973	2026-12-11	1.26			
-linkedin	linkedin	KLA	Product Marketing Manager	Milpitas, CA	https://www.linkedin.com/jobs/view/4437615734	2026-12-11	1.26			
-linkedin	linkedin	Birdeye	Senior Product Marketing Manager	Palo Alto, CA	https://www.linkedin.com/jobs/view/4483097162	2026-12-11	1.26			
-linkedin	linkedin	Workday	Senior Product Marketing Manager, Data Platform	Pleasanton, CA	https://www.linkedin.com/jobs/view/4499507400	2026-12-11	1.26			
-linkedin	linkedin	Sitetracker	Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)	San Francisco, CA	https://www.linkedin.com/jobs/view/4499195116	2026-12-11	1.26			
-linkedin	linkedin	NVIDIA	Product Marketing Manager, AI and Marketing Operations	Santa Clara, CA	https://www.linkedin.com/jobs/view/4500113335	2026-12-11	1.26			
-linkedin	linkedin	Google	Brand Marketing Manager, AI Education, Consumer Apps Marketing	San Francisco, CA	https://www.linkedin.com/jobs/view/4500139237	2026-12-11	1.26			
-websearch-agent	websearch-agent	Xponentiate	Chief of Staff	India	https://apply.workable.com/xponentiate/jobs/view/A20372F19B					
-websearch-agent	websearch-agent	WareIQ	Chief of Staff	Bengaluru, India	https://jobs.thegarage.northwestern.edu/companies/wareiq/jobs/10929979-chief-staff					
-websearch-agent	websearch-agent	Weekday (client)	Founder's Office / Sr Manager Strategy & Sales	Gurugram, India	https://apply.workable.com/weekday-1/jobs/view/0D7E4172B7					
-websearch-agent	websearch-agent	Upstox	CEO's Office - Strategy & Execution	Mumbai, India	https://builtin.com/job/founders-office/7520697					
-websearch-agent	websearch-agent	?	Entrepreneur In Residence	India	https://jobs.workable.com/jobs/0e9d9107-bd54-4340-a752-88ba66df1c2a					
-websearch-agent	websearch-agent	Stirring Minds	Entrepreneur in Residence	Remote, India	https://internshala.com/job/detail/remote-entrepreneur-in-residence-job-at-stirring-minds1716788534					
-websearch-agent	websearch-agent	Stirring Minds	Entrepreneur in Residence	Delhi, India	https://internshala.com/job/detail/entrepreneur-in-residence-job-in-delhi-at-stirring-minds1729764596					
-websearch-agent	websearch-agent	Techno-Wise	Growth Marketing Lead	India	https://cutshort.io/job/Growth-Marketing-Lead-Techno-Wise-OjtmTNuY					
-websearch-agent	websearch-agent	Identity Labs	Head of Growth	India	https://wellfound.com/jobs/5105639-head-of-growth					
+zapply-ng	zapply-ng	ClickHouse	Product Manager, Growth	United States	https://zapply.jobs/l/d/ashby-clickhouse-93797c26-90bb-42c9-8674-c33529059fe5?s=gh-new-grad-jobs-2027	1797019386	0.63	repo-badge:sponsor		New Grad
+zapply-ng	zapply-ng	Anthropic	Product Manager, Compute	San Francisco, CA New York...	https://zapply.jobs/l/d/greenhouse-anthropic-5504455008?s=gh-new-grad-jobs-2027	1797015786	0.67	repo-badge:sponsor		New Grad
+board:greenhouse	board:greenhouse	TogetherAI	Staff Product Manager, AI Infrastructure (Fleet Management)	San Francisco	https://job-boards.greenhouse.io/togetherai/jobs/5324038007	2026-12-11	1.5			
+board:lever	board:lever	ModelN	Sr. Revenue Management Services Advisor	Remote, US	https://jobs.lever.co/modeln/3f73fb84-43c4-4801-8aff-2e7c99cc5698	2026-12-08	4.5			
+board:greenhouse	board:greenhouse	Affirm	Analytics Lead, Full Stack (Merchant Pricing)	Remote US	https://job-boards.greenhouse.io/affirm/jobs/8223054003	2026-12-11	1.5			
+board:greenhouse	board:greenhouse	ThriveMarket	Senior Data Analyst, Lifecycle Marketing	Remote	https://thrivemarketjobs.com/job_posting.html?id=4469298009&gh_jid=4469298009	2026-10-27	46.5			
+linkedin	linkedin	Intuit	Group Product Manager, Business Tax	Mountain View, CA	https://www.linkedin.com/jobs/view/4501341777	2026-12-11	1.46			
+linkedin	linkedin	Cohere	Revenue Operations Analyst, Reporting & Insights	San Francisco, CA	https://www.linkedin.com/jobs/view/4500168884	2026-12-11	1.46			
+linkedin	linkedin	Bedrock Robotics	Revenue Operations Lead	San Francisco, CA	https://www.linkedin.com/jobs/view/4500550106	2026-12-12	0.46			
+linkedin	linkedin	Encord	Revenue Associate, RevOps	San Francisco, CA	https://www.linkedin.com/jobs/view/4501388232	2026-12-11	1.46			
+linkedin	linkedin	Abridge	Revenue Operations Manager, AI Tools	San Francisco, CA	https://www.linkedin.com/jobs/view/4485368242	2026-12-11	1.46			
+linkedin	linkedin	Evlo AI	Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4500178826	2026-12-11	1.46			
+linkedin	linkedin	Salesforce	Senior Product Manager, Hyperforce Platform	San Francisco, CA	https://www.linkedin.com/jobs/view/4501542165	2026-12-11	1.46			
+linkedin	linkedin	Higharc	Sr. Product Manager - Studio Data Platform	San Francisco, CA	https://www.linkedin.com/jobs/view/4456544884	2026-12-11	1.46			
+linkedin	linkedin	Cisco	Product Manager, AI Defense – Federal Classified Cloud (Remote)	San Francisco, CA	https://www.linkedin.com/jobs/view/4501556331	2026-12-12	0.46			
+linkedin	linkedin	Spectro Cloud	Senior Product Manager, AI Platform	San Jose, CA	https://www.linkedin.com/jobs/view/4501340869	2026-12-11	1.46			
+linkedin	linkedin	Unlearn.AI	Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4476242751	2026-12-11	1.46			
+linkedin	linkedin	Birdeye	Senior Product Marketing Manager	Palo Alto, CA	https://www.linkedin.com/jobs/view/4483097162	2026-12-11	1.46			
+linkedin	linkedin	Zscaler	Senior Product Marketing Manager - AI Security	Santa Clara, CA	https://www.linkedin.com/jobs/view/4501589163	2026-12-12	0.46			
+linkedin	linkedin	Meta	Brand Marketing Manager, Facebook	Menlo Park, CA	https://www.linkedin.com/jobs/view/4477787869	2026-12-11	1.46			
+linkedin	linkedin	Franklin Fitch	Senior Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4501357086	2026-12-11	1.46			
+linkedin	linkedin	NVIDIA	Senior Technical Product Marketing Manager, NVIDIA Nemotron	Santa Clara, CA	https://www.linkedin.com/jobs/view/4466809302	2026-12-11	1.46			
+linkedin	linkedin	Sitetracker	Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)	San Francisco, CA	https://www.linkedin.com/jobs/view/4499195116	2026-12-11	1.46			
+linkedin	linkedin	Lumafield	Technical Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4500503647	2026-12-11	1.46			
+linkedin	linkedin	Housecall Pro	Senior Product Marketing Manager I (VoC and Competitive Intelligence)	United States	https://www.linkedin.com/jobs/view/4481219414	2026-12-11	1.46			
+linkedin	linkedin	Hyperbolic	Demand Generation Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4500066831	2026-12-11	1.46			
+linkedin	linkedin	Figma	Demand Generation Campaign Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4492513407	2026-12-11	1.46			
+linkedin	linkedin	Box	Demand Generation Manager, Industries – Financial Services	San Francisco, CA	https://www.linkedin.com/jobs/view/4501509816	2026-12-11	1.46			
+linkedin	linkedin	Box	Demand Generation Manager, Industries – Public Sector	San Francisco, CA	https://www.linkedin.com/jobs/view/4501528231	2026-12-11	1.46			
+linkedin	linkedin	Maven Clinic	Senior Influencer Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4492185917	2026-12-11	1.46			
+linkedin	linkedin	Dimond Connect	Growth Marketing Manager	United States	https://www.linkedin.com/jobs/view/4499037991	2026-12-11	1.46			
+linkedin	linkedin	Blacksmith Agency	Growth Marketing Manager (Remote, Detroit)	United States	https://www.linkedin.com/jobs/view/4501505682	2026-12-11	1.46			
+websearch-agent	websearch-agent	Michael Page (client)	CEO's Office (Fintech)	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489				not-applicable	
+websearch-agent	websearch-agent	unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe				required	
