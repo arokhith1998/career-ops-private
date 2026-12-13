@@ -1,0 +1,20 @@
+Subject: The exception-before-it-ships call is the same loop everywhere
+
+Hi {Deal Desk Manager, Mixpanel},
+
+I don't normally reach out before applying, but the order-form language on non-standard SLA and usage-tier terms is the exact call I made inside the Bleeders and Leakers review at Sensata, so I wanted to make the case directly to the person who owns that approval queue.
+
+Built a 6-slide deck mapping that proof straight onto this seat, so the case doesn't rest on a resume line alone.
+
+At Sensata I tested 1,200 pricing exceptions against a $627M book, catching the ones that needed a different number before they shipped, and recovered $700K+ in margin in two quarters. I drafted order-form language senior executives could defend to Finance and Legal on multimillion-dollar non-standard quotes. I now run my own CRM, CPQ and deal-approval flow end to end at PriceKeel, with an audit trail that logs the policy basis behind every exception.
+
+Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/mixpanel
+
+If 15 minutes makes sense, I'd like to hear how your team currently flags deal risk before a quote ships. Happy to be redirected if I've misjudged who owns this.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

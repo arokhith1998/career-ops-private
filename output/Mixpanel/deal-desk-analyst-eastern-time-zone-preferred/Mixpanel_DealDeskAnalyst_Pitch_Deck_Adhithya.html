@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mixpanel Deal Desk Analyst Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 30pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 29pt; max-width: 11in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eef3fc; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #123a91; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.1pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 22pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.8in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.8in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Mixpanel Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Mixpanel Deal Desk Analyst</div>
+  <h1>Every SaaS deal desk hits the same moment: a consumption-based contract with a non-standard term, and a quote that either matches policy or needs a different number before it ships. I have already built both sides of that call.</h1>
+  <div class="sub">Quote review, CPQ ownership and order-form governance from someone who also built the policy engine that makes the call, not just the queue that processes it.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+</strong> margin recovered in 2 quarters reviewing 1,200 pricing exceptions against a $627M book (Sensata)</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margins raised by holding non-standard repricing to policy</div>
+    <div class="tag"><strong>PriceKeel</strong>: built a policy-and-audit-trail engine for discount exceptions, CRM to CPQ to deal approval</div>
+    <div class="tag"><strong>50+ reps</strong> trained on sales enablement content that lifted win rates 30%</div>
+    <div class="tag"><strong>Claude AI agents</strong> in daily use to automate repetitive deal review at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/mixpanel</div>
+  </div>
+  <div class="brand">MIXPANEL DEAL DESK</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The hard part is not spotting a non-standard term. It is <span class="accent">defending the number behind it before Finance and Legal ever see it.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What a SaaS deal desk runs into on every consumption-based contract</h4>
+      <div class="line">Every quote with a non-standard SLA or usage tier forces a judgment call: hold the line on policy, or make the exception and be ready to defend it later.</div>
+      <div class="line">Without a documented policy basis, that exception turns into a re-negotiation the moment Finance flags the revenue-recognition treatment or Legal flags the order-form language.</div>
+      <div class="line">The fix is not another approval step. It is an analyst who tests the exception against policy and deal history before the quote goes out, not after.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, at smaller scale</h4>
+      <div class="line">At <b>Sensata</b>, I reviewed 1,200 pricing exceptions worth $627M through the Bleeders &amp; Leakers program, testing every one against competitive data and customer willingness to pay before it was approved.</div>
+      <div class="line">I paired that with multimillion-dollar customer quotes and non-standard contract terms, drafting order-form and revenue-model language senior executives could defend to Finance and Legal.</div>
+      <div class="line">I run the same discipline solo at <b>PriceKeel</b>: a guardrail engine that checks a discount exception against policy and against a company's own closed-won and closed-lost deals before logging the decision in an audit trail.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Quote review, order-form governance and deal-desk judgment are the same loop: test the exception against policy, log why, ship the quote that survives the next audit.</div>
+  </div>
+  <div class="brand">MIXPANEL DEAL DESK</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The seat, mapped</div>
+  <h2>What a Deal Desk Analyst on a consumption-based SaaS book usually owns, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the seat covers</h3>
+      <div class="quote"><div class="q">Reviews quotes against policy for a book of deals, advises Sales on deal structure, and drafts order-form language for non-standard terms.</div></div>
+      <div class="quote"><div class="q">Troubleshoots CPQ day to day, trains AEs on the tooling, and handles post-sales amendments and marketplace transactions outside the standard flow.</div></div>
+      <div class="quote"><div class="q">Runs cross-functional projects with Sales, Finance and Legal, and flags deal risk before it becomes a problem after the quote ships.</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Quote review against policy, at scale:</b> 1,200 pricing exceptions worth $627M reviewed through the Bleeders &amp; Leakers program at Sensata, recovering $700K+ in margin in two quarters.</div></div>
+      <div class="proof"><div class="p"><b>Order-form and contract-language judgment:</b> reviewed multimillion-dollar customer quotes and non-standard contract terms alongside senior executives, drafting language Finance and Legal could both sign off on.</div></div>
+      <div class="proof"><div class="p"><b>CPQ ownership and rep training:</b> run my own CRM and CPQ end to end at PriceKeel, and trained 50+ reps on sales enablement content that lifted win rates 30% at Sensata.</div></div>
+      <div class="proof"><div class="p"><b>Cross-functional deal risk:</b> built the audit trail that documents the revenue-recognition and policy basis behind every pricing decision, the record a deal desk manager defends in a quarterly review.</div></div>
+    </div>
+  </div>
+  <div class="brand">MIXPANEL DEAL DESK</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>Review the exception against policy, <span class="accent">document why, then let the number hold up.</span></h2>
+  <div class="lede">Ran quote review for the Industrial BU's Bleeders &amp; Leakers program, the same consumption-exception discipline a deal desk applies to a non-standard SaaS contract before it ships.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin Recovered in 2 Quarters</div>
+      <div class="desc">1,200 pricing exceptions tested against a $627M target and competitive, willingness-to-pay data before approval.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Distributor Margins Raised</div>
+      <div class="desc">Non-standard repricing held to policy across every region it touched, not just the deal in front of me.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+30%</div>
+      <div class="lbl">Win Rates Lifted</div>
+      <div class="desc">Sales enablement content and CPQ training for 50+ reps turned policy into something AEs could actually use.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The same discipline runs at PriceKeel: a guardrail engine that checks a discount exception against policy and deal history, then logs the decision in an audit trail Finance can defend, running the CRM, CPQ and deal-approval flow end to end. The common thread: test the exception, document the reasoning, ship the number that survives the next audit.</div>
+  <div class="brand">MIXPANEL DEAL DESK</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on Mixpanel's deal desk looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Learn the book of deals before the queue</div>
+      <div class="body">Read the current approval policy, CPQ configuration and last quarter's non-standard exceptions, then sit with the Deal Desk Manager and Sales to see where the real judgment calls happen.</div>
+      <div class="why"><strong>Why first:</strong> the same move that opened the Bleeders &amp; Leakers review: read the exceptions before touching the policy.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Run quote review live, not in theory</div>
+      <div class="body">Take ownership of a slice of the quote queue: review against policy, flag deal risk, draft order-form language for non-standard terms, and loop in Finance and Legal on the ones that need it.</div>
+      <div class="why"><strong>Why now:</strong> the same cross-functional balance that held distributor margins at 53% to 61% through every region.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Ship the CPQ fix and the training</div>
+      <div class="body">Pick the CPQ friction point AEs hit most often, fix or document it, and turn it into the first piece of sales training content.</div>
+      <div class="why"><strong>Why this fast:</strong> policy only works if the reps using it understand it, the same reason enablement content lifted win rates 30% at Sensata.</div>
+    </div>
+  </div>
+  <div class="brand">MIXPANEL DEAL DESK</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to defend the number behind every non-standard quote. I have already run that review twice.</h2>
+  <div class="body">
+    <p>The core proof is Sensata: <strong>1,200 pricing exceptions worth $627M</strong> reviewed through the Bleeders &amp; Leakers program, <strong>$700K+</strong> in margin recovered in two quarters, distributor margins raised from <strong>53% to 61%</strong>, and <strong>50+ reps</strong> trained on enablement content that lifted win rates 30%.</p>
+    <p>What is harder to find is an analyst who has also built the policy engine, not just worked inside one. <strong>PriceKeel is that proof</strong>: a guardrail engine, an audit trail Finance can defend, and a CRM/CPQ/deal-approval flow I run end to end. That is the same judgment I would bring to Mixpanel's book of deals.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/mixpanel</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">MIXPANEL DEAL DESK</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
