@@ -1,0 +1,21 @@
+Subject: Building the thing, not just translating it
+
+Hi {Hiring Manager, Product Marketing},
+
+I don't normally write in before applying, but this req asks for benchmark write-ups and launch posts alongside PM work on an inference platform, and most PMM candidates can write only one half of that pair convincingly. I build with the same class of product this role markets.
+
+Shipped an AI job-matching platform zero-to-one on the OpenAI API: wrote the PRD, scoped the MVP, wrote the launch copy myself.
+At Applied Materials I automate recurring market and pricing analysis with AI agents built on Claude instead of doing the work by hand.
+Wrote requirements and ran a 100+ feature backlog with Engineering in Agile across 3 regions, cutting time-to-market 20%, then wrote the sales enablement 50+ reps used to sell the result.
+Tracked feature adoption in SQL and GA4 across 50K+ connected devices, the same measurement loop launch content needs around a model release.
+
+Here's the portfolio: https://adhi-product-ai.vercel.app/ref/sciforium
+
+Open to 15 minutes on how the PM and PMM split actually gets scoped day to day?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
