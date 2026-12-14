@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happen Bank Lifecycle &amp; Growth Marketing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 32pt; font-weight: 800; color: #0f172a; line-height: 1.08; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eef3fc; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #123a91; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 26pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.5in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Happen Bank Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Happen Bank Lifecycle &amp; Growth Marketing Manager</div>
+  <h1>A logged-in member either buys again or drifts. I have already built the experimentation and measurement system that decides which one happens, twice.</h1>
+  <div class="sub">Lifecycle and growth marketing built by someone who already turned existing customers into repeat, multi-product buyers.</div>
+  <div class="tags">
+    <div class="tag"><strong>40%</strong> campaign ROAS lift at Pixis via Amplitude and Tableau segment analysis</div>
+    <div class="tag"><strong>50%</strong> client churn cut across an 8-client, $15K-$90K/month portfolio</div>
+    <div class="tag"><strong>50%</strong> lower cost per lead after rebuilding a lead-flow into a logged-in nurture sequence</div>
+    <div class="tag"><strong>15+</strong> A/B tests owned end to end, from briefing to placement QA</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate recurring analysis and creative-variant readouts today, always reviewed</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-growth-ai.vercel.app/ref/happen-bank</div>
+  </div>
+  <div class="brand">HAPPEN BANK LIFECYCLE &amp; GROWTH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The risk in a logged-in member program is not a bad offer. It is <span class="accent">an offer nobody can prove earned the repeat visit, or defend to Legal six months later.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What a lifecycle roadmap runs into</h4>
+      <div class="line">Message and offer targeting, placement rules, Product's personalization build and Legal/Compliance/Risk review all touch the same campaign, and a change that looks right in isolation can quietly break a compliance assumption another team is relying on.</div>
+      <div class="line">Without a shared segmentation model and a documented test result, "we shipped a new offer" and "we know it worked" end up being two different claims, and only one of them is provable later.</div>
+      <div class="line">The fix is not another dashboard nobody trusts. It is an experimentation roadmap tied to upper-funnel metrics everyone agreed on before the test ran, with a trail Legal and Risk can sign off on.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, at smaller scale</h4>
+      <div class="line">At <b>Pixis</b>, I used Amplitude and Tableau to analyze behavior and segment-level test results across 30+ campaigns, then turned that read into channel and retention moves that lifted ROAS 40% and cut client churn 50%.</div>
+      <div class="line">I did not stop at the read. I <b>rebuilt the lead-flow system</b> itself at Plug Power into a logged-in nurture sequence, which is why cost per lead held at half its prior level past the first quarter.</div>
+      <div class="line">I run that same AI-assisted, human-reviewed analysis loop today at <b>Applied Materials</b>, because a message or offer only counts once someone can prove it worked and a reviewer has signed off on it.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Owning message and offer targeting, building the experimentation roadmap, and partnering with Product, Engineering and Legal/Compliance/Risk are all describing this exact loop: target the offer, test it, measure it against a real metric, and keep the proof.</div>
+  </div>
+  <div class="brand">HAPPEN BANK LIFECYCLE &amp; GROWTH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Lifecycle &amp; Growth opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own message/offer targeting... and placement rules."</div></div>
+      <div class="quote"><div class="q">"Build/run the experimentation roadmap... own test creative (briefing, revisions, and partnering with Engineering on placement QA)."</div></div>
+      <div class="quote"><div class="q">"Use AI to speed up analysis, creative variants, and readouts, always with human review."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Pixis segment analysis:</b> used Amplitude and Tableau across 30+ campaigns, turning segment-level test results into channel and retention decisions that lifted ROAS 40%.</div></div>
+      <div class="proof"><div class="p"><b>Plug Power experimentation:</b> owned 15+ A/B tests and analyzed 50+ inbound campaigns end to end, tying creative results to lead quality and stage 1 opportunities.</div></div>
+      <div class="proof"><div class="p"><b>Tableau and SQL measurement:</b> built the KPI framework at Sensata that segmented 50K+ connected devices and defined the upper-funnel metrics before a launch, not after.</div></div>
+      <div class="proof"><div class="p"><b>AI as a daily habit:</b> automate recurring content and audience analysis with Claude AI agents today at Applied Materials, every output reviewed before it ships.</div></div>
+    </div>
+  </div>
+  <div class="brand">HAPPEN BANK LIFECYCLE &amp; GROWTH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Pixis proof, in depth</div>
+  <h2>One segmentation model, one retention playbook per client, <span class="accent">a result that held past the first month.</span></h2>
+  <div class="lede">Built across an 8-client, $15K-$90K/month portfolio using Amplitude and Tableau to read behavior and test results across 30+ campaigns, then turning that read into proactive account strategy and vertical playbooks, the same read-then-act loop a logged-in member program runs on.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">40%</div>
+      <div class="lbl">Campaign ROAS Lift</div>
+      <div class="desc">Segment-level test results translated into channel and creative decisions across 30+ campaigns, not a single big swing.</div>
+    </div>
+    <div class="stat">
+      <div class="n">50%</div>
+      <div class="lbl">Client Churn Cut</div>
+      <div class="desc">Proactive account strategy and vertical retention playbooks that kept existing clients buying, not chasing new ones.</div>
+    </div>
+    <div class="stat">
+      <div class="n">3x</div>
+      <div class="lbl">ROAS in One Month</div>
+      <div class="desc">Full-funnel restructuring for a flagship client: creative refresh, smart bidding and cross-sell-ready lookalike expansion.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The same portfolio carried P&amp;L and revenue targets and an 8-person team, where Finance, Sales and the account team all had to agree on the same read before a retention play shipped. The common thread: target the segment, test it, then go back and prove it worked.</div>
+  <div class="brand">HAPPEN BANK LIFECYCLE &amp; GROWTH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on Happen Bank's Lifecycle &amp; Growth team looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the logged-in offer surface</div>
+      <div class="body">Pull every message and offer rule currently targeting existing members, the upper-funnel metric each one is measured against, and where Product's personalization build and the current test calendar already overlap.</div>
+      <div class="why"><strong>Why first:</strong> the disagreement is usually visible in the data before anyone names it. Same move that started the Pixis segmentation work.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first measured test</div>
+      <div class="body">Pick the offer with the clearest repeat-borrow or cross-sell case, define the upper-funnel metric and the segmentation before it ships, and build the test creative with Engineering on placement QA and Legal/Compliance/Risk on message review from the start.</div>
+      <div class="why"><strong>Why now:</strong> measuring from the start, not after launch, is what made the Pixis ROAS lift and the Plug Power cost-per-lead cut hold past the first read.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Document the test for the next one</div>
+      <div class="body">Turn the Week 1 map and the Week 2-3 result into a standard for how Product, Engineering and Legal/Compliance/Risk sign off on a message or offer test, in Tableau, and hand it to the next person running the roadmap.</div>
+      <div class="why"><strong>Why this fast:</strong> a result matters less if nobody can find the reasoning behind it later. Repeatability is the actual ask behind owning an experimentation roadmap.</div>
+    </div>
+  </div>
+  <div class="brand">HAPPEN BANK LIFECYCLE &amp; GROWTH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to turn existing members into repeat, multi-product customers and prove each test worked. I have already run that loop, twice.</h2>
+  <div class="body">
+    <p>The core proof is Pixis: <strong>40% campaign ROAS lift</strong> and a <strong>50% cut in client churn</strong>, both built on Amplitude and Tableau segment-level test reads across 30+ campaigns, the same read a logged-in member program needs before it targets the next offer.</p>
+    <p>What is harder to find is someone who also treats AI as a daily habit with a human review step built in, not a pilot. As Strategic Marketing III at <strong>Applied Materials</strong>, I automate recurring content and audience analysis with Claude AI agents today, which is the exact discipline this role is asking for.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-growth-ai.vercel.app/ref/happen-bank</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">HAPPEN BANK LIFECYCLE &amp; GROWTH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
