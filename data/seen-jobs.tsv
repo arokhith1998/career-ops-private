@@ -1,14 +1,14 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 linkedin.com/jobs/view/4493301067	Intuit	Money Revenue Strategy & Operations	https://www.linkedin.com/jobs/view/4493301067	built	BUILT	2026-11-22	2026-12-14	6	ledger gap closed 2026-12-14: pack+tracker row already existed from prior run (Notion #2197, Intuit #2154), never recorded BUILT in ledger
 linkedin.com/jobs/view/4468285731	Notion	Business Operations & Strategy	https://www.linkedin.com/jobs/view/4468285731	built	BUILT	2026-11-22	2026-12-14	6	ledger gap closed 2026-12-14: pack+tracker row already existed from prior run (Notion #2197, Intuit #2154), never recorded BUILT in ledger
-linkedin.com/jobs/view/4499934763	LH2 AI Labs	Founder's Office - Manufacturing & Plant Ops Data Partnerships	https://www.linkedin.com/jobs/view/4499934763	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4499934763	LH2 AI Labs	Founder's Office - Manufacturing & Plant Ops Data Partnerships	https://www.linkedin.com/jobs/view/4499934763	queued		2026-12-14	2026-12-14	5	
 linkedin.com/jobs/view/4499947282	LH2 AI Labs	Founder's Office - Cybersecurity Data Partnerships	https://www.linkedin.com/jobs/view/4499947282	queued	DROP:below-3.0	2026-12-14	2026-12-14	5	
-linkedin.com/jobs/view/4499953084	Miamin Systems	Chief of Staff	https://www.linkedin.com/jobs/view/4499953084	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4499953084	Miamin Systems	Chief of Staff	https://www.linkedin.com/jobs/view/4499953084	queued		2026-12-14	2026-12-14	5	
 linkedin.com/jobs/view/4499948134	Samarthya Financial Services Pvt Ltd	Analyst - Founder's Office	https://www.linkedin.com/jobs/view/4499948134	dropped	DROP:below-comp-floor	2026-12-14	2026-12-14	4	Salary check first (india track): Samarthya entry-level Hyderabad financial-analyst benchmarks top out well under 35 LPA; saar. JD states its own pay ~INR 40,000/month (~4.8 LPA before commission). Both far below the 35 LPA floor, dropped before scoring per scorePrompt().
-linkedin.com/jobs/view/4499944145	AffEx Healthcare	Founder's Office: Lead – Special Projects	https://www.linkedin.com/jobs/view/4499944145	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4499944145	AffEx Healthcare	Founder's Office: Lead – Special Projects	https://www.linkedin.com/jobs/view/4499944145	queued		2026-12-14	2026-12-14	5	
 linkedin.com/jobs/view/4498887582	saar.	Operations & Business Development, Founder's Office	https://www.linkedin.com/jobs/view/4498887582	dropped	DROP:below-comp-floor	2026-12-14	2026-12-14	4	Salary check first (india track): Samarthya entry-level Hyderabad financial-analyst benchmarks top out well under 35 LPA; saar. JD states its own pay ~INR 40,000/month (~4.8 LPA before commission). Both far below the 35 LPA floor, dropped before scoring per scorePrompt().
 linkedin.com/jobs/view/4439387657	Intuitive	Sr Product Manager - Ion Systems	https://www.linkedin.com/jobs/view/4439387657	dropped	DROP:below-3.0	2026-12-14	2026-12-14	3	ledger gap closed 2026-12-14: already evaluated as tracker row #1852 (2026-10-26, score 1.9/5, digest_only); resurfaced after 45-day ledger prune, same JD re-read, score unchanged
-linkedin.com/jobs/view/4493317613	Happen Bank	Credit Strategy & Pricing Manager	https://www.linkedin.com/jobs/view/4493317613	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4493317613	Happen Bank	Credit Strategy & Pricing Manager	https://www.linkedin.com/jobs/view/4493317613	queued		2026-12-14	2026-12-14	5	
 linkedin.com/jobs/view/4499581942	Matri	Founders Office	https://www.linkedin.com/jobs/view/4499581942	dropped	DROP:below-comp-floor	2026-12-14	2026-12-14	4	Repost of a previously-evaluated opening at the same comp (Matri ~3.6-6 LPA, Debe Learning ~3 LPA), both far below the india-track 35 LPA floor (config/profile.yml -> compensation.india). SALARY CHECK FIRST per scorePrompt(); dropped before scoring.
 linkedin.com/jobs/view/4500921734	Debe Learning	Founders Office Associate	https://www.linkedin.com/jobs/view/4500921734	dropped	DROP:below-comp-floor	2026-12-14	2026-12-14	4	Repost of a previously-evaluated opening at the same comp (Matri ~3.6-6 LPA, Debe Learning ~3 LPA), both far below the india-track 35 LPA floor (config/profile.yml -> compensation.india). SALARY CHECK FIRST per scorePrompt(); dropped before scoring.
 zapply.jobs/l/d/workday-warnerbros-global-r000110291	Warner Bros. Discovery	Assistant to the President and Chief Creative Officer, DC Studios	https://zapply.jobs/l/d/workday-warnerbros-global-R000110291?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
@@ -214,8 +214,538 @@ linkedin.com/jobs/view/4475608004	America First Credit Union	Sr Product Manager 
 linkedin.com/jobs/view/4485667021	Lincoln Financial	AVP & Actuary, New Business ALM and Emerging Risk Pricing	https://www.linkedin.com/jobs/view/4485667021	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
 jobs.foundationcapital.com/companies/arize-ai/jobs/77043455-technical-product-marketing-manager	Arize AI	Technical Product Marketing Manager, Competitive Intelligence & Sales Enablement	https://jobs.foundationcapital.com/companies/arize-ai/jobs/77043455-technical-product-marketing-manager	dropped	DROP:dead-posting	2026-12-14	2026-12-14	2	job-scraper (browser-extract.mjs) and visa-evaluator (WebFetch) both independently found 'no longer accepting applications' on the live page; check-liveness.mjs returned active twice but without a matched-pattern quote. Expired signal wins per liveness-core.mjs convention. visa-evaluator already cleared this employer TIER-1/BUILD (cached for future reqs) before the dead-posting flag surfaced.
 openai.com/careers/competitive-intelligence-lead-san-francisco	OpenAI	Competitive Intelligence Lead	https://openai.com/careers/competitive-intelligence-lead-san-francisco/	dropped	DROP:over-cap	2026-12-14	2026-12-14	3	JD states 8-12+ years PM/CI experience, exceeds US track max_years=6 (config/nightly.yml). Also a near-duplicate evergreen req of tracker row #2895 (2026-11-19, 2.7/5, digest_only) per job-scraper's cross-check; consistent conclusion either way.
-linkedin.com/jobs/view/4492301220	Sciforium	Product Marketing Manager	https://www.linkedin.com/jobs/view/4492301220	built	BUILT	2026-11-21	2026-12-13	22	
-linkedin.com/jobs/view/4492989959	Mixpanel	Deal Desk Analyst (Eastern Time Zone Preferred)	https://www.linkedin.com/jobs/view/4492989959	built	BUILT	2026-11-21	2026-12-13	9	
+linkedin.com/jobs/view/4459613073	Reed Smith LLP	Regional Business Development & Marketing Manager - Western Region	https://www.linkedin.com/jobs/view/4459613073	dropped	DROP:over-cap	2026-11-23	2026-12-14	6	
+linkedin.com/jobs/view/4476853667	Google	Strategy and Operations Lead	https://www.linkedin.com/jobs/view/4476853667	dropped	DROP:duplicate-existing-row	2026-10-10	2026-12-14	8	
+linkedin.com/jobs/view/4419650881	Netic	RevOps Lead	https://www.linkedin.com/jobs/view/4419650881	dropped	DROP:below-3.0	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4467412890	Abridge	Revenue Operations Manager, AI Tools	https://www.linkedin.com/jobs/view/4467412890	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4500919633	Aonic	AI-Native Chief of Staff	https://www.linkedin.com/jobs/view/4500919633	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4500960638	Google	Chief of Staff and GTM Lead	https://www.linkedin.com/jobs/view/4500960638	dropped	DROP:over-cap	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4414407212	Mizuho OSI	Downstream Product Marketing Manager	https://www.linkedin.com/jobs/view/4414407212	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4479484293	SPAN	Senior Channel Marketing Manager	https://www.linkedin.com/jobs/view/4479484293	dropped	DROP:over-cap	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4440266400	Google	Senior Product Manager, Databases & Analytics, Google Cloud	https://www.linkedin.com/jobs/view/4440266400	dropped	DROP:below-3.0	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4493329295	Happen Bank	Lifecycle & Growth Marketing Manager	https://www.linkedin.com/jobs/view/4493329295	queued		2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4485159995	NVIDIA	Marketing Manager, Open Source Foundations	https://www.linkedin.com/jobs/view/4485159995	dropped	DROP:over-cap	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4500920370	Black Diamond Recruiting LLC	Marketing Manager	https://www.linkedin.com/jobs/view/4500920370	dropped	SKIP:employer-hidden-cannot-gate	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4500914595	Haystack	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4500914595	dropped	SKIP:employer-hidden-cannot-gate	2026-12-14	2026-12-14	4	
+linkedin.com/jobs/view/4500907743	Eight Sleep	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4500907743	dropped	DROP:duplicate-existing-row	2026-12-14	2026-12-14	4	
+navan.com/careers/openings?gh_jid=8335553	Navan	Senior Performance Marketing Manager (Part-time)	https://navan.com/careers/openings?gh_jid=8335553	dropped	DROP:over-cap	2026-12-14	2026-12-14	4	
+zapply.jobs/l/d/workday-tysonfoods-tsn-r0501824	Tyson Foods	Cobb- Poultry Selection Worker	https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501824?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-kbr-kbr-careers-r2132409	KBR	Production Power Technician	https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132409?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-clarios-clarioscareers-wd51721	Clarios	Machine Operator	https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51721?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-americanfidelity-external-jr1178	American Fidelity	Product Strategy Analyst I	https://zapply.jobs/l/d/workday-americanfidelity-external-JR1178?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/sr-wabtec-3743990017416496	Wabtec	Drafting Print Clerk	https://zapply.jobs/l/d/sr-Wabtec-3743990017416496?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-swa-external-r-2026-75283	Southwest Airlines	Facilities Project Manager	https://zapply.jobs/l/d/workday-swa-external-R-2026-75283?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-abb-external-career-page-jr00055890	ABB	Machine Operator Entry 1st Shift	https://zapply.jobs/l/d/workday-abb-external-career-page-JR00055890?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-abb-external-career-page-jr00056093	ABB	Machine Operator Entry 2nd Shift	https://zapply.jobs/l/d/workday-abb-external-career-page-JR00056093?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-pnc-external-r243923	PNC Financial Services	Client Experience Associate	https://zapply.jobs/l/d/workday-pnc-external-R243923?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-pnc-external-r243918	PNC Financial Services	Relationship Business Banking Specialist	https://zapply.jobs/l/d/workday-pnc-external-R243918?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-r52387	Oshkosh Corporation	Material Handler I - 1st Shift	https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52387?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+apply.workable.com/weekday-1/j/06ce642bf0/apply	Weekday AI	Software Engineer - AI Expert	https://apply.workable.com/weekday-1/j/06CE642BF0/apply	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/greenhouse-doordashusa-8484396	DoorDash	Executive Assistant	https://zapply.jobs/l/d/greenhouse-doordashusa-8484396?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/microsoft-200041777	Microsoft	Applied Sciences INTERN	https://zapply.jobs/l/d/microsoft-200041777?s=gh-new-grad-data-science-jobs-2027	dropped	DROP:intern-coop-phd	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/phenom-ups-f0cac2d5-42b5-4d53-9f3f-9f69918a56c2	UPS	Seasonal Support Driver	https://zapply.jobs/l/d/phenom-ups-f0cac2d5-42b5-4d53-9f3f-9f69918a56c2?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/phenom-ups-a4388093-e14d-44dc-a04e-ca59518db231	UPS	Driver Helper	https://zapply.jobs/l/d/phenom-ups-a4388093-e14d-44dc-a04e-ca59518db231?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/eightfold-autodesk-1443154792003	Autodesk	Account Executive, Public Sector Expansion Sales (Virginia)	https://zapply.jobs/l/d/eightfold-autodesk-1443154792003?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/eightfold-autodesk-1443154748736	Autodesk	Forma Implementation Consultant	https://zapply.jobs/l/d/eightfold-autodesk-1443154748736?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/eightfold-autodesk-1443154791967	Autodesk	Account Executive, Expansion (Boston)	https://zapply.jobs/l/d/eightfold-autodesk-1443154791967?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/eightfold-autodesk-1443154396879	Autodesk	AEC Technical Sales Specialist	https://zapply.jobs/l/d/eightfold-autodesk-1443154396879?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/eightfold-autodesk-1443154743448	Autodesk	Go-To-Market Support Specialist	https://zapply.jobs/l/d/eightfold-autodesk-1443154743448?s=gh-new-grad-jobs-2027	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/eightfold-autodesk-1443154582838	Autodesk	Construction Technical Specialist (Central, Remote)	https://zapply.jobs/l/d/eightfold-autodesk-1443154582838?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/oracle-cummins-2443009	Cummins	Accountant	https://zapply.jobs/l/d/oracle-cummins-2443009?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/phenom-ascension-1321357	Ascension	Licensed Practical Nurse Skilled Nursing	https://zapply.jobs/l/d/phenom-ascension-1321357?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/phenom-ascension-24912	Ascension	Family Medicine Physician	https://zapply.jobs/l/d/phenom-ascension-24912?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/oracle-jpmorgan-chase-210814244	JPMorgan Chase	Relationship Banker - Elizabeth North Broad - Elizabeth, NJ (Bilingual Spanish/English Required)	https://zapply.jobs/l/d/oracle-jpmorgan-chase-210814244?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/oracle-goldman-sachs-190807	Goldman Sachs	Internal Audit - Executive Assistant - Birmingham	https://zapply.jobs/l/d/oracle-goldman-sachs-190807?s=gh-new-grad-jobs-2027	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/phenom-illinois-tool-works-jr11459	Illinois Tool Works	PCBA Team Lead	https://zapply.jobs/l/d/phenom-illinois-tool-works-JR11459?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/trakstar-planate-fk0z4lq	Planate Management Group	Site, Safety and Health Officer	https://zapply.jobs/l/d/trakstar-planate-fk0z4lq?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-wf-wellsfargojobs-r-591322	Wells Fargo	Personal Banker Key Biscayne FL	https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591322?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-wf-wellsfargojobs-r-591851	Wells Fargo	Personal Banker Coconut Grove Miami FL	https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-591851?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-wf-wellsfargojobs-r-592118	Wells Fargo	Personal Banker Cutler Bay Palmetto Bay FL	https://zapply.jobs/l/d/workday-wf-wellsfargojobs-R-592118?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/oracle-fortinet-25283	Fortinet	Named Account Manager, Enterprise	https://zapply.jobs/l/d/oracle-fortinet-25283?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/greenhouse-stokespacetechnologies-6284042004	Stoke Space	Assembly Technician - L1/L2	https://zapply.jobs/l/d/greenhouse-stokespacetechnologies-6284042004?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-bah-bah-jobs-r0248138	Booz Allen Hamilton	University - 2027 Summer Games Software Developer Intern - Atlanta, GA	https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248138?s=gh-new-grad-jobs-2027	dropped	DROP:intern-coop-phd	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-bah-bah-jobs-r0248384	Booz Allen Hamilton	University - 2027 Summer Games Systems Engineer Intern - Annapolis Junction, MD	https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248384?s=gh-new-grad-jobs-2027	dropped	DROP:intern-coop-phd	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/oracle-honeywell-aerospace-130884	Honeywell Aerospace	Electrical Engineer I	https://zapply.jobs/l/d/oracle-honeywell-aerospace-130884?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/oracle-ford-motor-company-75206	Ford Motor Company	Process Engineering Specialist (LAP)	https://zapply.jobs/l/d/oracle-ford-motor-company-75206?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/workday-micron-external-jr115682	Micron Technology	New College Grad - Data Scientist, AI for Business Functions	https://zapply.jobs/l/d/workday-micron-external-JR115682?s=gh-new-grad-data-science-jobs-2027	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/microsoft-200064446	Microsoft	Applied Scientist: Internship Opportunities, Turing	https://zapply.jobs/l/d/microsoft-200064446?s=gh-new-grad-data-science-jobs-2027	dropped	DROP:intern-coop-phd	2026-12-14	2026-12-14	1	
+zapply.jobs/l/d/microsoft-200064449	Microsoft	Applied Science: PhD Internship Opportunities, Turing	https://zapply.jobs/l/d/microsoft-200064449?s=gh-new-grad-data-science-jobs-2027	dropped	DROP:intern-coop-phd	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/conga/jobs/5325110007	Conga	Graphic Designer	https://job-boards.greenhouse.io/conga/jobs/5325110007	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/6sense/jobs/8257106?gh_jid=8257106	6sense	Business Solutions Partner - Enterprise AI	https://boards.greenhouse.io/6sense/jobs/8257106?gh_jid=8257106	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/6sense/jobs/8275589?gh_jid=8275589	6sense	Director, Business Solutions	https://boards.greenhouse.io/6sense/jobs/8275589?gh_jid=8275589	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/gainsight/146892ae-a133-401a-9565-85691ff3c405	Gainsight	GRC Engineer	https://jobs.ashbyhq.com/gainsight/146892ae-a133-401a-9565-85691ff3c405	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/gainsight/72d5c690-efee-4175-a8be-984b4877500b	Gainsight	Staff AI Security Architect	https://jobs.ashbyhq.com/gainsight/72d5c690-efee-4175-a8be-984b4877500b	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+navan.com/careers/openings?gh_jid=8334442	Navan	Director of Private Equity Partnerships	https://navan.com/careers/openings?gh_jid=8334442	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+navan.com/careers/openings?gh_jid=8306376	Navan	Manager, Travel Services - English Speaking (Alphaville, SP)	https://navan.com/careers/openings?gh_jid=8306376	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+navan.com/careers/openings?gh_jid=8335555	Navan	Senior Performance Marketing Manager (Part-time)	https://navan.com/careers/openings?gh_jid=8335555	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+navan.com/careers/openings?gh_jid=8335556	Navan	Senior Performance Marketing Manager (Part-time)	https://navan.com/careers/openings?gh_jid=8335556	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/intercom/jobs/7371989	Intercom	Senior Product Engineer	https://job-boards.greenhouse.io/intercom/jobs/7371989	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+workato.com/careers?gh_jid=8919945002	Workato	Principal Product Manager (Narrative & Digital Experience)	https://www.workato.com/careers?gh_jid=8919945002#open-roles	dropped	DROP:seniority-out-of-band	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/perplexity/91814621-dd0e-46d1-8aba-24957c5a4296	Perplexity	GTM Onboarding Program Manager	https://jobs.ashbyhq.com/Perplexity/91814621-dd0e-46d1-8aba-24957c5a4296	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/freshworks/postings/744000166877309	Freshworks	Manager - Inside Sales	https://api.smartrecruiters.com/v1/companies/freshworks/postings/744000166877309	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8569578002	Databricks	Lakebase Sales Specialist (Greater China Region)	https://databricks.com/company/careers/open-positions/job?gh_jid=8569578002	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8924844002	Databricks	Lakebase Sales Specialist (Greater China Region)	https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8922115002	Databricks	Lead Counsel, Strategic Alliances	https://databricks.com/company/careers/open-positions/job?gh_jid=8922115002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8741936002	Databricks	Manager/Senior Manager, Forward Deployed Engineering	https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8917711002	Databricks	Solutions Architect - Digital Natives and Startups	https://databricks.com/company/careers/open-positions/job?gh_jid=8917711002	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8921583002	Databricks	Solutions Architect Digital Natives & Scaleups Italy	https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8921585002	Databricks	Solutions Architect Israel	https://databricks.com/company/careers/open-positions/job?gh_jid=8921585002	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8893728002	Databricks	Solutions Architect - Retail	https://databricks.com/company/careers/open-positions/job?gh_jid=8893728002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8921587002	Databricks	Solutions Architect Spain	https://databricks.com/company/careers/open-positions/job?gh_jid=8921587002	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8886517002	Databricks	Sr. Solutions Architect - Travel and Hospitality	https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+databricks.com/company/careers/open-positions/job?gh_jid=8923831002	Databricks	Staff Machine Learning Engineer, CustomerLake (ML/LLM)	https://databricks.com/company/careers/open-positions/job?gh_jid=8923831002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/figma/jobs/6231956004?gh_jid=6231956004	Figma	Account Executive, Enterprise (São Paulo, Brazil)	https://boards.greenhouse.io/figma/jobs/6231956004?gh_jid=6231956004	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004	Figma	Manager, Software Engineering - AI Design Systems	https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004	Figma	Technical Support Engineer, Plugin & Apps (Bengaluru, India)	https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/cohere/247a481a-21cc-4829-94c7-8447b692c89e	Cohere	Head of Marketing Operations	https://jobs.ashbyhq.com/cohere/247a481a-21cc-4829-94c7-8447b692c89e	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/cohere/5e344658-f721-4f4a-b4df-b4052b6a0393	Cohere	Customer Success Manager, Public Sector & Defence (Top Secret Clearance)	https://jobs.ashbyhq.com/cohere/5e344658-f721-4f4a-b4df-b4052b6a0393	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/cohere/481389bc-49c1-4cea-bc68-9e67c7ca4dd9	Cohere	PR & Communications Manager - Germany	https://jobs.ashbyhq.com/cohere/481389bc-49c1-4cea-bc68-9e67c7ca4dd9	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/notion/30a5c739-185f-4a55-8a63-85974d687444	Notion	Business Systems Engineer	https://jobs.ashbyhq.com/notion/30a5c739-185f-4a55-8a63-85974d687444	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/snowflake/45535603-aa9b-4fce-b3ac-6babf38da22b	Snowflake	Sales Development Representative - German Speaker	https://jobs.ashbyhq.com/snowflake/45535603-aa9b-4fce-b3ac-6babf38da22b	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/snowflake/648ec104-24f8-4057-9d0b-3ffb88947f30	Snowflake	Senior Product Marketing Manager and Evangelist, ASEAN	https://jobs.ashbyhq.com/snowflake/648ec104-24f8-4057-9d0b-3ffb88947f30	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/snowflake/a77eec40-989a-4f44-ab00-f67bea608821	Snowflake	Senior Workplace Technician	https://jobs.ashbyhq.com/snowflake/a77eec40-989a-4f44-ab00-f67bea608821	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/snowflake/527f30a7-edf5-43f4-b573-7df77987e5d8	Snowflake	Lead Forward Deployed Engineer – Migration	https://jobs.ashbyhq.com/snowflake/527f30a7-edf5-43f4-b573-7df77987e5d8	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/snowflake/2a88cfe2-c699-4023-9725-6dd1703ab18c	Snowflake	Principal Security Architect, Applied Field Engineering	https://jobs.ashbyhq.com/snowflake/2a88cfe2-c699-4023-9725-6dd1703ab18c	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+careers.datadoghq.com/detail/6925405?gh_jid=6925405	Datadog	Enterprise Sales Executive	https://careers.datadoghq.com/detail/6925405/?gh_jid=6925405	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+careers.datadoghq.com/detail/8328266?gh_jid=8328266	Datadog	Immigration and Mobility Program Lead	https://careers.datadoghq.com/detail/8328266/?gh_jid=8328266	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+careers.datadoghq.com/detail/8284995?gh_jid=8284995	Datadog	Regional Manager, Sales Engineering - Key Accounts (East)	https://careers.datadoghq.com/detail/8284995/?gh_jid=8284995	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/clerk/7635ac5c-bb36-48aa-a572-e467eb9ab429	Clerk	Product Designer	https://jobs.ashbyhq.com/Clerk/7635ac5c-bb36-48aa-a572-e467eb9ab429	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/hex/d385e430-6ae6-4cd9-9d10-675387fb5634	Hex	Manager, Growth Sales	https://jobs.ashbyhq.com/hex/d385e430-6ae6-4cd9-9d10-675387fb5634	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8468330	MongoDB	Commercial Account Manager	https://www.mongodb.com/careers/job/?gh_jid=8468330	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8325493	MongoDB	Manager, Product - AI Builder Experience	https://www.mongodb.com/careers/job/?gh_jid=8325493	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8262052	MongoDB	Senior Enterprise Account Executive, Acquisition	https://www.mongodb.com/careers/job/?gh_jid=8262052	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8476133	MongoDB	Senior Enterprise Account Executive, Acquisition	https://www.mongodb.com/careers/job/?gh_jid=8476133	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8328176	MongoDB	Senior Product Manager, Developer and Agentic Experience	https://www.mongodb.com/careers/job/?gh_jid=8328176	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8476006	MongoDB	Senior Solutions Architect	https://www.mongodb.com/careers/job/?gh_jid=8476006	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8468096	MongoDB	Senior Solutions Architect	https://www.mongodb.com/careers/job/?gh_jid=8468096	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+mongodb.com/careers/job?gh_jid=8484559	MongoDB	Senior Solutions Architect	https://www.mongodb.com/careers/job/?gh_jid=8484559	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+fivetran.com/careers/job?gh_jid=8048807003	Fivetran	Senior Sales Engineer, Enterprise	https://www.fivetran.com/careers/job?gh_jid=8048807003	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+fivetran.com/careers/job?gh_jid=8041168003	Fivetran	Senior Software Engineer, Developer Experience	https://www.fivetran.com/careers/job?gh_jid=8041168003	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/sierra/19d700ac-5624-42fc-ab2b-868c9a23c4ea	Sierra	Enterprise Sales Engineer - Majors, Healthcare	https://jobs.ashbyhq.com/Sierra/19d700ac-5624-42fc-ab2b-868c9a23c4ea	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/sierra/fc4f328a-f09d-4861-9b3b-8884a7599ff3	Sierra	Sales Enablement Lead	https://jobs.ashbyhq.com/Sierra/fc4f328a-f09d-4861-9b3b-8884a7599ff3	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/sierra/2b511f15-831c-4c6b-86f4-b5a8d38d8019	Sierra	Enterprise Sales Engineer - Majors, Financial Services	https://jobs.ashbyhq.com/Sierra/2b511f15-831c-4c6b-86f4-b5a8d38d8019	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/elevenlabs/258de005-ab84-4cc7-9a59-1df0c74a12b8	ElevenLabs	B2B Marketing - India	https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/modal/d150d29c-c23d-4611-b439-e7ccecf2a051	Modal	Talent Partner, Technical	https://jobs.ashbyhq.com/modal/d150d29c-c23d-4611-b439-e7ccecf2a051	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/e46cea47-7901-4b8d-ad80-ec31223fefed	Harvey	Senior Product Designer	https://jobs.ashbyhq.com/harvey/e46cea47-7901-4b8d-ad80-ec31223fefed	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/37050642-ee74-457a-829c-ea7e77ec3cfc	Harvey	Account Executive, Mid-Market - Mexico	https://jobs.ashbyhq.com/harvey/37050642-ee74-457a-829c-ea7e77ec3cfc	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/7e75a1a6-1884-4772-86c2-2ea4d6a7a08d	Harvey	Research Engineer / Scientist, Data & Evals	https://jobs.ashbyhq.com/harvey/7e75a1a6-1884-4772-86c2-2ea4d6a7a08d	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/db7a2623-bc3c-4db9-b1e3-500c2622d194	Harvey	Research Engineer / Scientist, Reinforcement Learning	https://jobs.ashbyhq.com/harvey/db7a2623-bc3c-4db9-b1e3-500c2622d194	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/6ac97037-a307-4db9-a01f-22198262dbba	Harvey	Research Engineer / Scientist, Reinforcement Learning	https://jobs.ashbyhq.com/harvey/6ac97037-a307-4db9-a01f-22198262dbba	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/abe946d1-9890-413a-b567-6c68e32f7bb4	Harvey	Legal Engineer	https://jobs.ashbyhq.com/harvey/abe946d1-9890-413a-b567-6c68e32f7bb4	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/8d357b3f-43e0-4e30-8dd7-a326a5da96cc	Harvey	Senior Product Designer	https://jobs.ashbyhq.com/harvey/8d357b3f-43e0-4e30-8dd7-a326a5da96cc	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/eaf0f789-5d7f-400b-bd48-e398a32f307a	Harvey	Senior Product Designer	https://jobs.ashbyhq.com/harvey/eaf0f789-5d7f-400b-bd48-e398a32f307a	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/7d5946ab-9b70-4c33-9e0f-cadbf0b892aa	Harvey	Research Engineer, Infrastructure	https://jobs.ashbyhq.com/harvey/7d5946ab-9b70-4c33-9e0f-cadbf0b892aa	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/c0823904-f401-4cba-9611-71fd8d0d803e	Harvey	Legal Engineer, Product Specialist	https://jobs.ashbyhq.com/harvey/c0823904-f401-4cba-9611-71fd8d0d803e	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/a950ea5d-d1be-491c-b8c3-1c30237aa1bc	Harvey	Legal Engineer	https://jobs.ashbyhq.com/harvey/a950ea5d-d1be-491c-b8c3-1c30237aa1bc	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/710bcb7e-c80d-4f38-99e9-5e9704a54aaf	Harvey	Sales Manager, Enterprise, India	https://jobs.ashbyhq.com/harvey/710bcb7e-c80d-4f38-99e9-5e9704a54aaf	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/264aac9e-3f8d-402f-a33b-04d2fe1e16be	Harvey	Research Engineer, Infrastructure	https://jobs.ashbyhq.com/harvey/264aac9e-3f8d-402f-a33b-04d2fe1e16be	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/harvey/46912896-5a97-4955-ae27-1b110b3487ec	Harvey	Research Engineer / Scientist, Data & Evals	https://jobs.ashbyhq.com/harvey/46912896-5a97-4955-ae27-1b110b3487ec	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/plaid/3a15bd9d-e44c-4f88-bdbe-3f75d9053002	Plaid	Economist, Macro & Economic Insights	https://jobs.ashbyhq.com/plaid/3a15bd9d-e44c-4f88-bdbe-3f75d9053002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/plaid/a6324085-a7f8-4acd-9e36-a330a6249c4d	Plaid	Senior Infrastructure Engineer - Network Infrastructure	https://jobs.ashbyhq.com/plaid/a6324085-a7f8-4acd-9e36-a330a6249c4d	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/langchain/46c1a69d-5eff-425f-8f76-da7ddf047dd4	LangChain	Technical Support Engineer (EMEA)	https://jobs.ashbyhq.com/langchain/46c1a69d-5eff-425f-8f76-da7ddf047dd4	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/affirm/jobs/8098803003	Affirm	Staff Software Engineer, Backend (Observability)	https://job-boards.greenhouse.io/affirm/jobs/8098803003	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+bill.com/job?gh_jid=6233809004	BillCom	Business Continuity, Incident Management & Internal Audit Manager	https://www.bill.com/job?6233809004&gh_jid=6233809004	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/robinhood/jobs/8335168?gh_jid=8335168	Robinhood	Senior Android Engineer, Event Contracts	https://boards.greenhouse.io/robinhood/jobs/8335168?t=gh_src=&gh_jid=8335168	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/robinhood/jobs/7982640?gh_jid=7982640	Robinhood	Senior Android Engineer, Government Products	https://boards.greenhouse.io/robinhood/jobs/7982640?t=gh_src=&gh_jid=7982640	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/robinhood/jobs/8332458?gh_jid=8332458	Robinhood	Senior Counsel, Corporate & M&A	https://boards.greenhouse.io/robinhood/jobs/8332458?t=gh_src=&gh_jid=8332458	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/robinhood/jobs/8324648?gh_jid=8324648	Robinhood	Senior Payroll Tax Specialist	https://boards.greenhouse.io/robinhood/jobs/8324648?t=gh_src=&gh_jid=8324648	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/robinhood/jobs/8265786?gh_jid=8265786	Robinhood	Senior Software Engineer, Observability	https://boards.greenhouse.io/robinhood/jobs/8265786?t=gh_src=&gh_jid=8265786	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+boards.greenhouse.io/robinhood/jobs/5616144?gh_jid=5616144	Robinhood	Software Developer, Data Engineering	https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/airwallex/739ae3d3-12ca-4f26-bd9a-a80a74c4b0e0	Airwallex	Senior Software Engineer, Billing (Frontend)	https://jobs.ashbyhq.com/airwallex/739ae3d3-12ca-4f26-bd9a-a80a74c4b0e0	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/airwallex/70a4cf53-2312-48a9-973d-3f55f41ab2d3	Airwallex	Associate, Credit Risk Operations	https://jobs.ashbyhq.com/airwallex/70a4cf53-2312-48a9-973d-3f55f41ab2d3	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/airwallex/13453382-1b0c-4b0a-923d-967e80a6caeb	Airwallex	FP&A Manager	https://jobs.ashbyhq.com/airwallex/13453382-1b0c-4b0a-923d-967e80a6caeb	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/airwallex/71f26943-e6bc-4ae0-bb40-3d5d8968511a	Airwallex	Senior Solutions Engineer (HK)	https://jobs.ashbyhq.com/airwallex/71f26943-e6bc-4ae0-bb40-3d5d8968511a	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/airwallex/0cac0f40-891f-4084-9808-4224e8301e2c	Airwallex	Senior Software Engineer, GTPN	https://jobs.ashbyhq.com/airwallex/0cac0f40-891f-4084-9808-4224e8301e2c	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/airwallex/853ed8d6-9c57-46e7-b09f-a32022b6dbd3	Airwallex	Senior Software Engineer, Developer Experience	https://jobs.ashbyhq.com/airwallex/853ed8d6-9c57-46e7-b09f-a32022b6dbd3	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/sardine/b03b9dc7-9655-4eda-b918-7acd3da2ffb0	Sardine	Solutions Architect, Integrations - Public Sector (US)	https://jobs.ashbyhq.com/sardine/b03b9dc7-9655-4eda-b918-7acd3da2ffb0	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/wise/postings/744000166910781	Wise	Regulatory Compliance Manager	https://api.smartrecruiters.com/v1/companies/wise/postings/744000166910781	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/wise/postings/744000166902630	Wise	Payment Operations Team Lead (Global Processing)	https://api.smartrecruiters.com/v1/companies/wise/postings/744000166902630	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/wise/postings/744000166895135	Wise	Senior Software Engineer - Screening Engine	https://api.smartrecruiters.com/v1/companies/wise/postings/744000166895135	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/wise/postings/744000166886041	Wise	Payment Operations Regional Senior Specialist	https://api.smartrecruiters.com/v1/companies/wise/postings/744000166886041	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/wise/postings/744000166886148	Wise	Business Operations Associate Manager - Risk Assurance	https://api.smartrecruiters.com/v1/companies/wise/postings/744000166886148	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/wise/postings/744000166877409	Wise	FinCrime Operations Team Lead - SAR Reporting	https://api.smartrecruiters.com/v1/companies/wise/postings/744000166877409	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/socure/a7d64ca4-56fa-4068-9772-952db5ba5b03	Socure	Head of GTM, Fintech	https://jobs.ashbyhq.com/socure/a7d64ca4-56fa-4068-9772-952db5ba5b03	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.ashbyhq.com/socure/e6059baa-59bf-44f8-a08b-0630e5bf9649	Socure	Legal Counsel, Identity & Trust Products	https://jobs.ashbyhq.com/socure/e6059baa-59bf-44f8-a08b-0630e5bf9649	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/stockx/jobs/8923935002	StockX	Seasonal Operations Specialist - Night Shift	https://job-boards.greenhouse.io/stockx/jobs/8923935002	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+seatgeek.com/jobs/8331970?gh_jid=8331970	SeatGeek	Chief of Staff	https://seatgeek.com/jobs/8331970?gh_jid=8331970	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005	Razorpay	Lead Software Development Engineer	https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20	Cred	associate legal counsel	https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f	Cred	business analyst – business finance, strategy, and ir	https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/cred/224c14b0-0317-4512-b380-60c8acb2d4c2	Cred	issuance growth lead	https://jobs.lever.co/cred/224c14b0-0317-4512-b380-60c8acb2d4c2	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001649064	Swiggy	Visa Expert - CREW Captain	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001649064	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001649042	Swiggy	Visa Expert - CREW Captain	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001649042	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001648976	Swiggy	Account Manager	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001648976	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001648816	Swiggy	Growth Manager I	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001648816	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001538374	Swiggy	Content Lead	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001538374	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001537758	Swiggy	Account Manager	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001537758	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001537358	Swiggy	Sales Manager	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001537358	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001534564	Swiggy	Account Manager	https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001534564	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/gopuff/cd84e7af-f0a8-4967-8ebb-44981bcab6b7	Gopuff	Box Truck Driver (Non-CDL)	https://jobs.lever.co/gopuff/cd84e7af-f0a8-4967-8ebb-44981bcab6b7	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/gopuff/9da28d28-853e-4391-8e6e-f03888cb3f83	Gopuff	Operations Associate	https://jobs.lever.co/gopuff/9da28d28-853e-4391-8e6e-f03888cb3f83	dropped	DROP:non-target-country	2026-12-14	2026-12-14	1	
+jobs.lever.co/gopuff/d9327f4f-fdaf-4c2d-bcde-b281e0910beb	Gopuff	Process Lead, Little River, #330	https://jobs.lever.co/gopuff/d9327f4f-fdaf-4c2d-bcde-b281e0910beb	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323	Zeta	Site Reliability Engineer II	https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/turing/jobs/6237369004	Turing	Client Engagement Lead - Pharma & Life Sciences	https://job-boards.greenhouse.io/turing/jobs/6237369004	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/turing/jobs/6235204004	Turing	Marketplace Operations Lead	https://job-boards.greenhouse.io/turing/jobs/6235204004	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+job-boards.greenhouse.io/turing/jobs/6218247004	Turing	Senior DevOps & Infrastructure Engineer	https://job-boards.greenhouse.io/turing/jobs/6218247004	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.lever.co/rover/dbadff80-441d-43ff-ab7b-554ddcfb65a7	Rover	Affiliate and App Marketing Manager	https://jobs.lever.co/rover/dbadff80-441d-43ff-ab7b-554ddcfb65a7	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4477642378	Ironclad	Senior Marketing Operations Manager	https://www.linkedin.com/jobs/view/4477642378	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4439957836	Nooks	Marketing Operations Lead	https://www.linkedin.com/jobs/view/4439957836	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500972266	Remote Hunter	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4500972266	dropped	DROP:known-skip (visa gate ruled it out)	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500928328	Evlo AI	Business Analyst	https://www.linkedin.com/jobs/view/4500928328	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4499962352	TalentHop	Revenue Operations Specialist	https://www.linkedin.com/jobs/view/4499962352	dropped	DROP:known-skip (visa gate ruled it out)	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4449791733	Bevi	Sales Operations Manager	https://www.linkedin.com/jobs/view/4449791733	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4501785726	SuperSonic POS	Founding Revenue Operations Lead — Applied AI & Growth	https://www.linkedin.com/jobs/view/4501785726	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4493283975	Intuit	Money Revenue Strategy & Operations	https://www.linkedin.com/jobs/view/4493283975	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4475942933	DigiCert	Senior Manager, Revenue and Billing Assurance	https://www.linkedin.com/jobs/view/4475942933	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4493394389	Legends Global	Data & Analytics, CRM Specialist | Univ. of Maryland	https://www.linkedin.com/jobs/view/4493394389	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4390290634	Whatnot	Strategy and Operations Manager, Revenue Operations	https://www.linkedin.com/jobs/view/4390290634	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4477899058	Fluidra North America	Manager, Commercial Analytics	https://www.linkedin.com/jobs/view/4477899058	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4497386519	GlobalFoundries	Revenue Operations Analyst (2027 New College Graduate)	https://www.linkedin.com/jobs/view/4497386519	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4468669512	Synopsys Inc	Senior Business Analyst	https://www.linkedin.com/jobs/view/4468669512	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4477827420	Braze	Sales Operations Program Lead	https://www.linkedin.com/jobs/view/4477827420	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4501793697	EliseAI	GTM Strategy and Operations Senior Associate | Housing	https://www.linkedin.com/jobs/view/4501793697	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500911629	Haystack	Technical Product Manager	https://www.linkedin.com/jobs/view/4500911629	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4440268280	Google	Senior Product Manager, Databases & Analytics, Google Cloud	https://www.linkedin.com/jobs/view/4440268280	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485921056	Capital One	Manager, Product Management- Enterprise API Platforms, API Design	https://www.linkedin.com/jobs/view/4485921056	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4466992456	Oracle	Lead Principal Product Manager (OCI Dedicated Cloud)	https://www.linkedin.com/jobs/view/4466992456	dropped	DROP:seniority-out-of-band	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4467598843	Nextpower	Manager, Marketing-Global Events	https://www.linkedin.com/jobs/view/4467598843	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4486115312	Monolithic Power Systems	Sr. Manager, Technical Marketing & Applications (DC-DC Power Modules)	https://www.linkedin.com/jobs/view/4486115312	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500925669	Unit	Growth Marketer	https://www.linkedin.com/jobs/view/4500925669	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4474453170	EY-Parthenon	EY-Parthenon - Strategy and Execution - Strategy - Health - Senior Associate/Consultant	https://www.linkedin.com/jobs/view/4474453170	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500920720	VetJobs	Marketing Manager, Parts - Cranberry, PA	https://www.linkedin.com/jobs/view/4500920720	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500948029	Lighthouse	Marketing Director	https://www.linkedin.com/jobs/view/4500948029	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4431867185	Celestica	Global Marketing Communications Manager	https://www.linkedin.com/jobs/view/4431867185	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4446678295	Creative Circle	Marketing Director	https://www.linkedin.com/jobs/view/4446678295	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485378329	Peter Millar	Sr. Integrated Marketing Manager, Lifestyle	https://www.linkedin.com/jobs/view/4485378329	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4501905889	The Clorox Company	Brand Manager	https://www.linkedin.com/jobs/view/4501905889	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4497615730	Hyro	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4497615730	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4492622810	Dow	Marketing Manager - Consumer Solutions	https://www.linkedin.com/jobs/view/4492622810	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4491003473	Spectrio	Product Marketing Manager	https://www.linkedin.com/jobs/view/4491003473	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4477482773	Verkada	Senior Product Marketing Manager, Solutions	https://www.linkedin.com/jobs/view/4477482773	dropped	DROP:known-skip (visa gate ruled it out)	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4466899365	BKF Engineers	Market Lead - Federal, Land Development	https://www.linkedin.com/jobs/view/4466899365	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4418799213	Financial Technology Partners / FT Partners	FinTech / Blockchain /Crypto Business Development Specialist	https://www.linkedin.com/jobs/view/4418799213	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4499586990	Meta	Strategic Planning and Operations Manager, Business Marketing	https://www.linkedin.com/jobs/view/4499586990	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4450365861	BKF Engineers	Vice President, Business Development - Planning & Government Solutions	https://www.linkedin.com/jobs/view/4450365861	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4497224027	ABB	Product Marketing Manager - Switchboards	https://www.linkedin.com/jobs/view/4497224027	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485608982	Huntington National Bank	Payments Product Director	https://www.linkedin.com/jobs/view/4485608982	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4448623821	Scopely	Senior Associate Product Marketing Manager - Monopoly Go!	https://www.linkedin.com/jobs/view/4448623821	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4497212714	ABB	Product Marketing Manager - Switchboards	https://www.linkedin.com/jobs/view/4497212714	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485624601	Huntington National Bank	Payments Product Director	https://www.linkedin.com/jobs/view/4485624601	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4493290589	Capital One	Senior Associate, Corporate Strategy Market Intelligence	https://www.linkedin.com/jobs/view/4493290589	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4489053205	Crane ChemPharma & Energy	Business Line Manager - NAVG	https://www.linkedin.com/jobs/view/4489053205	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500926135	Haystack	Data Analyst	https://www.linkedin.com/jobs/view/4500926135	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500940950	Accenture	Growth Strategy Senior Manager	https://www.linkedin.com/jobs/view/4500940950	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4468816239	Environmental Science Associates	Water Utilities & Groundwater Market Leader	https://www.linkedin.com/jobs/view/4468816239	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4449980276	RWE	Business Development Manager West	https://www.linkedin.com/jobs/view/4449980276	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4477884317	Vercel	Integrated Campaigns Manager	https://www.linkedin.com/jobs/view/4477884317	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500929328	Evlo AI	Marketing Manager	https://www.linkedin.com/jobs/view/4500929328	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4460143630	Cushman & Wakefield	Marketing Manager, Multifamily Digital Marketing	https://www.linkedin.com/jobs/view/4460143630	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4499957029	TalentHop	Senior Digital Marketing Manager	https://www.linkedin.com/jobs/view/4499957029	dropped	DROP:known-skip (visa gate ruled it out)	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4499853094	Morningstar	Senior Demand Generation Manager	https://www.linkedin.com/jobs/view/4499853094	dropped	DROP:outside-target-metro	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485365669	Engine	ABM Manager, Strategic Products	https://www.linkedin.com/jobs/view/4485365669	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4468612409	Higgsfield AI	(Senior) Account Executive	https://www.linkedin.com/jobs/view/4468612409	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4471758605	DNV	Customer Success Manager (CSM)	https://www.linkedin.com/jobs/view/4471758605	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485122620	Lovable	Product Partnership Manager	https://www.linkedin.com/jobs/view/4485122620	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4480177113	Levelpath	Sales Engineer	https://www.linkedin.com/jobs/view/4480177113	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4460389876	Navan	Associate Account Manager	https://www.linkedin.com/jobs/view/4460389876	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4470937131	Armadin	Inside Sales Representative - Palo Alto	https://www.linkedin.com/jobs/view/4470937131	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4449303776	S&P Global	Senior Sales Specialist – Credit Risk Solutions (Corporate Market)	https://www.linkedin.com/jobs/view/4449303776	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4493153775	NVIDIA	Industry Development Specialist, Biopharmaceuticals	https://www.linkedin.com/jobs/view/4493153775	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4485645195	Zillow	Principal, Sales Strategy	https://www.linkedin.com/jobs/view/4485645195	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500927309	Haystack	Customer Success Manager	https://www.linkedin.com/jobs/view/4500927309	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500923280	Haystack	Renewal Manager	https://www.linkedin.com/jobs/view/4500923280	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4483098566	ACA Group	Director, Pricing Strategy & Deal Support	https://www.linkedin.com/jobs/view/4483098566	dropped	DROP:seniority-out-of-band	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4411561178	EY	Commercialization Architect_Assistant Director	https://www.linkedin.com/jobs/view/4411561178	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4469260218	Hitachi Energy	Specialist - Proposals and Business Development	https://www.linkedin.com/jobs/view/4469260218	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4476858500	ITT Inc.	Supervisor, Technical Sales Support	https://www.linkedin.com/jobs/view/4476858500	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4477856291	ATI	Market Analyst	https://www.linkedin.com/jobs/view/4477856291	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500944985	PlaySimple Games	Senior Manager/Associate Director - Special Projects (HRBP)	https://www.linkedin.com/jobs/view/4500944985	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4499590934	Thermo Fisher Scientific	Sr. Manager Content Capabilities and Innovation	https://www.linkedin.com/jobs/view/4499590934	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4501912564	Medtronic	Corporate Development/Business Development Program Manager	https://www.linkedin.com/jobs/view/4501912564	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500918644	L'Oréal	Market Engagement Lead, SAPMENA BEST - Hyderabad	https://www.linkedin.com/jobs/view/4500918644	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500951922	Hospilab Diagnostics (Hospilab Technology Pvt Ltd )	Director of Operations And Business Development	https://www.linkedin.com/jobs/view/4500951922	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4499953337	Laxmandeep	Vice Chairman	https://www.linkedin.com/jobs/view/4499953337	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500961611	Jopana Healthcare Technology Private Limited	Chief operations and bussiness development officer	https://www.linkedin.com/jobs/view/4500961611	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500976342	Cuemath	Director / Senior Director – US Business & Operations	https://www.linkedin.com/jobs/view/4500976342	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+linkedin.com/jobs/view/4500935945	PlaySimple Games	Manager - Strategy, M&A & Integration	https://www.linkedin.com/jobs/view/4500935945	dropped	DROP:no-target-role-match	2026-12-14	2026-12-14	1	
+jobs.thrivecap.com/companies/ramp-2/jobs/89216416-senior-manager-deal-desk	Ramp	Senior Manager, Deal Desk	https://jobs.thrivecap.com/companies/ramp-2/jobs/89216416-senior-manager-deal-desk	dropped	DROP:posting-closed	2026-12-14	2026-12-14	3	
+careers.kula.ai/zamp-ai/14858	Zamp	Founder's Office, Strategy & Operations	https://careers.kula.ai/zamp-ai/14858/	queued		2026-12-14	2026-12-14	3	
+linkedin.com/jobs/view/4492301220	Sciforium	Product Marketing Manager	https://www.linkedin.com/jobs/view/4492301220	built	BUILT	2026-11-21	2026-12-14	23	
+linkedin.com/jobs/view/4492989959	Mixpanel	Deal Desk Analyst (Eastern Time Zone Preferred)	https://www.linkedin.com/jobs/view/4492989959	built	BUILT	2026-11-21	2026-12-14	10	
+iimjobs.com/j/chief-of-staff-founder039s-office-ai-tech-1748315	Unknown (AI tech co.)	Chief of Staff, Founder's Office	https://www.iimjobs.com/j/chief-of-staff-founder039s-office-ai-tech-1748315	queued		2026-12-13	2026-12-14	5	
+linkedin.com/jobs/view/4474869343	DoorDash	Senior Associate, Finance & Strategy - Deal Desk	https://www.linkedin.com/jobs/view/4474869343	built	BUILT	2026-10-09	2026-12-14	20	
+linkedin.com/jobs/view/4493201863	Ramp	Associate, GTM Operations	https://www.linkedin.com/jobs/view/4493201863	built	BUILT	2026-12-13	2026-12-14	6	
+linkedin.com/jobs/view/4500066831	Hyperbolic	Demand Generation Manager	https://www.linkedin.com/jobs/view/4500066831	queued		2026-12-12	2026-12-14	9	
+linkedin.com/jobs/view/4501528231	Box	Demand Generation Manager, Industries – Public Sector	https://www.linkedin.com/jobs/view/4501528231	built	BUILT	2026-12-12	2026-12-14	10	
+linkedin.com/jobs/view/4501388232	Encord	Revenue Associate, RevOps	https://www.linkedin.com/jobs/view/4501388232	queued		2026-12-12	2026-12-14	7	
+linkedin.com/jobs/view/4500550106	Bedrock Robotics	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4500550106	queued		2026-12-12	2026-12-14	7	
+michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	Michael Page (client)	CEO's Office (Fintech)	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	queued		2026-12-12	2026-12-14	6	
+linkedin.com/jobs/view/4492108344	OpenAI	GTM Strategy & Operations, Sales Programs	https://www.linkedin.com/jobs/view/4492108344	queued		2026-12-11	2026-12-14	6	
+linkedin.com/jobs/view/4499784456	ByteDance	Regional Marketing Manager, US	https://www.linkedin.com/jobs/view/4499784456	queued		2026-12-11	2026-12-14	6	
+linkedin.com/jobs/view/4500887820	Braze	Marketing Analytics Lead	https://www.linkedin.com/jobs/view/4500887820	queued		2026-12-11	2026-12-14	6	
+linkedin.com/jobs/view/4455912455	Amazon Web Services (AWS)	Senior Cross-Category Marketing Manager, AWS Cross Category Marketing	https://www.linkedin.com/jobs/view/4455912455	queued		2026-11-13	2026-12-14	31	
+linkedin.com/jobs/view/4499375482	Klaviyo	Deal Desk Specialist	https://www.linkedin.com/jobs/view/4499375482	queued		2026-12-10	2026-12-14	9	
+linkedin.com/jobs/view/4499616669	Nooks	Demand Generation Lead	https://www.linkedin.com/jobs/view/4499616669	queued		2026-12-10	2026-12-14	6	
+linkedin.com/jobs/view/4499319358	Ooms Polymer Modified Bitumen Pvt. Ltd.	Chief of Staff	https://www.linkedin.com/jobs/view/4499319358	queued		2026-12-10	2026-12-14	6	
+linkedin.com/jobs/view/4499343726	ShopSe Digital Finance	Founder's Office	https://www.linkedin.com/jobs/view/4499343726	queued		2026-12-10	2026-12-14	6	
+linkedin.com/jobs/view/4483748266	Rithum	Senior Growth Marketing Manager	https://www.linkedin.com/jobs/view/4483748266	queued		2026-12-09	2026-12-14	7	
+linkedin.com/jobs/view/4496455124	Provue	Founder's Office	https://www.linkedin.com/jobs/view/4496455124	queued		2026-12-08	2026-12-14	8	
+linkedin.com/jobs/view/4496830118	Cloudinary	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4496830118	queued		2026-12-08	2026-12-14	7	
+linkedin.com/jobs/view/4499293622	Awign	Founder's Office Associate	https://www.linkedin.com/jobs/view/4499293622	queued		2026-12-08	2026-12-14	9	
+linkedin.com/jobs/view/4498977167	Otavo.ai	Founder's office	https://www.linkedin.com/jobs/view/4498977167	queued		2026-12-07	2026-12-14	7	
+linkedin.com/jobs/view/4497786861	Super Trading App	Chief of Staff	https://www.linkedin.com/jobs/view/4497786861	queued		2026-12-07	2026-12-14	7	
+linkedin.com/jobs/view/4317485721	EvenUp	Senior/Staff Product Manager, New Data Products	https://www.linkedin.com/jobs/view/4317485721	queued		2026-11-14	2026-12-14	29	
+linkedin.com/jobs/view/4496113765	Chai Shots	Head of Growth	https://www.linkedin.com/jobs/view/4496113765	queued		2026-12-05	2026-12-14	9	
+linkedin.com/jobs/view/4498836688	Tesla	Sr. Sales Operations Analyst, Megapack	https://www.linkedin.com/jobs/view/4498836688	queued		2026-12-05	2026-12-14	9	
+linkedin.com/jobs/view/4498506262	Spice Money	Product Growth Head - Spice Money (Tier 1 Background)	https://www.linkedin.com/jobs/view/4498506262	queued		2026-12-05	2026-12-14	9	
+linkedin.com/jobs/view/4484392151	Applied Materials	Product Marketing Manager	https://www.linkedin.com/jobs/view/4484392151	queued		2026-11-03	2026-12-14	39	
+linkedin.com/jobs/view/4497538042	Google	Product Marketing Manager, AI Safety, Global AI Marketing	https://www.linkedin.com/jobs/view/4497538042	queued		2026-12-05	2026-12-14	8	
+linkedin.com/jobs/view/4498168601	Obsidian Security	RevOps Senior Manager	https://www.linkedin.com/jobs/view/4498168601	queued		2026-12-04	2026-12-14	9	
+linkedin.com/jobs/view/4498279533	Reducto	Business Operations Associate	https://www.linkedin.com/jobs/view/4498279533	queued		2026-12-04	2026-12-14	9	
+linkedin.com/jobs/view/4498266463	Roo	Product Marketing Manager	https://www.linkedin.com/jobs/view/4498266463	queued		2026-12-04	2026-12-14	9	
+linkedin.com/jobs/view/4481276783	Cursor	Solutions Strategy & Operations Manager	https://www.linkedin.com/jobs/view/4481276783	queued		2026-10-20	2026-12-14	13	
+linkedin.com/jobs/view/4472768775	Coram AI	Senior Strategy & Operations Manager	https://www.linkedin.com/jobs/view/4472768775	queued		2026-12-03	2026-12-14	11	
+linkedin.com/jobs/view/4496969696	Twitch	Senior Manager, GTM Strategy & Operations	https://www.linkedin.com/jobs/view/4496969696	queued		2026-12-03	2026-12-14	11	
+linkedin.com/jobs/view/4497124574	OpenSesame	Deal Desk Analyst	https://www.linkedin.com/jobs/view/4497124574	queued		2026-12-03	2026-12-14	10	
+linkedin.com/jobs/view/4495433690	Sony Interactive Entertainment	Sr. Analyst, Platform Business Strategy	https://www.linkedin.com/jobs/view/4495433690	queued		2026-12-03	2026-12-14	10	
+linkedin.com/jobs/view/4497109863	Good Health Company	Chief of Staff - US Shift	https://www.linkedin.com/jobs/view/4497109863	queued		2026-12-03	2026-12-14	10	
+linkedin.com/jobs/view/4497602065	Golden Home Access	Chief of Staff to the Founders | Strategy, Operations & AI	https://www.linkedin.com/jobs/view/4497602065	queued		2026-12-02	2026-12-14	10	
+linkedin.com/jobs/view/4494828007	Bennet and Bernard Custom Homes	Chief of Staff / Founder’s Office	https://www.linkedin.com/jobs/view/4494828007	queued		2026-12-01	2026-12-14	13	
+linkedin.com/jobs/view/4496572991	Zscaler	Product Marketing Manager -ZPA	https://www.linkedin.com/jobs/view/4496572991	queued		2026-12-01	2026-12-14	10	
+linkedin.com/jobs/view/4496236851	Tinder	Sr. Product Manager, Revenue	https://www.linkedin.com/jobs/view/4496236851	queued		2026-12-01	2026-12-14	10	
+jobs.lever.co/hive/46a2b956-a8e4-4b91-a404-08121e10bb62	Hive	Product Manager, Consumer Applications	https://jobs.lever.co/hive/46a2b956-a8e4-4b91-a404-08121e10bb62	queued		2026-12-01	2026-12-14	9	
+linkedin.com/jobs/view/4495356923	D&D Healthcare	Chief of Staff	https://www.linkedin.com/jobs/view/4495356923	queued		2026-11-29	2026-12-14	11	
+linkedin.com/jobs/view/4488468523	GitLab	Lead, Community Growth Marketing Manager	https://www.linkedin.com/jobs/view/4488468523	queued		2026-11-29	2026-12-14	11	
+linkedin.com/jobs/view/4404394566	Suite Studios	Demand Generation Manager, AI	https://www.linkedin.com/jobs/view/4404394566	queued		2026-10-10	2026-12-14	50	
+linkedin.com/jobs/view/4384512850	Recor Medical	Marketing Manager, Downstream Marketing	https://www.linkedin.com/jobs/view/4384512850	queued		2026-11-28	2026-12-14	15	
+linkedin.com/jobs/view/4434144346	Canonical	Sales Operations Analyst	https://www.linkedin.com/jobs/view/4434144346	queued		2026-11-28	2026-12-14	12	
+linkedin.com/jobs/view/4495000637	Asper.ai	Strategy Lead - Founder's Office	https://www.linkedin.com/jobs/view/4495000637	queued		2026-11-26	2026-12-14	17	
+linkedin.com/jobs/view/4494919488	End to End Integrity Solutions	Founder's Office - Wellness Venture	https://www.linkedin.com/jobs/view/4494919488	queued		2026-11-26	2026-12-14	17	
+linkedin.com/jobs/view/4493869006	LeapSwitch Networks	Chief Of Staff	https://www.linkedin.com/jobs/view/4493869006	queued		2026-11-27	2026-12-14	13	
+linkedin.com/jobs/view/4493820261	UrbanWrk	Lead – Strategic Initiatives | CEO’s Office	https://www.linkedin.com/jobs/view/4493820261	queued		2026-11-27	2026-12-14	13	
+linkedin.com/jobs/view/4469992964	Avathon	Corporate Strategist, Go-to-Market Strategy	https://www.linkedin.com/jobs/view/4469992964	queued		2026-09-22	2026-12-14	51	
+linkedin.com/jobs/view/4494611908	Billion BaseCamp	Associate: Founder's Office	https://www.linkedin.com/jobs/view/4494611908	queued		2026-11-26	2026-12-14	14	
+linkedin.com/jobs/view/4480703050	Ascendion	Marketing Manager	https://www.linkedin.com/jobs/view/4480703050	queued		2026-10-22	2026-12-14	50	
+linkedin.com/jobs/view/4377295797	Veeva Systems	Senior Product Manager - Vault CRM - Med Tech	https://www.linkedin.com/jobs/view/4377295797	queued		2026-09-21	2026-12-14	26	
+linkedin.com/jobs/view/4494080653	Ascendion	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4494080653	queued		2026-11-24	2026-12-14	19	
+linkedin.com/jobs/view/4493768104	Superworq	Product Marketing Manager - Remote	https://www.linkedin.com/jobs/view/4493768104	queued		2026-11-23	2026-12-14	20	
+linkedin.com/jobs/view/4493750271	Career Shifts Consulting	Associate, Founder’s Office	https://www.linkedin.com/jobs/view/4493750271	queued		2026-11-23	2026-12-14	20	
+linkedin.com/jobs/view/4478807868	RingCentral	Senior Analyst, Strategy & Business Operations - P&T Transformation & Product Adoption	https://www.linkedin.com/jobs/view/4478807868	queued		2026-11-24	2026-12-14	15	
+linkedin.com/jobs/view/4492688682	Amwoodo	Founder's office- Operations	https://www.linkedin.com/jobs/view/4492688682	queued		2026-11-24	2026-12-14	15	
+linkedin.com/jobs/view/4493191765	Haystack	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4493191765	queued	QUEUED	2026-11-23	2026-12-14	16	
+linkedin.com/jobs/view/4466895958	Resonate	Senior Demand Generation Manager	https://www.linkedin.com/jobs/view/4466895958	queued		2026-10-31	2026-12-14	37	
+linkedin.com/jobs/view/4484860701	Google	Product Manager I	https://www.linkedin.com/jobs/view/4484860701	queued		2026-11-22	2026-12-14	17	
+linkedin.com/jobs/view/4492955184	Double	Demand Generation Manager	https://www.linkedin.com/jobs/view/4492955184	queued		2026-11-21	2026-12-14	18	
+linkedin.com/jobs/view/4467128989	GigaDevice Semiconductor Inc.	Regional Marketing Manager	https://www.linkedin.com/jobs/view/4467128989	queued		2026-10-28	2026-12-14	40	
+linkedin.com/jobs/view/4492773795	Stellic	Product Marketing Manager	https://www.linkedin.com/jobs/view/4492773795	queued	DUP:same-night-already-queued	2026-11-20	2026-12-14	23	
+linkedin.com/jobs/view/4492549693	AKASA	Sr. Product Manager	https://www.linkedin.com/jobs/view/4492549693	queued		2026-11-20	2026-12-14	19	
+linkedin.com/jobs/view/4465233946	Vagaro	Senior Creative Strategist, Growth Marketing	https://www.linkedin.com/jobs/view/4465233946	queued		2026-10-29	2026-12-14	40	
+linkedin.com/jobs/view/4492798722	Flexing It®	Chief of Staff	https://www.linkedin.com/jobs/view/4492798722	queued		2026-11-20	2026-12-14	19	
+linkedin.com/jobs/view/4492489838	Akraya, Inc.	Marketing Manager III: 26-03495	https://www.linkedin.com/jobs/view/4492489838	queued		2026-11-20	2026-12-14	19	
+linkedin.com/jobs/view/4492272314	Firmable	GTM Operations Analyst	https://www.linkedin.com/jobs/view/4492272314	queued		2026-11-19	2026-12-14	20	
+linkedin.com/jobs/view/4491717629	Restaurant365	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4491717629	queued		2026-11-18	2026-12-14	22	
+linkedin.com/jobs/view/4491711531	ElevenX Capital	Associate Chief of Staff	https://www.linkedin.com/jobs/view/4491711531	queued		2026-11-18	2026-12-14	22	
+linkedin.com/jobs/view/4491813053	Intuit	Staff Product Manager - Credit Karma Money	https://www.linkedin.com/jobs/view/4491813053	queued		2026-11-18	2026-12-14	21	
+linkedin.com/jobs/view/4490966581	Visa	Product Manager, Consumer Credit Commercialization	https://www.linkedin.com/jobs/view/4490966581	queued		2026-11-17	2026-12-14	22	
+linkedin.com/jobs/view/4385176610	Checkr, Inc.	Senior Product Manager, Verifications	https://www.linkedin.com/jobs/view/4385176610	queued		2026-11-17	2026-12-14	22	
+linkedin.com/jobs/view/4489704534	AgileGrid Solutions	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4489704534	queued		2026-11-16	2026-12-14	22	nightly discover 2026-11-16, Agent 4 score+queue
+linkedin.com/jobs/view/4490268908	Optimum Solutions Pte Ltd	Chief of Staff	https://www.linkedin.com/jobs/view/4490268908	queued		2026-11-16	2026-12-14	22	
+linkedin.com/jobs/view/4417662697	SHI International Corp.	Sr. Solutions Marketing Manager - Cybersecurity	https://www.linkedin.com/jobs/view/4417662697	queued		2026-11-16	2026-12-14	22	
+linkedin.com/jobs/view/4482330993	Google	Product Manager, Advertiser Platform	https://www.linkedin.com/jobs/view/4482330993	queued		2026-11-15	2026-12-14	22	
+linkedin.com/jobs/view/4489354372	Coframe	Growth Marketing Lead	https://www.linkedin.com/jobs/view/4489354372	queued		2026-11-15	2026-12-14	22	
+jobs.weekday.works/head-of-growth-at-doubletick-4400080991	DoubleTick	Head of Growth	https://jobs.weekday.works/head-of-growth-at-doubletick-4400080991	queued		2026-11-15	2026-12-14	21	
+linkedin.com/jobs/view/4490750458	Ottimate	Product Marketing Manager	https://www.linkedin.com/jobs/view/4490750458	queued		2026-11-14	2026-12-14	22	
+apply.workable.com/lokal-app/jobs/view/2359872e31.md	Lokal	Head of Growth Marketing	https://apply.workable.com/lokal-app/jobs/view/2359872E31.md	queued		2026-11-12	2026-12-14	23	
+linkedin.com/jobs/view/4469794887	Virtuous	Product Marketing Manager- Intelligence	https://www.linkedin.com/jobs/view/4469794887	queued		2026-11-03	2026-12-14	36	jd extracted 2026-11-10 nightly run, agent2
+linkedin.com/jobs/view/4481163073	Abnormal AI	Product Marketing Manager	https://www.linkedin.com/jobs/view/4481163073	queued		2026-11-13	2026-12-14	25	
+linkedin.com/jobs/view/4489538678	The Cinnamon Kitchen	Head of Growth - D2C	https://www.linkedin.com/jobs/view/4489538678	queued		2026-11-13	2026-12-14	23	
+linkedin.com/jobs/view/4489544930	TerraTern	Founder's Office	https://www.linkedin.com/jobs/view/4489544930	queued		2026-11-13	2026-12-14	23	
+linkedin.com/jobs/view/4490563668	Greaves Electric Mobility	Program Manager – CEO's Office [Strategy, M&A & Investor Relations]	https://www.linkedin.com/jobs/view/4490563668	queued		2026-11-13	2026-12-14	23	
+linkedin.com/jobs/view/4489096623	PeopleCap	Head of Growth (Sales & Distribution)	https://www.linkedin.com/jobs/view/4489096623	queued		2026-11-12	2026-12-14	22	
+linkedin.com/jobs/view/4478905782	Cash App	Lifecycle Marketing Manager	https://www.linkedin.com/jobs/view/4478905782	queued		2026-10-21	2026-12-14	49	
+linkedin.com/jobs/view/4488655357	FINAGG Technologies Private Limited	Chief of Staff to the Co-Founder & CEO	https://www.linkedin.com/jobs/view/4488655357	queued		2026-11-11	2026-12-14	27	
+linkedin.com/jobs/view/4489911315	Altera Institute	Founder's Office	https://www.linkedin.com/jobs/view/4489911315	queued		2026-11-11	2026-12-14	26	
+linkedin.com/jobs/view/4488853416	Smartagro Farms Pvt Ltd	Chief of Staff	https://www.linkedin.com/jobs/view/4488853416	queued		2026-11-10	2026-12-14	27	jd extracted 2026-11-10 nightly run, agent2
+linkedin.com/jobs/view/4489109011	Tilt	Head of Growth, NIRA	https://www.linkedin.com/jobs/view/4489109011	queued		2026-11-10	2026-12-14	24	jd extracted 2026-11-10 nightly run, agent2
+linkedin.com/jobs/view/4489198680	Wand AI	Product Marketing Manager	https://www.linkedin.com/jobs/view/4489198680	queued		2026-11-10	2026-12-14	23	jd extracted 2026-11-10 nightly run, agent2
+linkedin.com/jobs/view/4487991941	AB kids life coach	Founder's Office Executive – Growth & Strategic Partnerships	https://www.linkedin.com/jobs/view/4487991941	queued		2026-11-10	2026-12-14	23	jd extracted 2026-11-10 nightly run, agent2
+linkedin.com/jobs/view/4487425245	Walmart Connect	(USA) Manager, Product Marketing	https://www.linkedin.com/jobs/view/4487425245	queued		2026-11-10	2026-12-14	23	jd extracted 2026-11-10 nightly run, agent2
+linkedin.com/jobs/view/4487639832	Haystack	Marketing Manager	https://www.linkedin.com/jobs/view/4487639832	queued		2026-11-09	2026-12-14	24	
+linkedin.com/jobs/view/3996837274	DoorDash	Product Manager (Multiple Levels)	https://www.linkedin.com/jobs/view/3996837274	queued		2026-09-25	2026-12-14	44	
+linkedin.com/jobs/view/4442945123	Abnormal AI	Senior Product Marketing Manager - Core Products	https://www.linkedin.com/jobs/view/4442945123	queued		2026-11-08	2026-12-14	27	
+linkedin.com/jobs/view/4486296083	Oscar Health	Senior Product Manager, Marketplace	https://www.linkedin.com/jobs/view/4486296083	queued		2026-11-07	2026-12-14	27	
+linkedin.com/jobs/view/4488075662	SmartSuite	Revenue Operations Analyst (Remote)	https://www.linkedin.com/jobs/view/4488075662	queued		2026-11-06	2026-12-14	28	
+linkedin.com/jobs/view/4363194490	SPAN	Senior Software Product Manager - Homeowner	https://www.linkedin.com/jobs/view/4363194490	queued		2026-11-04	2026-12-14	31	
+linkedin.com/jobs/view/4479219005	Venmo	Lead Product Manager, Venmo Credit Card and Lending	https://www.linkedin.com/jobs/view/4479219005	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4486820744	Entrust Family Office	Chief of Staff - Founders' Office	https://www.linkedin.com/jobs/view/4486820744	queued		2026-11-03	2026-12-14	34	
+linkedin.com/jobs/view/4486060794	Empromptu.ai	Founding Growth Marketing Manager	https://www.linkedin.com/jobs/view/4486060794	queued		2026-11-04	2026-12-14	33	
+linkedin.com/jobs/view/4484642292	Branly.ai	Entrepreneur in Residence (EIR), Growth and Revenue	https://www.linkedin.com/jobs/view/4484642292	queued		2026-11-04	2026-12-14	30	
+linkedin.com/jobs/view/4470220924	Uber	Product Manager II - Payments	https://www.linkedin.com/jobs/view/4470220924	queued		2026-09-22	2026-12-14	32	
+linkedin.com/jobs/view/4462030453	Ambient.ai	Senior Product Manager	https://www.linkedin.com/jobs/view/4462030453	queued		2026-11-03	2026-12-14	32	
+linkedin.com/jobs/view/4485720784	Good Health Company	Chief of Staff - US Shift	https://www.linkedin.com/jobs/view/4485720784	queued		2026-11-03	2026-12-14	33	
+linkedin.com/jobs/view/4485791472	Anthropic	Product Marketing Manager, Platform	https://www.linkedin.com/jobs/view/4485791472	queued		2026-11-03	2026-12-14	33	
+linkedin.com/jobs/view/4484364505	Square	Senior Manager, GTM Strategy & Operations, Square	https://www.linkedin.com/jobs/view/4484364505	queued		2026-11-03	2026-12-14	32	
+linkedin.com/jobs/view/4484371136	TipTop Things Limited	Senior Manager - Founder's Office	https://www.linkedin.com/jobs/view/4484371136	queued		2026-11-03	2026-12-14	34	
+zapply.jobs/l/d/oracle-citizens-financial-49510	Citizens Financial Group	Private Bank, Deposit/Liquidity Product Manager	https://zapply.jobs/l/d/oracle-citizens-financial-49510?s=gh-new-grad-jobs-2027	queued		2026-10-30	2026-12-14	51	
+linkedin.com/jobs/view/4485430798	Volopay	Founder’s Office - Partnerships & Growth	https://www.linkedin.com/jobs/view/4485430798	queued		2026-11-02	2026-12-14	34	
+linkedin.com/jobs/view/4484303037	Riitek	Founders Office	https://www.linkedin.com/jobs/view/4484303037	queued		2026-11-02	2026-12-14	37	
+linkedin.com/jobs/view/4435304748	Zscaler	Product Marketing Manager - AI Protect	https://www.linkedin.com/jobs/view/4435304748	queued		2026-10-11	2026-12-14	48	
+linkedin.com/jobs/view/4475260028	Cloudflare	Technical Product Marketing Manager	https://www.linkedin.com/jobs/view/4475260028	queued		2026-10-10	2026-12-14	47	
+linkedin.com/jobs/view/4485131689	Sports Paddock	Founder's Office	https://www.linkedin.com/jobs/view/4485131689	queued		2026-11-01	2026-12-14	34	
+linkedin.com/jobs/view/4440667419	Veeva Systems	Product Manager - Vault CRM Suite	https://www.linkedin.com/jobs/view/4440667419	queued		2026-11-01	2026-12-14	34	
+linkedin.com/jobs/view/4485935244	Roboflow	Sales Operations Analyst	https://www.linkedin.com/jobs/view/4485935244	queued		2026-11-01	2026-12-14	34	
+linkedin.com/jobs/view/4485619956	MotherDuck	Product Marketing Manager	https://www.linkedin.com/jobs/view/4485619956	queued		2026-10-31	2026-12-14	34	
+linkedin.com/jobs/view/4485122983	Ambarella Inc	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4485122983	queued		2026-10-31	2026-12-14	34	
+linkedin.com/jobs/view/4485666527	Color	Engagement Marketing Manager	https://www.linkedin.com/jobs/view/4485666527	queued		2026-10-31	2026-12-14	34	
+linkedin.com/jobs/view/4484956873	Highwire	Channel Marketing Manager (Contract)	https://www.linkedin.com/jobs/view/4484956873	queued		2026-10-30	2026-12-14	35	
+linkedin.com/jobs/view/4485235793	Arena	Product Marketing Manager	https://www.linkedin.com/jobs/view/4485235793	queued		2026-10-30	2026-12-14	35	
+linkedin.com/jobs/view/4483877712	SalesMonk.ai	Founder's Office - Fulfillment Lead	https://www.linkedin.com/jobs/view/4483877712	queued		2026-10-29	2026-12-14	36	
+linkedin.com/jobs/view/4483613295	Soulace Consulting Pvt Ltd	Chief Of Staff to CEO's Office	https://www.linkedin.com/jobs/view/4483613295	queued		2026-10-27	2026-12-14	40	
+linkedin.com/jobs/view/4484012895	Corenza for HRs	Founder Office	https://www.linkedin.com/jobs/view/4484012895	queued		2026-10-28	2026-12-14	36	
+linkedin.com/jobs/view/4465188564	Envoy	Demand Generation Manager	https://www.linkedin.com/jobs/view/4465188564	queued		2026-10-04	2026-12-14	56	
+linkedin.com/jobs/view/4483293114	DrWell® Connect	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4483293114	queued		2026-10-27	2026-12-14	37	
+linkedin.com/jobs/view/4482986611	Techdome	Founder’s Office: Strategy & Execution Associate	https://www.linkedin.com/jobs/view/4482986611	queued		2026-10-27	2026-12-14	37	
+linkedin.com/jobs/view/4482989966	ENEG Mobility	Founder's Office	https://www.linkedin.com/jobs/view/4482989966	queued		2026-10-27	2026-12-14	37	
+linkedin.com/jobs/view/4465150470	Cytek Biosciences	Sales Operations Data Analyst	https://www.linkedin.com/jobs/view/4465150470	queued		2026-10-04	2026-12-14	42	
+linkedin.com/jobs/view/4482901640	Wingy	Founder's Office	https://www.linkedin.com/jobs/view/4482901640	queued		2026-10-26	2026-12-14	41	
+linkedin.com/jobs/view/4456654585	Commence	Pricing Manager	https://www.linkedin.com/jobs/view/4456654585	queued		2026-10-05	2026-12-14	39	
+linkedin.com/jobs/view/4436850192	Everpure	Senior Product Manager – AI & Workflow Automation, Pure1	https://www.linkedin.com/jobs/view/4436850192	queued		2026-10-04	2026-12-14	39	
+linkedin.com/jobs/view/4474780919	Instawork	Business Operations Associate, AI & Automation	https://www.linkedin.com/jobs/view/4474780919	queued		2026-10-25	2026-12-14	41	
+linkedin.com/jobs/view/4475004289	Amazon Web Services (AWS)	Sr. Partner Marketing Manager, AI Partner Marketing	https://www.linkedin.com/jobs/view/4475004289	queued		2026-10-25	2026-12-14	38	
+linkedin.com/jobs/view/4435332613	Turo	Lead Product Manager, Guest – Discovery & Search	https://www.linkedin.com/jobs/view/4435332613	queued		2026-10-25	2026-12-14	38	
+linkedin.com/jobs/view/4456772317	Braze	Senior Partner Marketing Manager	https://www.linkedin.com/jobs/view/4456772317	queued		2026-10-25	2026-12-14	38	
+linkedin.com/jobs/view/4464274892	Meta	Competitive Intelligence Program Manager	https://www.linkedin.com/jobs/view/4464274892	queued		2026-10-25	2026-12-14	38	
+linkedin.com/jobs/view/4463931244	GoodRx	GTM Manager, Media Strategy & Execution	https://www.linkedin.com/jobs/view/4463931244	queued		2026-10-25	2026-12-14	38	
+linkedin.com/jobs/view/4483179926	Ambience Healthcare	Product Manager, Emergency Department Platform	https://www.linkedin.com/jobs/view/4483179926	queued		2026-10-24	2026-12-14	38	
+linkedin.com/jobs/view/4474541139	Atlassian	Manager, Deal Desk	https://www.linkedin.com/jobs/view/4474541139	queued		2026-10-23	2026-12-14	41	
+linkedin.com/jobs/view/4480065938	EY	Manager - AI Product Manager	https://www.linkedin.com/jobs/view/4480065938	queued		2026-10-23	2026-12-14	40	
+linkedin.com/jobs/view/4480087164	EY	Manager - AI Product Manager	https://www.linkedin.com/jobs/view/4480087164	queued		2026-10-23	2026-12-14	40	
+linkedin.com/jobs/view/4452514053	Palo Alto Networks	Senior Product Manager - Business Applications AI	https://www.linkedin.com/jobs/view/4452514053	queued		2026-10-23	2026-12-14	39	
+linkedin.com/jobs/view/4480043428	SalesMonk.ai	Founder's Office - Fulfillment Lead	https://www.linkedin.com/jobs/view/4480043428	queued		2026-10-23	2026-12-14	39	
+linkedin.com/jobs/view/4481371235	KUKA	Chief of Staff – MD’s Office	https://www.linkedin.com/jobs/view/4481371235	queued		2026-10-23	2026-12-14	39	
+linkedin.com/jobs/view/4480026778	Bharti AXA Life Insurance	Head of Growth	https://www.linkedin.com/jobs/view/4480026778	queued		2026-10-23	2026-12-14	39	
+linkedin.com/jobs/view/4479467178	Cloudflare	GTM Data Specialist, Consumption & Revenue Operations	https://www.linkedin.com/jobs/view/4479467178	queued		2026-10-22	2026-12-14	41	
+linkedin.com/jobs/view/4479463344	Applied Materials	Product Manager III	https://www.linkedin.com/jobs/view/4479463344	queued		2026-10-22	2026-12-14	44	
+linkedin.com/jobs/view/4479420814	Air Apps	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4479420814	queued		2026-10-22	2026-12-14	40	
+linkedin.com/jobs/view/4482449162	Groq	Technical Product Marketing Manager	https://www.linkedin.com/jobs/view/4482449162	queued		2026-10-22	2026-12-14	40	
+linkedin.com/jobs/view/4482163097	ManageCasa	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4482163097	queued		2026-10-22	2026-12-14	40	
+linkedin.com/jobs/view/4482120267	Upwind Security	Product Marketing Manager	https://www.linkedin.com/jobs/view/4482120267	queued		2026-10-22	2026-12-14	40	
+linkedin.com/jobs/view/4482032697	Lovart AI	Growth & Integrated Marketing Manager, North America	https://www.linkedin.com/jobs/view/4482032697	queued		2026-10-21	2026-12-14	42	
+linkedin.com/jobs/view/4474840857	Array	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4474840857	queued		2026-10-21	2026-12-14	42	
+linkedin.com/jobs/view/4466140950	Anthropic	Product Marketing Manager, Platform	https://www.linkedin.com/jobs/view/4466140950	queued		2026-10-07	2026-12-14	49	
+linkedin.com/jobs/view/4471393390	Anthropic	Solutions Marketing Manager, Cybersecurity	https://www.linkedin.com/jobs/view/4471393390	queued		2026-09-29	2026-12-14	56	
+linkedin.com/jobs/view/4481538029	Nerdio	Senior Revenue Operations Manager	https://www.linkedin.com/jobs/view/4481538029	queued		2026-10-20	2026-12-14	41	
+linkedin.com/jobs/view/4478634695	Clerkie	Product Manager	https://www.linkedin.com/jobs/view/4478634695	queued		2026-10-20	2026-12-14	41	
+linkedin.com/jobs/view/4478615725	impact.com	Senior Revenue Operations Analyst	https://www.linkedin.com/jobs/view/4478615725	queued		2026-10-20	2026-12-14	41	
+linkedin.com/jobs/view/4480205969	Google	Product Manager II, Geo Guidance Experience	https://www.linkedin.com/jobs/view/4480205969	queued		2026-10-20	2026-12-14	41	
+linkedin.com/jobs/view/4456051265	Rundoo	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4456051265	queued		2026-10-04	2026-12-14	53	
+linkedin.com/jobs/view/4476905196	Navitus Health Solutions	Manager, Pricing and Underwriting	https://www.linkedin.com/jobs/view/4476905196	queued		2026-10-08	2026-12-14	47	
+linkedin.com/jobs/view/4474481995	Lyten	Manager, Sales Operations & Order Administration	https://www.linkedin.com/jobs/view/4474481995	queued		2026-10-08	2026-12-14	46	
+linkedin.com/jobs/view/4477110179	Mélange Digital	Chief of Staff to the Chief Executive Officer	https://www.linkedin.com/jobs/view/4477110179	queued		2026-10-08	2026-12-14	46	
+linkedin.com/jobs/view/4474458001	Com Olho	Founder's Office	https://www.linkedin.com/jobs/view/4474458001	queued		2026-10-08	2026-12-14	46	
+linkedin.com/jobs/view/4476102315	EarnIn	Senior Growth Marketing Manager, Paid Social	https://www.linkedin.com/jobs/view/4476102315	queued		2026-10-06	2026-12-14	48	
+linkedin.com/jobs/view/4473645473	Puffy	Marketing Manager , AI-First (Remote)	https://www.linkedin.com/jobs/view/4473645473	queued		2026-10-06	2026-12-14	48	
+linkedin.com/jobs/view/4474630814	Access Legal	100% Remote Senior Growth Marketing Manager	https://www.linkedin.com/jobs/view/4474630814	queued		2026-10-06	2026-12-14	48	
+jobs.ashbyhq.com/sapiom/5a91ce90-ce03-492b-85ce-caa480d11dee/application	Sapiom	Growth Marketing Manager	https://jobs.ashbyhq.com/sapiom/5a91ce90-ce03-492b-85ce-caa480d11dee/application	queued		2026-10-05	2026-12-14	48	
+linkedin.com/posts/madhuri-kalburgi_we-are-hiring-for-the-position-of-chief-of-activity-7495355502021865472-fm5p	leading marketing agencies	Chief of Staff to the CEO	https://www.linkedin.com/posts/madhuri-kalburgi_we-are-hiring-for-the-position-of-chief-of-activity-7495355502021865472-FM5P?utm_source=share&utm_medium=member_desktop&rcm=ACoAACyt6owBgCJAq-TByNiprZWFxqH4aBa72eo	queued		2026-09-22	2026-12-14	65	
+linkedin.com/jobs/view/4473885992	Javelin Venture Partners	Senior Manager, Brand & Product Marketing	https://www.linkedin.com/jobs/view/4473885992	queued		2026-10-04	2026-12-14	52	
+linkedin.com/jobs/view/4473879089	DICHIT	Founder’s Office – Senior: Growth, Strategy & Partnerships	https://www.linkedin.com/jobs/view/4473879089	queued		2026-10-04	2026-12-14	52	
+linkedin.com/jobs/view/4475047645	Vibrant Wellness	Revenue Operations Specialist	https://www.linkedin.com/jobs/view/4475047645	queued		2026-10-03	2026-12-14	51	
+jobs.ashbyhq.com/lance/a4d0d349-2642-4f96-b8aa-f283366a1507	Lance	Product Marketing Manager	https://jobs.ashbyhq.com/Lance/a4d0d349-2642-4f96-b8aa-f283366a1507	queued		2026-10-03	2026-12-14	51	
+jobs.ashbyhq.com/herondata/ee2e9119-aac9-4341-b3aa-07b6db636de9	Heron Data	Chief of Staff	https://jobs.ashbyhq.com/herondata/ee2e9119-aac9-4341-b3aa-07b6db636de9	queued		2026-10-03	2026-12-14	51	
+linkedin.com/jobs/view/4472816001	Assemble	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4472816001	queued		2026-10-02	2026-12-14	52	
+linkedin.com/posts/sonisha-kukreja_shot-at-building-a-100bn-consumer-fintech-activity-7495430035118551040-npaw	a consumer fintech startup	CoS + Founder’s Office.	https://www.linkedin.com/posts/sonisha-kukreja_shot-at-building-a-100bn-consumer-fintech-activity-7495430035118551040-NpaW?utm_source=share&utm_medium=member_desktop&rcm=ACoAACyt6owBgCJAq-TByNiprZWFxqH4aBa72eo	queued		2026-09-20	2026-12-14	57	
+instahyre.com/job-394118-growth-founders-office-at-gushwork-bangalore	Gushwork	Growth - Founder's Office	https://www.instahyre.com/job-394118-growth-founders-office-at-gushwork-bangalore/	queued		2026-09-20	2026-12-14	55	
+linkedin.com/jobs/view/4472804538	Phihong Technology USA	Marketing Manager - Mon-Fri Onsite in Fremont	https://www.linkedin.com/jobs/view/4472804538	queued		2026-10-02	2026-12-14	50	
+linkedin.com/jobs/view/4473945183	BY Recruiting	Revenue Operations / GTM Engineer	https://www.linkedin.com/jobs/view/4473945183	queued		2026-10-01	2026-12-14	52	
+linkedin.com/jobs/view/4465031795	NMI	Integrated Marketing Manager - Gateway & Verticals	https://www.linkedin.com/jobs/view/4465031795	queued		2026-10-01	2026-12-14	52	
+jobs.lever.co/redoxengine/16433cf3-3226-4e9e-b04e-71c85af443a7	Redox	Senior Product Manager - Interoperability Engine & Commercial Strategy	https://jobs.lever.co/redoxengine/16433cf3-3226-4e9e-b04e-71c85af443a7	queued		2026-10-01	2026-12-14	52	
+naukri.com/job-listings-chief-of-staff-strategy-operations-refex-industries-limited-chennai-5-to-10-years-200426903314	Refex Industries Limited	Chief of Staff - Strategy & Operations	https://www.naukri.com/job-listings-chief-of-staff-strategy-operations-refex-industries-limited-chennai-5-to-10-years-200426903314	queued		2026-09-23	2026-12-14	56	
+linkedin.com/jobs/view/4466877926	Dot Compliance	Marketing Manager, AI Solutions	https://www.linkedin.com/jobs/view/4466877926	queued		2026-09-22	2026-12-14	55	
+iimjobs.com/j/chief-of-staff-founder039s-office-program-manager-startup-d2c-1667484	Confidential (Startup/D2C)	Chief of Staff / Founder's Office / Program Manager	https://www.iimjobs.com/j/chief-of-staff-founder039s-office-program-manager-startup-d2c-1667484	queued		2026-09-29	2026-12-14	54	
+instahyre.com/job-281217-head-of-growth-at-lendenclub-mumbai	LenDenClub	Head of Growth	https://www.instahyre.com/job-281217-head-of-growth-at-lendenclub-mumbai/	queued		2026-09-29	2026-12-14	54	
+linkedin.com/jobs/view/4362465337	Tarro	Product Manager	https://www.linkedin.com/jobs/view/4362465337	queued		2026-09-29	2026-12-14	53	
+linkedin.com/jobs/view/4464089621	Left Field Labs	Senior Growth Marketing Manager	https://www.linkedin.com/jobs/view/4464089621	queued		2026-09-29	2026-12-14	53	
+jobs.lever.co/epoch-ai/9abe93df-26a3-4bd4-9253-d2ef9b011d51	Epoch AI	Product Manager, Website	https://jobs.lever.co/epoch-ai/9abe93df-26a3-4bd4-9253-d2ef9b011d51	queued		2026-09-28	2026-12-14	54	
+jobs.ashbyhq.com/palette-media/e8f17204-0ef7-4190-954a-f4c1338ff5f9	Palette Media	Revenue Operations Manager	https://jobs.ashbyhq.com/palette-media/e8f17204-0ef7-4190-954a-f4c1338ff5f9	queued		2026-09-27	2026-12-14	56	
+jobs.ashbyhq.com/smalls/adff6305-722b-46c7-b2c4-3bb612e0c85c	Smalls	Product Manager, Growth	https://jobs.ashbyhq.com/smalls/adff6305-722b-46c7-b2c4-3bb612e0c85c	queued		2026-09-25	2026-12-14	56	
+job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4342209009	Center for AI Safety	Product Manager, Agentic Products	https://job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4342209009	queued		2026-09-22	2026-12-14	58	
+linkedin.com/jobs/view/4469279002	Vika Talent Solutions	Senior Product Manager - FAANG	https://www.linkedin.com/jobs/view/4469279002	queued		2026-09-23	2026-12-14	56	
+linkedin.com/jobs/view/4470486040	Corgi	Strategy and Operations Associate	https://www.linkedin.com/jobs/view/4470486040	queued		2026-09-23	2026-12-14	56	
+linkedin.com/jobs/view/4470977384	Casechek	Product Marketing Manager	https://www.linkedin.com/jobs/view/4470977384	queued		2026-09-24	2026-12-14	55	
+linkedin.com/jobs/view/4445150970	Novidea	Regional Growth Marketing Manager	https://www.linkedin.com/jobs/view/4445150970	queued		2026-09-30	2026-12-14	53	
+naukri.com/job-listings-executive-assistant-chief-of-staff-to-ceo-drb-foods-new-delhi-5-to-8-years-130426002017	DRB Foods	Executive Assistant / Chief of Staff to CEO	https://www.naukri.com/job-listings-executive-assistant-chief-of-staff-to-ceo-drb-foods-new-delhi-5-to-8-years-130426002017	queued		2026-09-30	2026-12-14	53	
+linkedin.com/jobs/view/4476151666	Flai	Revenue Operations	https://www.linkedin.com/jobs/view/4476151666	queued		2026-10-06	2026-12-14	47	
+linkedin.com/jobs/view/4474661405	Fanatics	Product Manager – Ecommerce Home Page	https://www.linkedin.com/jobs/view/4474661405	queued		2026-10-06	2026-12-14	47	
+linkedin.com/jobs/view/4466560043	Braze	Senior Staff Monetization and Pricing Strategist	https://www.linkedin.com/jobs/view/4466560043	queued		2026-10-08	2026-12-14	47	
+linkedin.com/jobs/view/4476908987	General Medicine	Product Manager, Consumer	https://www.linkedin.com/jobs/view/4476908987	queued		2026-10-08	2026-12-14	45	
+linkedin.com/jobs/view/4476793338	Fours (formerly Suger)	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4476793338	queued		2026-10-08	2026-12-14	44	
+linkedin.com/jobs/view/4467917170	Amazon Web Services (AWS)	Sr. Partner Marketing Manager, Public Sector Strategy, AWS Industry Partner Marketing	https://www.linkedin.com/jobs/view/4467917170	queued		2026-10-08	2026-12-14	44	
+linkedin.com/jobs/view/4479948697	FINAGG Technologies Private Limited	Chief of Staff to the Co-Founder & CEO	https://www.linkedin.com/jobs/view/4479948697	queued		2026-10-19	2026-12-14	44	
+linkedin.com/jobs/view/4480916234	Blacksmith Agency	Demand Generation Manager (Remote, Denver)	https://www.linkedin.com/jobs/view/4480916234	queued		2026-10-19	2026-12-14	41	
+linkedin.com/jobs/view/4471827670	SambaNova	Partner Marketing Manager	https://www.linkedin.com/jobs/view/4471827670	queued		2026-10-18	2026-12-14	44	
+google.com/about/careers/applications/jobs/results/136073823404335814	Google	Product Manager, aiEDU	https://www.google.com/about/careers/applications/jobs/results/136073823404335814	queued		2026-10-19	2026-12-14	38	
+linkedin.com/jobs/view/4479610249	TikTok	Senior Product Manager-Content Product (POI Details)-TikTok Local Service	https://www.linkedin.com/jobs/view/4479610249	queued		2026-10-17	2026-12-14	41	
+linkedin.com/jobs/view/4463330377	Intuit	Staff Marketing Manager, Paid Search Mid-Market	https://www.linkedin.com/jobs/view/4463330377	queued		2026-10-17	2026-12-14	41	
+linkedin.com/jobs/view/4477729563	Oscar Health	Senior Product Manager, Virtual Care	https://www.linkedin.com/jobs/view/4477729563	queued		2026-10-17	2026-12-14	41	
+linkedin.com/jobs/view/4451950675	AKASA	Sr. Product Manager	https://www.linkedin.com/jobs/view/4451950675	built	BUILT	2026-10-17	2026-12-14	42	
+linkedin.com/jobs/view/4480147209	Andromeda	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4480147209	queued		2026-10-16	2026-12-14	41	
+jobs.apple.com/en-us/details/200689066/solutions-ai-product-manager	Apple	Solutions AI Product Manager	https://jobs.apple.com/en-us/details/200689066/solutions-ai-product-manager	queued		2026-10-16	2026-12-14	39	
+linkedin.com/jobs/view/4479890044	Cisco	Product Marketing Manager, Switching	https://www.linkedin.com/jobs/view/4479890044	queued		2026-10-16	2026-12-14	41	
+linkedin.com/jobs/view/4468908997	Carta	Performance Marketing Manager	https://www.linkedin.com/jobs/view/4468908997	queued		2026-09-23	2026-12-14	43	
+linkedin.com/jobs/view/4470620205	Decagon	Growth Marketing Manager, Web & Search	https://www.linkedin.com/jobs/view/4470620205	queued		2026-09-23	2026-12-14	47	
+linkedin.com/jobs/view/4479792081	Globeia	Chief of Staff	https://www.linkedin.com/jobs/view/4479792081	queued		2026-10-15	2026-12-14	43	
+linkedin.com/jobs/view/4478435054	Earthful.me	D2C Growth Head	https://www.linkedin.com/jobs/view/4478435054	queued	queued	2026-10-14	2026-12-14	42	
+linkedin.com/jobs/view/4478140106	RagaAI Inc	Founder's Office – Strategy, GTM & Corporate Development	https://www.linkedin.com/jobs/view/4478140106	queued	queued	2026-10-14	2026-12-14	42	
+linkedin.com/jobs/view/4476655117	Kotak Neo	Chief of Staff - Product	https://www.linkedin.com/jobs/view/4476655117	queued	queued	2026-10-14	2026-12-14	42	
+linkedin.com/jobs/view/4479274480	TokenPulse Inc.	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4479274480	queued	queued	2026-10-14	2026-12-14	42	
+linkedin.com/jobs/view/4476448597	Dream Cricket (formerly Dream Game Studios)	Head of Growth	https://www.linkedin.com/jobs/view/4476448597	queued	queued	2026-10-14	2026-12-14	42	
+linkedin.com/jobs/view/4434050817	World	Product Manager, World ID	https://www.linkedin.com/jobs/view/4434050817	queued		2026-09-21	2026-12-14	43	scored 3.1, tracker #1245
+linkedin.com/jobs/view/4477964647	Soch Street	Chief of Staff	https://www.linkedin.com/jobs/view/4477964647	queued	QUEUED	2026-10-13	2026-12-14	42	Report 1254, score 3.0/5, no_deck; via Soch Street, end client undisclosed (deep tech aerospace startup)
+linkedin.com/jobs/view/4468033442	Flashpoint	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4468033442	queued		2026-10-11	2026-12-14	45	
+linkedin.com/jobs/view/4472095531	Bobyard	Lifecycle Marketing Manager	https://www.linkedin.com/jobs/view/4472095531	queued		2026-09-26	2026-12-14	45	
+linkedin.com/jobs/view/4475677744	MetaMorph	Head of Growth - Marketplaces | 5 to 10 yrs | FMCG | Mumbai	https://www.linkedin.com/jobs/view/4475677744	queued		2026-10-12	2026-12-14	41	
+linkedin.com/jobs/view/4475614175	PayU	Chief of Staff - PayU Finance	https://www.linkedin.com/jobs/view/4475614175	queued		2026-10-10	2026-12-14	46	
+linkedin.com/jobs/view/4474895491	GUS Global Services India Pvt. Ltd.	Senior Manager Strategic Projects - CEO's Office	https://www.linkedin.com/jobs/view/4474895491	queued		2026-10-09	2026-12-14	46	
+zapply.jobs/l/d/workday-zayo-zayo-careers-r0017247	Zayo	Technical Product Manager	https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017247?s=gh-new-grad-jobs-2027	queued	BUILD	2026-10-09	2026-12-14	44	
+linkedin.com/jobs/view/4477431383	Salt Security	Technical Product Marketing Manager	https://www.linkedin.com/jobs/view/4477431383	queued	BUILD	2026-10-09	2026-12-14	44	
+linkedin.com/jobs/view/4449091926	O'Melveny & Myers LLP	Pricing Manager	https://www.linkedin.com/jobs/view/4449091926	queued	BUILD	2026-10-09	2026-12-14	48	
+linkedin.com/jobs/view/4474835109	Okta	Senior Product Manager, Okta for AI Agents	https://www.linkedin.com/jobs/view/4474835109	queued		2026-10-09	2026-12-14	44	
+linkedin.com/jobs/view/4457742808	Just Appraised	Growth Marketer / Demand Generation Manager	https://www.linkedin.com/jobs/view/4457742808	queued		2026-10-09	2026-12-14	44	
+instahyre.com/job-220807-head-of-growth-at-mainstreet-mumbai	Mainstreet	Head of Growth	https://www.instahyre.com/job-220807-head-of-growth-at-mainstreet-mumbai/	queued		2026-09-19	2026-12-14	64	
+linkedin.com/jobs/view/4469041453	Sharon McMahon Education	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4469041453	queued		2026-09-23	2026-12-14	55	
+instahyre.com/job-125335-head-of-growth-product-at-bukukas-bangalore	BukuKas	Head of Growth Product	https://www.instahyre.com/job-125335-head-of-growth-product-at-bukukas-bangalore/	queued		2026-09-19	2026-12-14	60	
+instahyre.com/job-11179-head-of-growth-at-instahyre-delhi	Instahyre	Head of Growth	https://www.instahyre.com/job-11179-head-of-growth-at-instahyre-delhi/	queued		2026-09-19	2026-12-14	60	
+linkedin.com/jobs/view/4433020234	Cyngn	Senior Product Manager, Cyngn Insight & Fleet Management	https://www.linkedin.com/jobs/view/4433020234	queued		2026-09-19	2026-12-14	60	
+zapply.jobs/l/d/ashby-openai-e5c39e03-6121-47be-8bd3-f6128557b38f	OpenAI	GTM Strategy & Operations, Policy	https://zapply.jobs/l/d/ashby-openai-e5c39e03-6121-47be-8bd3-f6128557b38f?s=gh-new-grad-jobs-2027	queued		2026-10-27	2026-12-14	37	
+linkedin.com/jobs/view/4483265702	OpenTrack	AI-Native RevOps	https://www.linkedin.com/jobs/view/4483265702	queued		2026-10-27	2026-12-14	37	
+linkedin.com/jobs/view/4455864317	Orchard	Sales Operations Engineer	https://www.linkedin.com/jobs/view/4455864317	queued		2026-10-27	2026-12-14	37	
+linkedin.com/jobs/view/4484427098	Intuit	Senior Staff Product Manager - AI Driven API Management Platform	https://www.linkedin.com/jobs/view/4484427098	queued		2026-10-28	2026-12-14	36	
+linkedin.com/jobs/view/4484283247	SoGal Ventures	Senior Manager, Revenue Operations & Analytics	https://www.linkedin.com/jobs/view/4484283247	queued		2026-10-28	2026-12-14	36	
+linkedin.com/jobs/view/4484260367	Socket	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4484260367	queued		2026-10-28	2026-12-14	36	
+linkedin.com/jobs/view/4484559850	The Free Spirits Company	Sr. Marketing Manager	https://www.linkedin.com/jobs/view/4484559850	queued	QUEUED	2026-10-30	2026-12-14	34	
+linkedin.com/jobs/view/4486814540	Skyne Beauty	Senior Brand & Content Marketing Manager	https://www.linkedin.com/jobs/view/4486814540	queued		2026-11-03	2026-12-14	31	
+linkedin.com/jobs/view/4486471704	Waabi	Growth and Demand Marketing Manager	https://www.linkedin.com/jobs/view/4486471704	queued		2026-11-03	2026-12-14	31	
+linkedin.com/jobs/view/4486404507	MatrixCare	Marketing Manager, Demand Generation	https://www.linkedin.com/jobs/view/4486404507	queued		2026-11-03	2026-12-14	31	
+linkedin.com/jobs/view/4484352770	People Equation	Head of Growth	https://www.linkedin.com/jobs/view/4484352770	queued		2026-11-03	2026-12-14	31	
+linkedin.com/jobs/view/4486351063	Stealth Startup - Deep Tech	Head of Growth	https://www.linkedin.com/jobs/view/4486351063	queued		2026-11-04	2026-12-14	30	
+linkedin.com/jobs/view/4486885399	NewBridge Fintech	Chief of Staff	https://www.linkedin.com/jobs/view/4486885399	queued		2026-11-04	2026-12-14	30	
+linkedin.com/jobs/view/4485053769	Intellectual Capital HR Consulting Pvt. Ltd.	Chief of Staff	https://www.linkedin.com/jobs/view/4485053769	queued		2026-11-04	2026-12-14	30	
+linkedin.com/jobs/view/4486360473	Curefoods	Financial Planning Analyst_CXO Office	https://www.linkedin.com/jobs/view/4486360473	queued		2026-11-04	2026-12-14	30	
+linkedin.com/jobs/view/4486867861	Halcyon	Product Marketing Manager	https://www.linkedin.com/jobs/view/4486867861	queued		2026-11-04	2026-12-14	30	
+linkedin.com/jobs/view/4405266064	Adams Clinical	Sales Operations Associate	https://www.linkedin.com/jobs/view/4405266064	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4486336862	MANTARA	Founder's Office- Chief Of Staff	https://www.linkedin.com/jobs/view/4486336862	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4486599657	Neofox Media	Chief of Staff	https://www.linkedin.com/jobs/view/4486599657	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4486576860	Soulace Consulting Pvt Ltd	Sr. Manager to CEO's Office	https://www.linkedin.com/jobs/view/4486576860	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4487708985	Altera Institute	Founder's Office	https://www.linkedin.com/jobs/view/4487708985	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4487561331	Bounce	Senior Product Manager, Demand Growth	https://www.linkedin.com/jobs/view/4487561331	queued		2026-11-05	2026-12-14	29	
+linkedin.com/jobs/view/4479261660	F&G	Manager, Competitive Intelligence	https://www.linkedin.com/jobs/view/4479261660	queued	QUEUED	2026-11-05	2026-12-14	33	
+linkedin.com/jobs/view/4460241082	99Yellow	Founder's Office- Growth Strategy and Transformation	https://www.linkedin.com/jobs/view/4460241082	queued		2026-11-22	2026-12-14	17	
+linkedin.com/jobs/view/4494154255	GMI Cloud	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4494154255	queued		2026-11-25	2026-12-14	14	
+linkedin.com/jobs/view/4494168860	Revive	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4494168860	queued		2026-11-25	2026-12-14	14	
+jobs.workable.com/jobs/a855f1e9-1ef6-4563-af7d-95ea4938e3ff.md	Confidential (Workable)	Head of Growth and Marketing	https://jobs.workable.com/jobs/a855f1e9-1ef6-4563-af7d-95ea4938e3ff.md	queued		2026-11-25	2026-12-14	13	
+getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years-experience-5b5ce194-9e3c-4d4a-a157-85a78770296a	Caegrid LLP	Head of Growth	https://getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years-experience-5b5ce194-9e3c-4d4a-a157-85a78770296a	queued		2026-11-28	2026-12-14	10	
+linkedin.com/jobs/view/4498332258	KLA	KLAS Product Marketing Manager	https://www.linkedin.com/jobs/view/4498332258	queued		2026-12-10	2026-12-14	6	
 linkedin.com/jobs/view/4499581832	Siemens Healthineers	Global Product Marketing Manager, ROS - Remote	https://www.linkedin.com/jobs/view/4499581832	dropped	DROP:over-cap	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4483900508	NRI North America	Sales Operations Support Specialist	https://www.linkedin.com/jobs/view/4483900508	dropped	DROP:below-3.0	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4492597869	Google	Product Marketing Manager, Google Health and Fitbit, Health Care Ecosystem	https://www.linkedin.com/jobs/view/4492597869	dropped	DROP:over-cap	2026-12-13	2026-12-13	4	
@@ -392,15 +922,12 @@ linkedin.com/jobs/view/4471676336	Tines	Senior Manager, Pricing	https://www.link
 linkedin.com/jobs/view/4471676333	Tines	Senior Manager, Pricing	https://www.linkedin.com/jobs/view/4471676333	dropped	DROP:outside-target-metro	2026-12-13	2026-12-13	1	
 linkedin.com/jobs/view/4500586764	GALLO	Revenue Management Manager - Sales Finance	https://www.linkedin.com/jobs/view/4500586764	dropped	DROP:outside-target-metro	2026-12-13	2026-12-13	1	
 jobs.generalcatalyst.com/companies/samsara/jobs/81768097-senior-deal-desk-analyst	Samsara	Senior Deal Desk Analyst	https://jobs.generalcatalyst.com/companies/samsara/jobs/81768097-senior-deal-desk-analyst	dropped	DROP:expired-closed	2026-12-13	2026-12-13	2	
-iimjobs.com/j/chief-of-staff-founder039s-office-ai-tech-1748315	Unknown (AI tech co.)	Chief of Staff, Founder's Office	https://www.iimjobs.com/j/chief-of-staff-founder039s-office-ai-tech-1748315	queued		2026-12-13	2026-12-13	4	
 revpath.dealhub.io/jobs/665500979-founder-s-office-business-operations	Docket AI	Founder's Office - Business Operations	https://revpath.dealhub.io/jobs/665500979-founder-s-office-business-operations	dropped	DROP:expired-closed	2026-12-13	2026-12-13	2	
-linkedin.com/jobs/view/4474869343	DoorDash	Senior Associate, Finance & Strategy - Deal Desk	https://www.linkedin.com/jobs/view/4474869343	built	BUILT	2026-10-09	2026-12-13	19	
 linkedin.com/jobs/view/4477601160	MongoDB	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4477601160	dropped	BUILT	2026-10-09	2026-12-13	10	
 linkedin.com/jobs/view/4483283152	Verily Health	Staff Product Manager, AI for Care	https://www.linkedin.com/jobs/view/4483283152	dropped	SKIP:no-sponsorship-now-or-future	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4412553106	Dexmate	Product Manager, Physical AI Agents	https://www.linkedin.com/jobs/view/4412553106	dropped	DROP:below-3.0	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4500589137	Horizon3.ai	Staff Product Manager, Threat Hunting Experience	https://www.linkedin.com/jobs/view/4500589137	dropped	DROP:over-cap-7y-vs-6	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4491942539	CNA Insurance	Actuarial Consultant - Pricing (P&C)	https://www.linkedin.com/jobs/view/4491942539	dropped	DROP:below-3.0	2026-12-13	2026-12-13	4	
-linkedin.com/jobs/view/4493201863	Ramp	Associate, GTM Operations	https://www.linkedin.com/jobs/view/4493201863	built	BUILT	2026-12-13	2026-12-13	5	
 linkedin.com/jobs/view/4499585091	TalentHop	Revenue Operations Analyst	https://www.linkedin.com/jobs/view/4499585091	dropped	NO-BUILD:agency-employer-unnamed	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4492801828	KIOXIA America, Inc.	Staff Product Manager - 2306	https://www.linkedin.com/jobs/view/4492801828	dropped	DROP:over-cap-7y-vs-6	2026-12-13	2026-12-13	4	
 linkedin.com/jobs/view/4476213196	Hover	Lead Product Manager, Agentic UX	https://www.linkedin.com/jobs/view/4476213196	dropped	DROP:over-cap-8y-vs-6	2026-12-13	2026-12-13	4	
@@ -614,277 +1141,6 @@ linkedin.com/jobs/view/4484588477	Cohere	Senior Sales Operations Specialist	http
 linkedin.com/jobs/view/4493208902	Fivetran	Senior Pricing Enablement Manager	https://www.linkedin.com/jobs/view/4493208902	dropped	DROP:outside-target-metro	2026-12-13	2026-12-13	1	
 jobs.lever.co/appzen/b80f0ff3-d542-474a-a6ca-52f23d21640e	AppZen	Senior Manager, Deal Desk	https://jobs.lever.co/appzen/b80f0ff3-d542-474a-a6ca-52f23d21640e	dropped	DROP:over-cap-7y-vs-6	2026-12-13	2026-12-13	3	
 vercel.com/careers/senior-deal-desk-analyst-us-6142959004	Vercel	Senior Deal Desk Analyst	https://vercel.com/careers/senior-deal-desk-analyst-us-6142959004	dropped	BUILT	2026-12-13	2026-12-13	3	
-linkedin.com/jobs/view/4500066831	Hyperbolic	Demand Generation Manager	https://www.linkedin.com/jobs/view/4500066831	queued		2026-12-12	2026-12-13	8	
-linkedin.com/jobs/view/4501528231	Box	Demand Generation Manager, Industries – Public Sector	https://www.linkedin.com/jobs/view/4501528231	built	BUILT	2026-12-12	2026-12-13	9	
-linkedin.com/jobs/view/4501388232	Encord	Revenue Associate, RevOps	https://www.linkedin.com/jobs/view/4501388232	queued		2026-12-12	2026-12-13	6	
-linkedin.com/jobs/view/4500550106	Bedrock Robotics	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4500550106	queued		2026-12-12	2026-12-13	6	
-michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	Michael Page (client)	CEO's Office (Fintech)	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	queued		2026-12-12	2026-12-13	5	
-linkedin.com/jobs/view/4492108344	OpenAI	GTM Strategy & Operations, Sales Programs	https://www.linkedin.com/jobs/view/4492108344	queued		2026-12-11	2026-12-13	5	
-linkedin.com/jobs/view/4499784456	ByteDance	Regional Marketing Manager, US	https://www.linkedin.com/jobs/view/4499784456	queued		2026-12-11	2026-12-13	5	
-linkedin.com/jobs/view/4500887820	Braze	Marketing Analytics Lead	https://www.linkedin.com/jobs/view/4500887820	queued		2026-12-11	2026-12-13	5	
-linkedin.com/jobs/view/4455912455	Amazon Web Services (AWS)	Senior Cross-Category Marketing Manager, AWS Cross Category Marketing	https://www.linkedin.com/jobs/view/4455912455	queued		2026-11-13	2026-12-13	30	
-linkedin.com/jobs/view/4499375482	Klaviyo	Deal Desk Specialist	https://www.linkedin.com/jobs/view/4499375482	queued		2026-12-10	2026-12-13	8	
-linkedin.com/jobs/view/4499616669	Nooks	Demand Generation Lead	https://www.linkedin.com/jobs/view/4499616669	queued		2026-12-10	2026-12-13	5	
-linkedin.com/jobs/view/4499319358	Ooms Polymer Modified Bitumen Pvt. Ltd.	Chief of Staff	https://www.linkedin.com/jobs/view/4499319358	queued		2026-12-10	2026-12-13	5	
-linkedin.com/jobs/view/4499343726	ShopSe Digital Finance	Founder's Office	https://www.linkedin.com/jobs/view/4499343726	queued		2026-12-10	2026-12-13	5	
-linkedin.com/jobs/view/4483748266	Rithum	Senior Growth Marketing Manager	https://www.linkedin.com/jobs/view/4483748266	queued		2026-12-09	2026-12-13	6	
-linkedin.com/jobs/view/4496455124	Provue	Founder's Office	https://www.linkedin.com/jobs/view/4496455124	queued		2026-12-08	2026-12-13	7	
-linkedin.com/jobs/view/4496830118	Cloudinary	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4496830118	queued		2026-12-08	2026-12-13	6	
-linkedin.com/jobs/view/4499293622	Awign	Founder's Office Associate	https://www.linkedin.com/jobs/view/4499293622	queued		2026-12-08	2026-12-13	8	
-linkedin.com/jobs/view/4498977167	Otavo.ai	Founder's office	https://www.linkedin.com/jobs/view/4498977167	queued		2026-12-07	2026-12-13	6	
-linkedin.com/jobs/view/4497786861	Super Trading App	Chief of Staff	https://www.linkedin.com/jobs/view/4497786861	queued		2026-12-07	2026-12-13	6	
-linkedin.com/jobs/view/4317485721	EvenUp	Senior/Staff Product Manager, New Data Products	https://www.linkedin.com/jobs/view/4317485721	queued		2026-11-14	2026-12-13	28	
-linkedin.com/jobs/view/4496113765	Chai Shots	Head of Growth	https://www.linkedin.com/jobs/view/4496113765	queued		2026-12-05	2026-12-13	8	
-linkedin.com/jobs/view/4498836688	Tesla	Sr. Sales Operations Analyst, Megapack	https://www.linkedin.com/jobs/view/4498836688	queued		2026-12-05	2026-12-13	8	
-linkedin.com/jobs/view/4498506262	Spice Money	Product Growth Head - Spice Money (Tier 1 Background)	https://www.linkedin.com/jobs/view/4498506262	queued		2026-12-05	2026-12-13	8	
-linkedin.com/jobs/view/4484392151	Applied Materials	Product Marketing Manager	https://www.linkedin.com/jobs/view/4484392151	queued		2026-11-03	2026-12-13	38	
-linkedin.com/jobs/view/4497538042	Google	Product Marketing Manager, AI Safety, Global AI Marketing	https://www.linkedin.com/jobs/view/4497538042	queued		2026-12-05	2026-12-13	7	
-linkedin.com/jobs/view/4498168601	Obsidian Security	RevOps Senior Manager	https://www.linkedin.com/jobs/view/4498168601	queued		2026-12-04	2026-12-13	8	
-linkedin.com/jobs/view/4498279533	Reducto	Business Operations Associate	https://www.linkedin.com/jobs/view/4498279533	queued		2026-12-04	2026-12-13	8	
-linkedin.com/jobs/view/4498266463	Roo	Product Marketing Manager	https://www.linkedin.com/jobs/view/4498266463	queued		2026-12-04	2026-12-13	8	
-linkedin.com/jobs/view/4481276783	Cursor	Solutions Strategy & Operations Manager	https://www.linkedin.com/jobs/view/4481276783	queued		2026-10-20	2026-12-13	12	
-linkedin.com/jobs/view/4472768775	Coram AI	Senior Strategy & Operations Manager	https://www.linkedin.com/jobs/view/4472768775	queued		2026-12-03	2026-12-13	10	
-linkedin.com/jobs/view/4496969696	Twitch	Senior Manager, GTM Strategy & Operations	https://www.linkedin.com/jobs/view/4496969696	queued		2026-12-03	2026-12-13	10	
-linkedin.com/jobs/view/4497124574	OpenSesame	Deal Desk Analyst	https://www.linkedin.com/jobs/view/4497124574	queued		2026-12-03	2026-12-13	9	
-linkedin.com/jobs/view/4495433690	Sony Interactive Entertainment	Sr. Analyst, Platform Business Strategy	https://www.linkedin.com/jobs/view/4495433690	queued		2026-12-03	2026-12-13	9	
-linkedin.com/jobs/view/4497109863	Good Health Company	Chief of Staff - US Shift	https://www.linkedin.com/jobs/view/4497109863	queued		2026-12-03	2026-12-13	9	
-linkedin.com/jobs/view/4497602065	Golden Home Access	Chief of Staff to the Founders | Strategy, Operations & AI	https://www.linkedin.com/jobs/view/4497602065	queued		2026-12-02	2026-12-13	9	
-linkedin.com/jobs/view/4494828007	Bennet and Bernard Custom Homes	Chief of Staff / Founder’s Office	https://www.linkedin.com/jobs/view/4494828007	queued		2026-12-01	2026-12-13	12	
-linkedin.com/jobs/view/4496572991	Zscaler	Product Marketing Manager -ZPA	https://www.linkedin.com/jobs/view/4496572991	queued		2026-12-01	2026-12-13	9	
-linkedin.com/jobs/view/4496236851	Tinder	Sr. Product Manager, Revenue	https://www.linkedin.com/jobs/view/4496236851	queued		2026-12-01	2026-12-13	9	
-jobs.lever.co/hive/46a2b956-a8e4-4b91-a404-08121e10bb62	Hive	Product Manager, Consumer Applications	https://jobs.lever.co/hive/46a2b956-a8e4-4b91-a404-08121e10bb62	queued		2026-12-01	2026-12-13	8	
-linkedin.com/jobs/view/4495356923	D&D Healthcare	Chief of Staff	https://www.linkedin.com/jobs/view/4495356923	queued		2026-11-29	2026-12-13	10	
-linkedin.com/jobs/view/4488468523	GitLab	Lead, Community Growth Marketing Manager	https://www.linkedin.com/jobs/view/4488468523	queued		2026-11-29	2026-12-13	10	
-linkedin.com/jobs/view/4404394566	Suite Studios	Demand Generation Manager, AI	https://www.linkedin.com/jobs/view/4404394566	queued		2026-10-10	2026-12-13	49	
-linkedin.com/jobs/view/4384512850	Recor Medical	Marketing Manager, Downstream Marketing	https://www.linkedin.com/jobs/view/4384512850	queued		2026-11-28	2026-12-13	14	
-linkedin.com/jobs/view/4434144346	Canonical	Sales Operations Analyst	https://www.linkedin.com/jobs/view/4434144346	queued		2026-11-28	2026-12-13	11	
-linkedin.com/jobs/view/4495000637	Asper.ai	Strategy Lead - Founder's Office	https://www.linkedin.com/jobs/view/4495000637	queued		2026-11-26	2026-12-13	16	
-linkedin.com/jobs/view/4494919488	End to End Integrity Solutions	Founder's Office - Wellness Venture	https://www.linkedin.com/jobs/view/4494919488	queued		2026-11-26	2026-12-13	16	
-linkedin.com/jobs/view/4493869006	LeapSwitch Networks	Chief Of Staff	https://www.linkedin.com/jobs/view/4493869006	queued		2026-11-27	2026-12-13	12	
-linkedin.com/jobs/view/4493820261	UrbanWrk	Lead – Strategic Initiatives | CEO’s Office	https://www.linkedin.com/jobs/view/4493820261	queued		2026-11-27	2026-12-13	12	
-linkedin.com/jobs/view/4469992964	Avathon	Corporate Strategist, Go-to-Market Strategy	https://www.linkedin.com/jobs/view/4469992964	queued		2026-09-22	2026-12-13	50	
-linkedin.com/jobs/view/4494611908	Billion BaseCamp	Associate: Founder's Office	https://www.linkedin.com/jobs/view/4494611908	queued		2026-11-26	2026-12-13	13	
-linkedin.com/jobs/view/4480703050	Ascendion	Marketing Manager	https://www.linkedin.com/jobs/view/4480703050	queued		2026-10-22	2026-12-13	49	
-linkedin.com/jobs/view/4377295797	Veeva Systems	Senior Product Manager - Vault CRM - Med Tech	https://www.linkedin.com/jobs/view/4377295797	queued		2026-09-21	2026-12-13	25	
-linkedin.com/jobs/view/4494080653	Ascendion	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4494080653	queued		2026-11-24	2026-12-13	18	
-linkedin.com/jobs/view/4493768104	Superworq	Product Marketing Manager - Remote	https://www.linkedin.com/jobs/view/4493768104	queued		2026-11-23	2026-12-13	19	
-linkedin.com/jobs/view/4493750271	Career Shifts Consulting	Associate, Founder’s Office	https://www.linkedin.com/jobs/view/4493750271	queued		2026-11-23	2026-12-13	19	
-linkedin.com/jobs/view/4478807868	RingCentral	Senior Analyst, Strategy & Business Operations - P&T Transformation & Product Adoption	https://www.linkedin.com/jobs/view/4478807868	queued		2026-11-24	2026-12-13	14	
-linkedin.com/jobs/view/4492688682	Amwoodo	Founder's office- Operations	https://www.linkedin.com/jobs/view/4492688682	queued		2026-11-24	2026-12-13	14	
-linkedin.com/jobs/view/4493191765	Haystack	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4493191765	queued	QUEUED	2026-11-23	2026-12-13	15	
-linkedin.com/jobs/view/4466895958	Resonate	Senior Demand Generation Manager	https://www.linkedin.com/jobs/view/4466895958	queued		2026-10-31	2026-12-13	36	
-linkedin.com/jobs/view/4484860701	Google	Product Manager I	https://www.linkedin.com/jobs/view/4484860701	queued		2026-11-22	2026-12-13	16	
-linkedin.com/jobs/view/4492955184	Double	Demand Generation Manager	https://www.linkedin.com/jobs/view/4492955184	queued		2026-11-21	2026-12-13	17	
-linkedin.com/jobs/view/4467128989	GigaDevice Semiconductor Inc.	Regional Marketing Manager	https://www.linkedin.com/jobs/view/4467128989	queued		2026-10-28	2026-12-13	39	
-linkedin.com/jobs/view/4492773795	Stellic	Product Marketing Manager	https://www.linkedin.com/jobs/view/4492773795	queued	DUP:same-night-already-queued	2026-11-20	2026-12-13	22	
-linkedin.com/jobs/view/4492549693	AKASA	Sr. Product Manager	https://www.linkedin.com/jobs/view/4492549693	queued		2026-11-20	2026-12-13	18	
-linkedin.com/jobs/view/4465233946	Vagaro	Senior Creative Strategist, Growth Marketing	https://www.linkedin.com/jobs/view/4465233946	queued		2026-10-29	2026-12-13	39	
-linkedin.com/jobs/view/4492798722	Flexing It®	Chief of Staff	https://www.linkedin.com/jobs/view/4492798722	queued		2026-11-20	2026-12-13	18	
-linkedin.com/jobs/view/4492489838	Akraya, Inc.	Marketing Manager III: 26-03495	https://www.linkedin.com/jobs/view/4492489838	queued		2026-11-20	2026-12-13	18	
-linkedin.com/jobs/view/4492272314	Firmable	GTM Operations Analyst	https://www.linkedin.com/jobs/view/4492272314	queued		2026-11-19	2026-12-13	19	
-linkedin.com/jobs/view/4491717629	Restaurant365	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4491717629	queued		2026-11-18	2026-12-13	21	
-linkedin.com/jobs/view/4491711531	ElevenX Capital	Associate Chief of Staff	https://www.linkedin.com/jobs/view/4491711531	queued		2026-11-18	2026-12-13	21	
-linkedin.com/jobs/view/4491813053	Intuit	Staff Product Manager - Credit Karma Money	https://www.linkedin.com/jobs/view/4491813053	queued		2026-11-18	2026-12-13	20	
-linkedin.com/jobs/view/4490966581	Visa	Product Manager, Consumer Credit Commercialization	https://www.linkedin.com/jobs/view/4490966581	queued		2026-11-17	2026-12-13	21	
-linkedin.com/jobs/view/4385176610	Checkr, Inc.	Senior Product Manager, Verifications	https://www.linkedin.com/jobs/view/4385176610	queued		2026-11-17	2026-12-13	21	
-linkedin.com/jobs/view/4489704534	AgileGrid Solutions	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4489704534	queued		2026-11-16	2026-12-13	21	nightly discover 2026-11-16, Agent 4 score+queue
-linkedin.com/jobs/view/4490268908	Optimum Solutions Pte Ltd	Chief of Staff	https://www.linkedin.com/jobs/view/4490268908	queued		2026-11-16	2026-12-13	21	
-linkedin.com/jobs/view/4417662697	SHI International Corp.	Sr. Solutions Marketing Manager - Cybersecurity	https://www.linkedin.com/jobs/view/4417662697	queued		2026-11-16	2026-12-13	21	
-linkedin.com/jobs/view/4482330993	Google	Product Manager, Advertiser Platform	https://www.linkedin.com/jobs/view/4482330993	queued		2026-11-15	2026-12-13	21	
-linkedin.com/jobs/view/4489354372	Coframe	Growth Marketing Lead	https://www.linkedin.com/jobs/view/4489354372	queued		2026-11-15	2026-12-13	21	
-jobs.weekday.works/head-of-growth-at-doubletick-4400080991	DoubleTick	Head of Growth	https://jobs.weekday.works/head-of-growth-at-doubletick-4400080991	queued		2026-11-15	2026-12-13	20	
-linkedin.com/jobs/view/4490750458	Ottimate	Product Marketing Manager	https://www.linkedin.com/jobs/view/4490750458	queued		2026-11-14	2026-12-13	21	
-apply.workable.com/lokal-app/jobs/view/2359872e31.md	Lokal	Head of Growth Marketing	https://apply.workable.com/lokal-app/jobs/view/2359872E31.md	queued		2026-11-12	2026-12-13	22	
-linkedin.com/jobs/view/4469794887	Virtuous	Product Marketing Manager- Intelligence	https://www.linkedin.com/jobs/view/4469794887	queued		2026-11-03	2026-12-13	35	jd extracted 2026-11-10 nightly run, agent2
-linkedin.com/jobs/view/4481163073	Abnormal AI	Product Marketing Manager	https://www.linkedin.com/jobs/view/4481163073	queued		2026-11-13	2026-12-13	24	
-linkedin.com/jobs/view/4489538678	The Cinnamon Kitchen	Head of Growth - D2C	https://www.linkedin.com/jobs/view/4489538678	queued		2026-11-13	2026-12-13	22	
-linkedin.com/jobs/view/4489544930	TerraTern	Founder's Office	https://www.linkedin.com/jobs/view/4489544930	queued		2026-11-13	2026-12-13	22	
-linkedin.com/jobs/view/4490563668	Greaves Electric Mobility	Program Manager – CEO's Office [Strategy, M&A & Investor Relations]	https://www.linkedin.com/jobs/view/4490563668	queued		2026-11-13	2026-12-13	22	
-linkedin.com/jobs/view/4489096623	PeopleCap	Head of Growth (Sales & Distribution)	https://www.linkedin.com/jobs/view/4489096623	queued		2026-11-12	2026-12-13	21	
-linkedin.com/jobs/view/4478905782	Cash App	Lifecycle Marketing Manager	https://www.linkedin.com/jobs/view/4478905782	queued		2026-10-21	2026-12-13	48	
-linkedin.com/jobs/view/4488655357	FINAGG Technologies Private Limited	Chief of Staff to the Co-Founder & CEO	https://www.linkedin.com/jobs/view/4488655357	queued		2026-11-11	2026-12-13	26	
-linkedin.com/jobs/view/4489911315	Altera Institute	Founder's Office	https://www.linkedin.com/jobs/view/4489911315	queued		2026-11-11	2026-12-13	25	
-linkedin.com/jobs/view/4488853416	Smartagro Farms Pvt Ltd	Chief of Staff	https://www.linkedin.com/jobs/view/4488853416	queued		2026-11-10	2026-12-13	26	jd extracted 2026-11-10 nightly run, agent2
-linkedin.com/jobs/view/4489109011	Tilt	Head of Growth, NIRA	https://www.linkedin.com/jobs/view/4489109011	queued		2026-11-10	2026-12-13	23	jd extracted 2026-11-10 nightly run, agent2
-linkedin.com/jobs/view/4489198680	Wand AI	Product Marketing Manager	https://www.linkedin.com/jobs/view/4489198680	queued		2026-11-10	2026-12-13	22	jd extracted 2026-11-10 nightly run, agent2
-linkedin.com/jobs/view/4487991941	AB kids life coach	Founder's Office Executive – Growth & Strategic Partnerships	https://www.linkedin.com/jobs/view/4487991941	queued		2026-11-10	2026-12-13	22	jd extracted 2026-11-10 nightly run, agent2
-linkedin.com/jobs/view/4487425245	Walmart Connect	(USA) Manager, Product Marketing	https://www.linkedin.com/jobs/view/4487425245	queued		2026-11-10	2026-12-13	22	jd extracted 2026-11-10 nightly run, agent2
-linkedin.com/jobs/view/4487639832	Haystack	Marketing Manager	https://www.linkedin.com/jobs/view/4487639832	queued		2026-11-09	2026-12-13	23	
-linkedin.com/jobs/view/3996837274	DoorDash	Product Manager (Multiple Levels)	https://www.linkedin.com/jobs/view/3996837274	queued		2026-09-25	2026-12-13	43	
-linkedin.com/jobs/view/4442945123	Abnormal AI	Senior Product Marketing Manager - Core Products	https://www.linkedin.com/jobs/view/4442945123	queued		2026-11-08	2026-12-13	26	
-linkedin.com/jobs/view/4486296083	Oscar Health	Senior Product Manager, Marketplace	https://www.linkedin.com/jobs/view/4486296083	queued		2026-11-07	2026-12-13	26	
-linkedin.com/jobs/view/4488075662	SmartSuite	Revenue Operations Analyst (Remote)	https://www.linkedin.com/jobs/view/4488075662	queued		2026-11-06	2026-12-13	27	
-linkedin.com/jobs/view/4363194490	SPAN	Senior Software Product Manager - Homeowner	https://www.linkedin.com/jobs/view/4363194490	queued		2026-11-04	2026-12-13	30	
-linkedin.com/jobs/view/4479219005	Venmo	Lead Product Manager, Venmo Credit Card and Lending	https://www.linkedin.com/jobs/view/4479219005	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4486820744	Entrust Family Office	Chief of Staff - Founders' Office	https://www.linkedin.com/jobs/view/4486820744	queued		2026-11-03	2026-12-13	33	
-linkedin.com/jobs/view/4486060794	Empromptu.ai	Founding Growth Marketing Manager	https://www.linkedin.com/jobs/view/4486060794	queued		2026-11-04	2026-12-13	32	
-linkedin.com/jobs/view/4484642292	Branly.ai	Entrepreneur in Residence (EIR), Growth and Revenue	https://www.linkedin.com/jobs/view/4484642292	queued		2026-11-04	2026-12-13	29	
-linkedin.com/jobs/view/4470220924	Uber	Product Manager II - Payments	https://www.linkedin.com/jobs/view/4470220924	queued		2026-09-22	2026-12-13	31	
-linkedin.com/jobs/view/4462030453	Ambient.ai	Senior Product Manager	https://www.linkedin.com/jobs/view/4462030453	queued		2026-11-03	2026-12-13	31	
-linkedin.com/jobs/view/4485720784	Good Health Company	Chief of Staff - US Shift	https://www.linkedin.com/jobs/view/4485720784	queued		2026-11-03	2026-12-13	32	
-linkedin.com/jobs/view/4485791472	Anthropic	Product Marketing Manager, Platform	https://www.linkedin.com/jobs/view/4485791472	queued		2026-11-03	2026-12-13	32	
-linkedin.com/jobs/view/4484364505	Square	Senior Manager, GTM Strategy & Operations, Square	https://www.linkedin.com/jobs/view/4484364505	queued		2026-11-03	2026-12-13	31	
-linkedin.com/jobs/view/4484371136	TipTop Things Limited	Senior Manager - Founder's Office	https://www.linkedin.com/jobs/view/4484371136	queued		2026-11-03	2026-12-13	33	
-zapply.jobs/l/d/oracle-citizens-financial-49510	Citizens Financial Group	Private Bank, Deposit/Liquidity Product Manager	https://zapply.jobs/l/d/oracle-citizens-financial-49510?s=gh-new-grad-jobs-2027	queued		2026-10-30	2026-12-13	50	
-linkedin.com/jobs/view/4485430798	Volopay	Founder’s Office - Partnerships & Growth	https://www.linkedin.com/jobs/view/4485430798	queued		2026-11-02	2026-12-13	33	
-linkedin.com/jobs/view/4484303037	Riitek	Founders Office	https://www.linkedin.com/jobs/view/4484303037	queued		2026-11-02	2026-12-13	36	
-linkedin.com/jobs/view/4435304748	Zscaler	Product Marketing Manager - AI Protect	https://www.linkedin.com/jobs/view/4435304748	queued		2026-10-11	2026-12-13	47	
-linkedin.com/jobs/view/4475260028	Cloudflare	Technical Product Marketing Manager	https://www.linkedin.com/jobs/view/4475260028	queued		2026-10-10	2026-12-13	46	
-linkedin.com/jobs/view/4485131689	Sports Paddock	Founder's Office	https://www.linkedin.com/jobs/view/4485131689	queued		2026-11-01	2026-12-13	33	
-linkedin.com/jobs/view/4440667419	Veeva Systems	Product Manager - Vault CRM Suite	https://www.linkedin.com/jobs/view/4440667419	queued		2026-11-01	2026-12-13	33	
-linkedin.com/jobs/view/4485935244	Roboflow	Sales Operations Analyst	https://www.linkedin.com/jobs/view/4485935244	queued		2026-11-01	2026-12-13	33	
-linkedin.com/jobs/view/4485619956	MotherDuck	Product Marketing Manager	https://www.linkedin.com/jobs/view/4485619956	queued		2026-10-31	2026-12-13	33	
-linkedin.com/jobs/view/4485122983	Ambarella Inc	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4485122983	queued		2026-10-31	2026-12-13	33	
-linkedin.com/jobs/view/4485666527	Color	Engagement Marketing Manager	https://www.linkedin.com/jobs/view/4485666527	queued		2026-10-31	2026-12-13	33	
-linkedin.com/jobs/view/4484956873	Highwire	Channel Marketing Manager (Contract)	https://www.linkedin.com/jobs/view/4484956873	queued		2026-10-30	2026-12-13	34	
-linkedin.com/jobs/view/4485235793	Arena	Product Marketing Manager	https://www.linkedin.com/jobs/view/4485235793	queued		2026-10-30	2026-12-13	34	
-linkedin.com/jobs/view/4483877712	SalesMonk.ai	Founder's Office - Fulfillment Lead	https://www.linkedin.com/jobs/view/4483877712	queued		2026-10-29	2026-12-13	35	
-linkedin.com/jobs/view/4483613295	Soulace Consulting Pvt Ltd	Chief Of Staff to CEO's Office	https://www.linkedin.com/jobs/view/4483613295	queued		2026-10-27	2026-12-13	39	
-linkedin.com/jobs/view/4484012895	Corenza for HRs	Founder Office	https://www.linkedin.com/jobs/view/4484012895	queued		2026-10-28	2026-12-13	35	
-linkedin.com/jobs/view/4465188564	Envoy	Demand Generation Manager	https://www.linkedin.com/jobs/view/4465188564	queued		2026-10-04	2026-12-13	55	
-linkedin.com/jobs/view/4483293114	DrWell® Connect	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4483293114	queued		2026-10-27	2026-12-13	36	
-linkedin.com/jobs/view/4482986611	Techdome	Founder’s Office: Strategy & Execution Associate	https://www.linkedin.com/jobs/view/4482986611	queued		2026-10-27	2026-12-13	36	
-linkedin.com/jobs/view/4482989966	ENEG Mobility	Founder's Office	https://www.linkedin.com/jobs/view/4482989966	queued		2026-10-27	2026-12-13	36	
-linkedin.com/jobs/view/4465150470	Cytek Biosciences	Sales Operations Data Analyst	https://www.linkedin.com/jobs/view/4465150470	queued		2026-10-04	2026-12-13	41	
-linkedin.com/jobs/view/4482901640	Wingy	Founder's Office	https://www.linkedin.com/jobs/view/4482901640	queued		2026-10-26	2026-12-13	40	
-linkedin.com/jobs/view/4456654585	Commence	Pricing Manager	https://www.linkedin.com/jobs/view/4456654585	queued		2026-10-05	2026-12-13	38	
-linkedin.com/jobs/view/4436850192	Everpure	Senior Product Manager – AI & Workflow Automation, Pure1	https://www.linkedin.com/jobs/view/4436850192	queued		2026-10-04	2026-12-13	38	
-linkedin.com/jobs/view/4474780919	Instawork	Business Operations Associate, AI & Automation	https://www.linkedin.com/jobs/view/4474780919	queued		2026-10-25	2026-12-13	40	
-linkedin.com/jobs/view/4475004289	Amazon Web Services (AWS)	Sr. Partner Marketing Manager, AI Partner Marketing	https://www.linkedin.com/jobs/view/4475004289	queued		2026-10-25	2026-12-13	37	
-linkedin.com/jobs/view/4435332613	Turo	Lead Product Manager, Guest – Discovery & Search	https://www.linkedin.com/jobs/view/4435332613	queued		2026-10-25	2026-12-13	37	
-linkedin.com/jobs/view/4456772317	Braze	Senior Partner Marketing Manager	https://www.linkedin.com/jobs/view/4456772317	queued		2026-10-25	2026-12-13	37	
-linkedin.com/jobs/view/4464274892	Meta	Competitive Intelligence Program Manager	https://www.linkedin.com/jobs/view/4464274892	queued		2026-10-25	2026-12-13	37	
-linkedin.com/jobs/view/4463931244	GoodRx	GTM Manager, Media Strategy & Execution	https://www.linkedin.com/jobs/view/4463931244	queued		2026-10-25	2026-12-13	37	
-linkedin.com/jobs/view/4483179926	Ambience Healthcare	Product Manager, Emergency Department Platform	https://www.linkedin.com/jobs/view/4483179926	queued		2026-10-24	2026-12-13	37	
-linkedin.com/jobs/view/4474541139	Atlassian	Manager, Deal Desk	https://www.linkedin.com/jobs/view/4474541139	queued		2026-10-23	2026-12-13	40	
-linkedin.com/jobs/view/4480065938	EY	Manager - AI Product Manager	https://www.linkedin.com/jobs/view/4480065938	queued		2026-10-23	2026-12-13	39	
-linkedin.com/jobs/view/4480087164	EY	Manager - AI Product Manager	https://www.linkedin.com/jobs/view/4480087164	queued		2026-10-23	2026-12-13	39	
-linkedin.com/jobs/view/4452514053	Palo Alto Networks	Senior Product Manager - Business Applications AI	https://www.linkedin.com/jobs/view/4452514053	queued		2026-10-23	2026-12-13	38	
-linkedin.com/jobs/view/4480043428	SalesMonk.ai	Founder's Office - Fulfillment Lead	https://www.linkedin.com/jobs/view/4480043428	queued		2026-10-23	2026-12-13	38	
-linkedin.com/jobs/view/4481371235	KUKA	Chief of Staff – MD’s Office	https://www.linkedin.com/jobs/view/4481371235	queued		2026-10-23	2026-12-13	38	
-linkedin.com/jobs/view/4480026778	Bharti AXA Life Insurance	Head of Growth	https://www.linkedin.com/jobs/view/4480026778	queued		2026-10-23	2026-12-13	38	
-linkedin.com/jobs/view/4479467178	Cloudflare	GTM Data Specialist, Consumption & Revenue Operations	https://www.linkedin.com/jobs/view/4479467178	queued		2026-10-22	2026-12-13	40	
-linkedin.com/jobs/view/4479463344	Applied Materials	Product Manager III	https://www.linkedin.com/jobs/view/4479463344	queued		2026-10-22	2026-12-13	43	
-linkedin.com/jobs/view/4479420814	Air Apps	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4479420814	queued		2026-10-22	2026-12-13	39	
-linkedin.com/jobs/view/4482449162	Groq	Technical Product Marketing Manager	https://www.linkedin.com/jobs/view/4482449162	queued		2026-10-22	2026-12-13	39	
-linkedin.com/jobs/view/4482163097	ManageCasa	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4482163097	queued		2026-10-22	2026-12-13	39	
-linkedin.com/jobs/view/4482120267	Upwind Security	Product Marketing Manager	https://www.linkedin.com/jobs/view/4482120267	queued		2026-10-22	2026-12-13	39	
-linkedin.com/jobs/view/4482032697	Lovart AI	Growth & Integrated Marketing Manager, North America	https://www.linkedin.com/jobs/view/4482032697	queued		2026-10-21	2026-12-13	41	
-linkedin.com/jobs/view/4474840857	Array	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4474840857	queued		2026-10-21	2026-12-13	41	
-linkedin.com/jobs/view/4466140950	Anthropic	Product Marketing Manager, Platform	https://www.linkedin.com/jobs/view/4466140950	queued		2026-10-07	2026-12-13	48	
-linkedin.com/jobs/view/4471393390	Anthropic	Solutions Marketing Manager, Cybersecurity	https://www.linkedin.com/jobs/view/4471393390	queued		2026-09-29	2026-12-13	55	
-linkedin.com/jobs/view/4481538029	Nerdio	Senior Revenue Operations Manager	https://www.linkedin.com/jobs/view/4481538029	queued		2026-10-20	2026-12-13	40	
-linkedin.com/jobs/view/4478634695	Clerkie	Product Manager	https://www.linkedin.com/jobs/view/4478634695	queued		2026-10-20	2026-12-13	40	
-linkedin.com/jobs/view/4478615725	impact.com	Senior Revenue Operations Analyst	https://www.linkedin.com/jobs/view/4478615725	queued		2026-10-20	2026-12-13	40	
-linkedin.com/jobs/view/4480205969	Google	Product Manager II, Geo Guidance Experience	https://www.linkedin.com/jobs/view/4480205969	queued		2026-10-20	2026-12-13	40	
-linkedin.com/jobs/view/4456051265	Rundoo	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4456051265	queued		2026-10-04	2026-12-13	52	
-linkedin.com/jobs/view/4476905196	Navitus Health Solutions	Manager, Pricing and Underwriting	https://www.linkedin.com/jobs/view/4476905196	queued		2026-10-08	2026-12-13	46	
-linkedin.com/jobs/view/4474481995	Lyten	Manager, Sales Operations & Order Administration	https://www.linkedin.com/jobs/view/4474481995	queued		2026-10-08	2026-12-13	45	
-linkedin.com/jobs/view/4477110179	Mélange Digital	Chief of Staff to the Chief Executive Officer	https://www.linkedin.com/jobs/view/4477110179	queued		2026-10-08	2026-12-13	45	
-linkedin.com/jobs/view/4474458001	Com Olho	Founder's Office	https://www.linkedin.com/jobs/view/4474458001	queued		2026-10-08	2026-12-13	45	
-linkedin.com/jobs/view/4476102315	EarnIn	Senior Growth Marketing Manager, Paid Social	https://www.linkedin.com/jobs/view/4476102315	queued		2026-10-06	2026-12-13	47	
-linkedin.com/jobs/view/4473645473	Puffy	Marketing Manager , AI-First (Remote)	https://www.linkedin.com/jobs/view/4473645473	queued		2026-10-06	2026-12-13	47	
-linkedin.com/jobs/view/4474630814	Access Legal	100% Remote Senior Growth Marketing Manager	https://www.linkedin.com/jobs/view/4474630814	queued		2026-10-06	2026-12-13	47	
-jobs.ashbyhq.com/sapiom/5a91ce90-ce03-492b-85ce-caa480d11dee/application	Sapiom	Growth Marketing Manager	https://jobs.ashbyhq.com/sapiom/5a91ce90-ce03-492b-85ce-caa480d11dee/application	queued		2026-10-05	2026-12-13	47	
-linkedin.com/posts/madhuri-kalburgi_we-are-hiring-for-the-position-of-chief-of-activity-7495355502021865472-fm5p	leading marketing agencies	Chief of Staff to the CEO	https://www.linkedin.com/posts/madhuri-kalburgi_we-are-hiring-for-the-position-of-chief-of-activity-7495355502021865472-FM5P?utm_source=share&utm_medium=member_desktop&rcm=ACoAACyt6owBgCJAq-TByNiprZWFxqH4aBa72eo	queued		2026-09-22	2026-12-13	64	
-linkedin.com/jobs/view/4473885992	Javelin Venture Partners	Senior Manager, Brand & Product Marketing	https://www.linkedin.com/jobs/view/4473885992	queued		2026-10-04	2026-12-13	51	
-linkedin.com/jobs/view/4473879089	DICHIT	Founder’s Office – Senior: Growth, Strategy & Partnerships	https://www.linkedin.com/jobs/view/4473879089	queued		2026-10-04	2026-12-13	51	
-linkedin.com/jobs/view/4475047645	Vibrant Wellness	Revenue Operations Specialist	https://www.linkedin.com/jobs/view/4475047645	queued		2026-10-03	2026-12-13	50	
-jobs.ashbyhq.com/lance/a4d0d349-2642-4f96-b8aa-f283366a1507	Lance	Product Marketing Manager	https://jobs.ashbyhq.com/Lance/a4d0d349-2642-4f96-b8aa-f283366a1507	queued		2026-10-03	2026-12-13	50	
-jobs.ashbyhq.com/herondata/ee2e9119-aac9-4341-b3aa-07b6db636de9	Heron Data	Chief of Staff	https://jobs.ashbyhq.com/herondata/ee2e9119-aac9-4341-b3aa-07b6db636de9	queued		2026-10-03	2026-12-13	50	
-linkedin.com/jobs/view/4472816001	Assemble	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4472816001	queued		2026-10-02	2026-12-13	51	
-linkedin.com/posts/sonisha-kukreja_shot-at-building-a-100bn-consumer-fintech-activity-7495430035118551040-npaw	a consumer fintech startup	CoS + Founder’s Office.	https://www.linkedin.com/posts/sonisha-kukreja_shot-at-building-a-100bn-consumer-fintech-activity-7495430035118551040-NpaW?utm_source=share&utm_medium=member_desktop&rcm=ACoAACyt6owBgCJAq-TByNiprZWFxqH4aBa72eo	queued		2026-09-20	2026-12-13	56	
-instahyre.com/job-394118-growth-founders-office-at-gushwork-bangalore	Gushwork	Growth - Founder's Office	https://www.instahyre.com/job-394118-growth-founders-office-at-gushwork-bangalore/	queued		2026-09-20	2026-12-13	54	
-linkedin.com/jobs/view/4472804538	Phihong Technology USA	Marketing Manager - Mon-Fri Onsite in Fremont	https://www.linkedin.com/jobs/view/4472804538	queued		2026-10-02	2026-12-13	49	
-linkedin.com/jobs/view/4473945183	BY Recruiting	Revenue Operations / GTM Engineer	https://www.linkedin.com/jobs/view/4473945183	queued		2026-10-01	2026-12-13	51	
-linkedin.com/jobs/view/4465031795	NMI	Integrated Marketing Manager - Gateway & Verticals	https://www.linkedin.com/jobs/view/4465031795	queued		2026-10-01	2026-12-13	51	
-jobs.lever.co/redoxengine/16433cf3-3226-4e9e-b04e-71c85af443a7	Redox	Senior Product Manager - Interoperability Engine & Commercial Strategy	https://jobs.lever.co/redoxengine/16433cf3-3226-4e9e-b04e-71c85af443a7	queued		2026-10-01	2026-12-13	51	
-naukri.com/job-listings-chief-of-staff-strategy-operations-refex-industries-limited-chennai-5-to-10-years-200426903314	Refex Industries Limited	Chief of Staff - Strategy & Operations	https://www.naukri.com/job-listings-chief-of-staff-strategy-operations-refex-industries-limited-chennai-5-to-10-years-200426903314	queued		2026-09-23	2026-12-13	55	
-linkedin.com/jobs/view/4466877926	Dot Compliance	Marketing Manager, AI Solutions	https://www.linkedin.com/jobs/view/4466877926	queued		2026-09-22	2026-12-13	54	
-iimjobs.com/j/chief-of-staff-founder039s-office-program-manager-startup-d2c-1667484	Confidential (Startup/D2C)	Chief of Staff / Founder's Office / Program Manager	https://www.iimjobs.com/j/chief-of-staff-founder039s-office-program-manager-startup-d2c-1667484	queued		2026-09-29	2026-12-13	53	
-instahyre.com/job-281217-head-of-growth-at-lendenclub-mumbai	LenDenClub	Head of Growth	https://www.instahyre.com/job-281217-head-of-growth-at-lendenclub-mumbai/	queued		2026-09-29	2026-12-13	53	
-linkedin.com/jobs/view/4362465337	Tarro	Product Manager	https://www.linkedin.com/jobs/view/4362465337	queued		2026-09-29	2026-12-13	52	
-linkedin.com/jobs/view/4464089621	Left Field Labs	Senior Growth Marketing Manager	https://www.linkedin.com/jobs/view/4464089621	queued		2026-09-29	2026-12-13	52	
-jobs.lever.co/epoch-ai/9abe93df-26a3-4bd4-9253-d2ef9b011d51	Epoch AI	Product Manager, Website	https://jobs.lever.co/epoch-ai/9abe93df-26a3-4bd4-9253-d2ef9b011d51	queued		2026-09-28	2026-12-13	53	
-jobs.ashbyhq.com/palette-media/e8f17204-0ef7-4190-954a-f4c1338ff5f9	Palette Media	Revenue Operations Manager	https://jobs.ashbyhq.com/palette-media/e8f17204-0ef7-4190-954a-f4c1338ff5f9	queued		2026-09-27	2026-12-13	55	
-jobs.ashbyhq.com/smalls/adff6305-722b-46c7-b2c4-3bb612e0c85c	Smalls	Product Manager, Growth	https://jobs.ashbyhq.com/smalls/adff6305-722b-46c7-b2c4-3bb612e0c85c	queued		2026-09-25	2026-12-13	55	
-job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4342209009	Center for AI Safety	Product Manager, Agentic Products	https://job-boards.greenhouse.io/centerforartificialintelligencesafetyinc/jobs/4342209009	queued		2026-09-22	2026-12-13	57	
-linkedin.com/jobs/view/4469279002	Vika Talent Solutions	Senior Product Manager - FAANG	https://www.linkedin.com/jobs/view/4469279002	queued		2026-09-23	2026-12-13	55	
-linkedin.com/jobs/view/4470486040	Corgi	Strategy and Operations Associate	https://www.linkedin.com/jobs/view/4470486040	queued		2026-09-23	2026-12-13	55	
-linkedin.com/jobs/view/4470977384	Casechek	Product Marketing Manager	https://www.linkedin.com/jobs/view/4470977384	queued		2026-09-24	2026-12-13	54	
-linkedin.com/jobs/view/4445150970	Novidea	Regional Growth Marketing Manager	https://www.linkedin.com/jobs/view/4445150970	queued		2026-09-30	2026-12-13	52	
-naukri.com/job-listings-executive-assistant-chief-of-staff-to-ceo-drb-foods-new-delhi-5-to-8-years-130426002017	DRB Foods	Executive Assistant / Chief of Staff to CEO	https://www.naukri.com/job-listings-executive-assistant-chief-of-staff-to-ceo-drb-foods-new-delhi-5-to-8-years-130426002017	queued		2026-09-30	2026-12-13	52	
-linkedin.com/jobs/view/4476151666	Flai	Revenue Operations	https://www.linkedin.com/jobs/view/4476151666	queued		2026-10-06	2026-12-13	46	
-linkedin.com/jobs/view/4474661405	Fanatics	Product Manager – Ecommerce Home Page	https://www.linkedin.com/jobs/view/4474661405	queued		2026-10-06	2026-12-13	46	
-linkedin.com/jobs/view/4466560043	Braze	Senior Staff Monetization and Pricing Strategist	https://www.linkedin.com/jobs/view/4466560043	queued		2026-10-08	2026-12-13	46	
-linkedin.com/jobs/view/4476908987	General Medicine	Product Manager, Consumer	https://www.linkedin.com/jobs/view/4476908987	queued		2026-10-08	2026-12-13	44	
-linkedin.com/jobs/view/4476793338	Fours (formerly Suger)	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4476793338	queued		2026-10-08	2026-12-13	43	
-linkedin.com/jobs/view/4467917170	Amazon Web Services (AWS)	Sr. Partner Marketing Manager, Public Sector Strategy, AWS Industry Partner Marketing	https://www.linkedin.com/jobs/view/4467917170	queued		2026-10-08	2026-12-13	43	
-linkedin.com/jobs/view/4479948697	FINAGG Technologies Private Limited	Chief of Staff to the Co-Founder & CEO	https://www.linkedin.com/jobs/view/4479948697	queued		2026-10-19	2026-12-13	43	
-linkedin.com/jobs/view/4480916234	Blacksmith Agency	Demand Generation Manager (Remote, Denver)	https://www.linkedin.com/jobs/view/4480916234	queued		2026-10-19	2026-12-13	40	
-linkedin.com/jobs/view/4471827670	SambaNova	Partner Marketing Manager	https://www.linkedin.com/jobs/view/4471827670	queued		2026-10-18	2026-12-13	43	
-google.com/about/careers/applications/jobs/results/136073823404335814	Google	Product Manager, aiEDU	https://www.google.com/about/careers/applications/jobs/results/136073823404335814	queued		2026-10-19	2026-12-13	37	
-linkedin.com/jobs/view/4479610249	TikTok	Senior Product Manager-Content Product (POI Details)-TikTok Local Service	https://www.linkedin.com/jobs/view/4479610249	queued		2026-10-17	2026-12-13	40	
-linkedin.com/jobs/view/4463330377	Intuit	Staff Marketing Manager, Paid Search Mid-Market	https://www.linkedin.com/jobs/view/4463330377	queued		2026-10-17	2026-12-13	40	
-linkedin.com/jobs/view/4477729563	Oscar Health	Senior Product Manager, Virtual Care	https://www.linkedin.com/jobs/view/4477729563	queued		2026-10-17	2026-12-13	40	
-linkedin.com/jobs/view/4451950675	AKASA	Sr. Product Manager	https://www.linkedin.com/jobs/view/4451950675	built	BUILT	2026-10-17	2026-12-13	41	
-linkedin.com/jobs/view/4480147209	Andromeda	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4480147209	queued		2026-10-16	2026-12-13	40	
-jobs.apple.com/en-us/details/200689066/solutions-ai-product-manager	Apple	Solutions AI Product Manager	https://jobs.apple.com/en-us/details/200689066/solutions-ai-product-manager	queued		2026-10-16	2026-12-13	38	
-linkedin.com/jobs/view/4479890044	Cisco	Product Marketing Manager, Switching	https://www.linkedin.com/jobs/view/4479890044	queued		2026-10-16	2026-12-13	40	
-linkedin.com/jobs/view/4468908997	Carta	Performance Marketing Manager	https://www.linkedin.com/jobs/view/4468908997	queued		2026-09-23	2026-12-13	42	
-linkedin.com/jobs/view/4470620205	Decagon	Growth Marketing Manager, Web & Search	https://www.linkedin.com/jobs/view/4470620205	queued		2026-09-23	2026-12-13	46	
-linkedin.com/jobs/view/4479792081	Globeia	Chief of Staff	https://www.linkedin.com/jobs/view/4479792081	queued		2026-10-15	2026-12-13	42	
-linkedin.com/jobs/view/4478435054	Earthful.me	D2C Growth Head	https://www.linkedin.com/jobs/view/4478435054	queued	queued	2026-10-14	2026-12-13	41	
-linkedin.com/jobs/view/4478140106	RagaAI Inc	Founder's Office – Strategy, GTM & Corporate Development	https://www.linkedin.com/jobs/view/4478140106	queued	queued	2026-10-14	2026-12-13	41	
-linkedin.com/jobs/view/4476655117	Kotak Neo	Chief of Staff - Product	https://www.linkedin.com/jobs/view/4476655117	queued	queued	2026-10-14	2026-12-13	41	
-linkedin.com/jobs/view/4479274480	TokenPulse Inc.	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4479274480	queued	queued	2026-10-14	2026-12-13	41	
-linkedin.com/jobs/view/4476448597	Dream Cricket (formerly Dream Game Studios)	Head of Growth	https://www.linkedin.com/jobs/view/4476448597	queued	queued	2026-10-14	2026-12-13	41	
-linkedin.com/jobs/view/4434050817	World	Product Manager, World ID	https://www.linkedin.com/jobs/view/4434050817	queued		2026-09-21	2026-12-13	42	scored 3.1, tracker #1245
-linkedin.com/jobs/view/4477964647	Soch Street	Chief of Staff	https://www.linkedin.com/jobs/view/4477964647	queued	QUEUED	2026-10-13	2026-12-13	41	Report 1254, score 3.0/5, no_deck; via Soch Street, end client undisclosed (deep tech aerospace startup)
-linkedin.com/jobs/view/4468033442	Flashpoint	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4468033442	queued		2026-10-11	2026-12-13	44	
-linkedin.com/jobs/view/4472095531	Bobyard	Lifecycle Marketing Manager	https://www.linkedin.com/jobs/view/4472095531	queued		2026-09-26	2026-12-13	44	
-linkedin.com/jobs/view/4475677744	MetaMorph	Head of Growth - Marketplaces | 5 to 10 yrs | FMCG | Mumbai	https://www.linkedin.com/jobs/view/4475677744	queued		2026-10-12	2026-12-13	40	
-linkedin.com/jobs/view/4475614175	PayU	Chief of Staff - PayU Finance	https://www.linkedin.com/jobs/view/4475614175	queued		2026-10-10	2026-12-13	45	
-linkedin.com/jobs/view/4474895491	GUS Global Services India Pvt. Ltd.	Senior Manager Strategic Projects - CEO's Office	https://www.linkedin.com/jobs/view/4474895491	queued		2026-10-09	2026-12-13	45	
-zapply.jobs/l/d/workday-zayo-zayo-careers-r0017247	Zayo	Technical Product Manager	https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017247?s=gh-new-grad-jobs-2027	queued	BUILD	2026-10-09	2026-12-13	43	
-linkedin.com/jobs/view/4477431383	Salt Security	Technical Product Marketing Manager	https://www.linkedin.com/jobs/view/4477431383	queued	BUILD	2026-10-09	2026-12-13	43	
-linkedin.com/jobs/view/4449091926	O'Melveny & Myers LLP	Pricing Manager	https://www.linkedin.com/jobs/view/4449091926	queued	BUILD	2026-10-09	2026-12-13	47	
-linkedin.com/jobs/view/4474835109	Okta	Senior Product Manager, Okta for AI Agents	https://www.linkedin.com/jobs/view/4474835109	queued		2026-10-09	2026-12-13	43	
-linkedin.com/jobs/view/4457742808	Just Appraised	Growth Marketer / Demand Generation Manager	https://www.linkedin.com/jobs/view/4457742808	queued		2026-10-09	2026-12-13	43	
-instahyre.com/job-220807-head-of-growth-at-mainstreet-mumbai	Mainstreet	Head of Growth	https://www.instahyre.com/job-220807-head-of-growth-at-mainstreet-mumbai/	queued		2026-09-19	2026-12-13	63	
-linkedin.com/jobs/view/4469041453	Sharon McMahon Education	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4469041453	queued		2026-09-23	2026-12-13	54	
-instahyre.com/job-125335-head-of-growth-product-at-bukukas-bangalore	BukuKas	Head of Growth Product	https://www.instahyre.com/job-125335-head-of-growth-product-at-bukukas-bangalore/	queued		2026-09-19	2026-12-13	59	
-instahyre.com/job-11179-head-of-growth-at-instahyre-delhi	Instahyre	Head of Growth	https://www.instahyre.com/job-11179-head-of-growth-at-instahyre-delhi/	queued		2026-09-19	2026-12-13	59	
-linkedin.com/jobs/view/4433020234	Cyngn	Senior Product Manager, Cyngn Insight & Fleet Management	https://www.linkedin.com/jobs/view/4433020234	queued		2026-09-19	2026-12-13	59	
-zapply.jobs/l/d/ashby-openai-e5c39e03-6121-47be-8bd3-f6128557b38f	OpenAI	GTM Strategy & Operations, Policy	https://zapply.jobs/l/d/ashby-openai-e5c39e03-6121-47be-8bd3-f6128557b38f?s=gh-new-grad-jobs-2027	queued		2026-10-27	2026-12-13	36	
-linkedin.com/jobs/view/4483265702	OpenTrack	AI-Native RevOps	https://www.linkedin.com/jobs/view/4483265702	queued		2026-10-27	2026-12-13	36	
-linkedin.com/jobs/view/4455864317	Orchard	Sales Operations Engineer	https://www.linkedin.com/jobs/view/4455864317	queued		2026-10-27	2026-12-13	36	
-linkedin.com/jobs/view/4484427098	Intuit	Senior Staff Product Manager - AI Driven API Management Platform	https://www.linkedin.com/jobs/view/4484427098	queued		2026-10-28	2026-12-13	35	
-linkedin.com/jobs/view/4484283247	SoGal Ventures	Senior Manager, Revenue Operations & Analytics	https://www.linkedin.com/jobs/view/4484283247	queued		2026-10-28	2026-12-13	35	
-linkedin.com/jobs/view/4484260367	Socket	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4484260367	queued		2026-10-28	2026-12-13	35	
-linkedin.com/jobs/view/4484559850	The Free Spirits Company	Sr. Marketing Manager	https://www.linkedin.com/jobs/view/4484559850	queued	QUEUED	2026-10-30	2026-12-13	33	
-linkedin.com/jobs/view/4486814540	Skyne Beauty	Senior Brand & Content Marketing Manager	https://www.linkedin.com/jobs/view/4486814540	queued		2026-11-03	2026-12-13	30	
-linkedin.com/jobs/view/4486471704	Waabi	Growth and Demand Marketing Manager	https://www.linkedin.com/jobs/view/4486471704	queued		2026-11-03	2026-12-13	30	
-linkedin.com/jobs/view/4486404507	MatrixCare	Marketing Manager, Demand Generation	https://www.linkedin.com/jobs/view/4486404507	queued		2026-11-03	2026-12-13	30	
-linkedin.com/jobs/view/4484352770	People Equation	Head of Growth	https://www.linkedin.com/jobs/view/4484352770	queued		2026-11-03	2026-12-13	30	
-linkedin.com/jobs/view/4486351063	Stealth Startup - Deep Tech	Head of Growth	https://www.linkedin.com/jobs/view/4486351063	queued		2026-11-04	2026-12-13	29	
-linkedin.com/jobs/view/4486885399	NewBridge Fintech	Chief of Staff	https://www.linkedin.com/jobs/view/4486885399	queued		2026-11-04	2026-12-13	29	
-linkedin.com/jobs/view/4485053769	Intellectual Capital HR Consulting Pvt. Ltd.	Chief of Staff	https://www.linkedin.com/jobs/view/4485053769	queued		2026-11-04	2026-12-13	29	
-linkedin.com/jobs/view/4486360473	Curefoods	Financial Planning Analyst_CXO Office	https://www.linkedin.com/jobs/view/4486360473	queued		2026-11-04	2026-12-13	29	
-linkedin.com/jobs/view/4486867861	Halcyon	Product Marketing Manager	https://www.linkedin.com/jobs/view/4486867861	queued		2026-11-04	2026-12-13	29	
-linkedin.com/jobs/view/4405266064	Adams Clinical	Sales Operations Associate	https://www.linkedin.com/jobs/view/4405266064	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4486336862	MANTARA	Founder's Office- Chief Of Staff	https://www.linkedin.com/jobs/view/4486336862	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4486599657	Neofox Media	Chief of Staff	https://www.linkedin.com/jobs/view/4486599657	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4486576860	Soulace Consulting Pvt Ltd	Sr. Manager to CEO's Office	https://www.linkedin.com/jobs/view/4486576860	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4487708985	Altera Institute	Founder's Office	https://www.linkedin.com/jobs/view/4487708985	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4487561331	Bounce	Senior Product Manager, Demand Growth	https://www.linkedin.com/jobs/view/4487561331	queued		2026-11-05	2026-12-13	28	
-linkedin.com/jobs/view/4479261660	F&G	Manager, Competitive Intelligence	https://www.linkedin.com/jobs/view/4479261660	queued	QUEUED	2026-11-05	2026-12-13	32	
-linkedin.com/jobs/view/4460241082	99Yellow	Founder's Office- Growth Strategy and Transformation	https://www.linkedin.com/jobs/view/4460241082	queued		2026-11-22	2026-12-13	16	
-linkedin.com/jobs/view/4494154255	GMI Cloud	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4494154255	queued		2026-11-25	2026-12-13	13	
-linkedin.com/jobs/view/4494168860	Revive	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4494168860	queued		2026-11-25	2026-12-13	13	
-jobs.workable.com/jobs/a855f1e9-1ef6-4563-af7d-95ea4938e3ff.md	Confidential (Workable)	Head of Growth and Marketing	https://jobs.workable.com/jobs/a855f1e9-1ef6-4563-af7d-95ea4938e3ff.md	queued		2026-11-25	2026-12-13	12	
-getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years-experience-5b5ce194-9e3c-4d4a-a157-85a78770296a	Caegrid LLP	Head of Growth	https://getmereferred.com/job-listing/head-of-growth-caegrid-llp-bengaluru-5-to-10-years-experience-5b5ce194-9e3c-4d4a-a157-85a78770296a	queued		2026-11-28	2026-12-13	9	
-linkedin.com/jobs/view/4498332258	KLA	KLAS Product Marketing Manager	https://www.linkedin.com/jobs/view/4498332258	queued		2026-12-10	2026-12-13	5	
 linkedin.com/jobs/view/4492513407	Figma	Demand Generation Campaign Manager	https://www.linkedin.com/jobs/view/4492513407	built	BUILT	2026-11-20	2026-12-12	11	
 linkedin.com/jobs/view/4484762766	Yelp	Senior Growth Marketing Manager, Consumer	https://www.linkedin.com/jobs/view/4484762766	jd_extracted		2026-11-19	2026-12-12	5	
 linkedin.com/jobs/view/4484796867	A10 Networks, Inc	Campaign Marketing Manager Americas	https://www.linkedin.com/jobs/view/4484796867	shortlisted		2026-12-12	2026-12-12	2	
@@ -15124,7 +15380,6 @@ linkedin.com/jobs/view/4440278624	Lam Research	Business Operations Analyst 4	htt
 linkedin.com/jobs/view/4482166319	Stripe	Product Manager, Radar	https://www.linkedin.com/jobs/view/4482166319	dropped	DROP:OVER experience cap: JD states "8+ years of product management experience" vs us-track cap of 6	2026-11-23	2026-11-23	3	
 linkedin.com/jobs/view/4473561042	Vercel	Product Manager, Software Factory	https://www.linkedin.com/jobs/view/4473561042	dropped	DROP:DROP:duplicate-already-evaluated - repost of tracker row #641 (2026-10-01, score 2.7, digest_only, same comp band $208K-$312K); no material change	2026-11-23	2026-11-23	3	
 linkedin.com/jobs/view/4493188843	Haystack	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4493188843	dropped	DROP:DROP:duplicate-already-evaluated - repeat repost; same title+company already tracked at rows #2656/#2726 (scores 3.0-3.4, no_deck, same $135K-$170K comp band seen on #2656)	2026-11-23	2026-11-23	3	
-linkedin.com/jobs/view/4459613073	Reed Smith LLP	Regional Business Development & Marketing Manager - Western Region	https://www.linkedin.com/jobs/view/4459613073	shortlisted		2026-11-23	2026-11-23	2	
 linkedin.com/jobs/view/4441160371	Linktree	Staff Product Marketing Manager, Revenue	https://www.linkedin.com/jobs/view/4441160371	dropped	DROP:OVER experience cap: JD states "8-12+ years" vs us-track cap of 6	2026-11-23	2026-11-23	3	
 linkedin.com/jobs/view/4476860001	BetterUp	Senior Product and Go-to-Market Strategist	https://www.linkedin.com/jobs/view/4476860001	shortlisted		2026-11-23	2026-11-23	2	
 linkedin.com/jobs/view/4493196784	Superworq	Product Marketing Manager	https://www.linkedin.com/jobs/view/4493196784	dropped	DROP:DROP:duplicate-already-evaluated - this is Stryker Instruments Division posting under an unrelated brand name; already tracked as row #2668 (Stryker, score 2.2, recommend against)	2026-11-23	2026-11-23	3	
@@ -15638,7 +15893,6 @@ linkedin.com/jobs/view/4484871728	Google	Product Marketing Manager, Google Labs,
 linkedin.com/jobs/view/4485627517	Acrisure	Senior Integrated Marketing Manager	https://www.linkedin.com/jobs/view/4485627517	dropped	DROP:over-experience-cap	2026-10-31	2026-11-22	5	
 linkedin.com/jobs/view/4485642248	Acrisure	Demand Generation Manager	https://www.linkedin.com/jobs/view/4485642248	dropped	DROP:over-experience-cap	2026-10-31	2026-11-22	5	
 linkedin.com/jobs/view/4476855525	Google	Strategy and Operations Lead	https://www.linkedin.com/jobs/view/4476855525	dropped	DROP:duplicate-duplicate cross-post of same req (other LinkedIn ID already scored)	2026-10-10	2026-11-22	5	
-linkedin.com/jobs/view/4476853667	Google	Strategy and Operations Lead	https://www.linkedin.com/jobs/view/4476853667	jd_extracted		2026-10-10	2026-11-22	4	
 linkedin.com/jobs/view/4476845552	BetterUp	Senior Product and Go-to-Market Strategist	https://www.linkedin.com/jobs/view/4476845552	dropped	DROP:over-experience-cap	2026-10-10	2026-11-22	5	
 linkedin.com/jobs/view/4469239986	Dutch Vet	Senior Product Manager, Ecommerce	https://www.linkedin.com/jobs/view/4469239986	dropped	DROP:over-experience-cap	2026-11-22	2026-11-22	4	
 linkedin.com/jobs/view/4482158962	Stripe	Product Manager, Radar - Fraud and Abuse Prevention	https://www.linkedin.com/jobs/view/4482158962	dropped	DROP:over-experience-cap	2026-11-22	2026-11-22	4	
