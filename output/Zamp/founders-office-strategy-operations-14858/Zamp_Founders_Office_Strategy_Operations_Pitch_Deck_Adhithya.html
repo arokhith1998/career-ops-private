@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zamp Founder's Office, Strategy &amp; Operations Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 25pt; font-weight: 800; color: #0f172a; line-height: 1.17; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 19pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.8in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .cover h1 { font-size: 22pt; max-width: 11.3in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 10.8in; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.6in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 10pt; border-top: 1.5pt solid #1a56db; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eff6ff; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #1e3a8a; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.4pt; color: #334155; line-height: 1.46; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 13pt; background: #eff6ff; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #1e3a8a; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.18; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.9in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.8in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Zamp Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Zamp Founder's Office, Strategy &amp; Operations</div>
+  <h1>Your Founder's Office seat asks someone to pick GTM or Delivery Excellence. I have already built both inside a company I run myself.</h1>
+  <div class="sub">A record of finding new business and building the process that ships it faster, proven running PriceKeel end to end and inside a multi-$100M business.</div>
+  <div class="tags">
+    <div class="tag"><strong>$2M+ Year 1</strong> revenue from a GTM launch into North America and Europe</div>
+    <div class="tag"><strong>PriceKeel</strong> founder; built the CRM, CPQ and deal-approval process from zero</div>
+    <div class="tag"><strong>$700K+ / 2 quarters</strong> margin recovered through a new pricing-decision process</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor and channel-partner margins, built on new partnerships</div>
+    <div class="tag"><strong>5-consultant team</strong> led on a market-entry study, presented to Safran leadership</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/zamp</div>
+  </div>
+  <div class="brand">ZAMP FOUNDERS OFFICE PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A three-track Founder's Office seat does not need a generalist. It needs someone who has already run the <span class="accent">two tracks that move revenue and process at once.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What the role is built around</h4>
+      <div class="line">Picking a track, GTM, Delivery Excellence or Customer Implementation, and owning its goals alongside the Founder rather than waiting for a department to hand over a clean mandate.</div>
+      <div class="line">Engaging directly with customers and senior leaders, while working with the Founder on partnerships, new market entry, innovation and key hires.</div>
+      <div class="line">Moving fast inside a startup where the next priority is whatever is unowned that week.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, at that exact layer</h4>
+      <div class="line">Owned <b>GTM</b> for a new sensing-product line into North America and Europe at Sensata, finding and pursuing new business that closed its first year at $2M+.</div>
+      <div class="line">Built <b>Delivery Excellence</b> from zero at PriceKeel: the CRM, CPQ and deal-approval tools and process behind a company I founded and run myself.</div>
+      <div class="line">Hired and managed teams at every stop, from Pixis to SwipeHire, and led a 5-consultant market-entry study presented straight to Safran leadership.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: I would choose GTM or Delivery Excellence first, because that is where the numbers above already sit, not because the third track is out of reach.</div>
+  </div>
+  <div class="brand">ZAMP FOUNDERS OFFICE PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Zamp Founder's Office opening asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"GTM: finding and pursuing new business."</div></div>
+      <div class="quote"><div class="q">"Delivery Excellence: developing tools and processes to enable faster, higher-quality execution."</div></div>
+      <div class="quote"><div class="q">"Engaging with customers and senior leaders."</div></div>
+      <div class="quote"><div class="q">"Working with the Founder on partnerships, new market entry, innovation, and key hires."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>GTM:</b> owned positioning, pricing, channel and launch for a new sensing-product line entering North America and Europe, driving $2M+ in first-year revenue.</div></div>
+      <div class="proof"><div class="p"><b>Delivery Excellence:</b> built PriceKeel's CRM, CPQ and deal-approval tools and process from zero, with a guardrail engine as the innovation inside it.</div></div>
+      <div class="proof"><div class="p"><b>Customers and senior leaders:</b> partnered with Sensata senior executives on AP26 revenue models and customer quotes; ran 30+ customer interviews with OEMs and distributors.</div></div>
+      <div class="proof"><div class="p"><b>Partnerships, market entry, key hires:</b> raised distributor and channel-partner margins 53% to 61% on new partnerships; led Safran's market-entry study; hired and managed teams at three companies.</div></div>
+    </div>
+  </div>
+  <div class="brand">ZAMP FOUNDERS OFFICE PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>A new-business launch and a from-zero process, the exact pair this seat is asking one person to run.</h2>
+  <div class="lede">Both numbers below started as an unowned problem: no GTM plan existed for the new product line, and no CRM, CPQ or deal-approval process existed at PriceKeel before I built one.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$2M+ Year 1</div>
+      <div class="lbl">GTM Revenue</div>
+      <div class="desc">Positioning, pricing, channel and launch for a new sensing-product line entering North America and Europe.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+ / 2Q</div>
+      <div class="lbl">Margin Recovered</div>
+      <div class="desc">Built the Bleeders and Leakers dashboard and process that turned 1,200 scattered opportunities into a negotiated outcome.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Partner Margin Lift</div>
+      <div class="desc">Built the distributor and channel-partner relationships that made repricing possible in under 2 quarters.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">PriceKeel runs on the same instinct: build the process first, so a deal-pricing decision ships with evidence instead of a gut call every time.</div>
+  <div class="brand">ZAMP FOUNDERS OFFICE PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month inside Zamp's Founder's Office would look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Find where GTM or process is stuck</div>
+      <div class="body">Sit with the Founder, sales and the customer-facing team to find the one pipeline gap or process bottleneck that is costing the most time today, the same audit that grounded the Bleeders and Leakers program before a dashboard existed.</div>
+      <div class="why"><strong>Why first:</strong> a track goal built on assumptions instead of the real blocker is the fastest way to miss the mark.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first deliverable</div>
+      <div class="body">Take one GTM motion or one process gap and turn it into a decision-ready plan or a working tool, the same move that turned 1,200 scattered opportunities into one shortlist at Sensata.</div>
+      <div class="why"><strong>Why now:</strong> one measured deliverable that moves a real number beats a week-one list of ideas.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Turn the win into the cadence</div>
+      <div class="body">Use what the first deliverable proved to set the recurring rhythm, whether a pipeline review, a partnership cadence or a process checkpoint, that keeps producing results without rebuilding it from scratch every cycle.</div>
+      <div class="why"><strong>Why this fast:</strong> a cadence only earns trust once it has already moved one real decision.</div>
+    </div>
+  </div>
+  <div class="brand">ZAMP FOUNDERS OFFICE PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>Zamp's Founder's Office needs someone who has already run GTM and Delivery Excellence at the same time. I have.</h2>
+  <div class="body">
+    <p>The core proof is Sensata and PriceKeel together: a <strong>$2M+ Year 1 GTM launch</strong> into two new regions, and a company of my own where I built the CRM, CPQ and deal-approval process from zero before anyone called it a Founder's Office job.</p>
+    <p>What is harder to find is someone who has done that inside a large, multi-region business <strong>and</strong> founded their own company around the same discipline of turning an unowned problem into a number, with the customer and partnership work to make it stick. That combination is what this seat needs most.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/zamp</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">ZAMP FOUNDERS OFFICE PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
