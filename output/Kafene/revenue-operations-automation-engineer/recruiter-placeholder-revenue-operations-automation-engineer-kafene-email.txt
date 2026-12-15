@@ -1,0 +1,18 @@
+Subject: Revenue Operations Automation Engineer, Kafene: the human-approval line is already built
+
+Hi {Recruiter, Revenue Operations},
+
+I do not normally cold-email before applying, but your line about keeping a human approval step on pricing, risk and payout decisions while automating everything around it is a system I already run.
+
+At PriceKeel I built a guardrail engine that checks every discount exception against closed-won and closed-lost history, recommends a limit, and hands the call to a person, logging why. At Applied Materials I run Claude agents against repetitive revenue analysis instead of redoing it by hand. I also shipped SwipeHire solo, wiring the OpenAI REST API into its matching logic for 50+ users.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/kafene
+
+If this req is still open, I would like 15 minutes on where the merchant-treatment workflow is most manual. A pointer to whoever owns it would help just as much.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: github.com/arokhith1998
