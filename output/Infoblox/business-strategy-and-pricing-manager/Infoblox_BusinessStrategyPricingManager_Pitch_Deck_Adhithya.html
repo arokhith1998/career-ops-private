@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Infoblox Business Strategy and Pricing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0e7490; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0e7490; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #cffafe 100%); }
+  .cover h1 { font-size: 21pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #0e7490; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #0e7490; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0e7490; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #ecfeff; border-left: 3pt solid #0e7490; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #155e75; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #ecfeff; border-left: 4pt solid #0e7490; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #155e75; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0e7490; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #0e7490; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0e7490; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0e7490; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0e7490; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #cffafe 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0e7490; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Infoblox Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Infoblox Business Strategy and Pricing Manager</div>
+  <h1>Infoblox sells the same DDI and security platform as a perpetual license, a subscription and a consumption contract, often to the same account. I have already built the pricing logic that holds across delivery models.</h1>
+  <div class="sub">A margin-recovery program run on 1,200 deal-level signals at Sensata, and the decision-integrity system I now design and run myself as founder of PriceKeel.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ recovered</strong> from 1,200 pricing opportunities ranked against a $627M target</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margins raised through a program built for channel execution</div>
+    <div class="tag"><strong>8 pricing tiers modeled</strong> across two ventures from willingness-to-pay and competitor evidence</div>
+    <div class="tag"><strong>Pricing database and audit trail</strong> built from zero for Finance, founder, PriceKeel</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring pricing and segmentation analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/infoblox</div>
+  </div>
+  <div class="brand">PRICING AND PACKAGING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The problem this role is really solving</div>
+  <h2>One platform, three ways to buy it. <span class="accent">The hard part is pricing all three without undercutting each other.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>Why DDI and security pricing is harder than one product line</h3>
+      <div class="line">The same core offering gets packaged as a perpetual deal, an annual subscription and a usage-based consumption contract, frequently inside the same renewal.</div>
+      <div class="line">A discount or rebate approved in one model quietly resets the reference price a rep uses to justify the next deal in another model.</div>
+      <div class="line">Without a shared pricing database, Sales, Finance and Product each keep their own version of "what we actually charged," and proposals slow down reconciling them.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already built this discipline on</h3>
+      <div class="line">At <b>Sensata</b>, I ran pricing across multiple delivery and channel structures at once (direct, distributor, OEM) and kept a single reference price every team could trust.</div>
+      <div class="line">At <b>PriceKeel</b>, I built the pricing database and audit trail that lets Finance see the reasoning behind every discount, across whatever contract structure the deal used.</div>
+      <div class="line">At <b>Applied Materials</b>, I build value-based pricing for a market where delivery models shift fast, so the number keeps pace with how customers actually buy.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: pricing logic that holds together across delivery models, not a separate spreadsheet for each one.</div></div>
+  <div class="brand">PRICING AND PACKAGING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Design and implementation of 8+ SaaS pricing and packaging initiatives, licensing strategy across technology delivery and consumption models."</div></div>
+      <div class="quote"><div class="q">"Conduct transaction analysis, build surveys and conjoint models, develop financial models, perform segmentation and willingness-to-pay research."</div></div>
+      <div class="quote"><div class="q">"Create and administer pricing databases, coordinate rollout of pricing proposals, evaluate monetization opportunities and project revenue impact."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Pricing initiatives shipped:</b> ran the Bleeders and Leakers program across 3 regions, 4 product families and 20 product lines, plus modeled 3 subscription tiers at SwipeHire and a guardrail engine at PriceKeel, pricing logic built across both consumption and subscription structures.</div></div>
+      <div class="proof"><div class="p"><b>Segmentation and WTP:</b> ran 30+ structured willingness-to-pay interviews with OEMs and distributors that reshaped a launch's pricing before it reached leadership.</div></div>
+      <div class="proof"><div class="p"><b>Financial modeling and revenue impact:</b> modeled multimillion-dollar customer quotes and AP26 revenue projections, and built the Power BI dashboard that ranked 1,200 opportunities against a $627M target.</div></div>
+      <div class="proof"><div class="p"><b>Pricing database and rollout:</b> built the pricing database and audit trail at PriceKeel, and coordinated the distributor pricing rollout that raised margins 53% to 61% at Sensata.</div></div>
+    </div>
+  </div>
+  <div class="brand">PRICING AND PACKAGING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Rank 1,200 deals for the pattern, write the recommendation, then watch the field execute it.</h2>
+  <div class="lede">The same three-step motion I would bring to Infoblox's pricing programs: separate structural margin opportunity from the one-off exception, write a recommendation Finance and Sales can both commit to, then hand the field a model they can actually run.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Margin Recovery Program, Sensata</div>
+      <div class="desc">1,200 pricing opportunities ranked against a $627M target, with $433M in margin gaps surfaced and closed through direct negotiation on the patterns, not the outliers.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">A Rollout the Channel Could Run</div>
+      <div class="desc">Distributor and channel margins raised by rewriting the pricing logic itself and coordinating the rollout, so customer-facing teams could apply it without escalating every exception.</div>
+    </div>
+    <div class="stat">
+      <div class="n">30+ WTP Interviews</div>
+      <div class="lbl">Segmentation Research, Not a Survey</div>
+      <div class="desc">OEMs and distributors interviewed ahead of a launch, the same willingness-to-pay discipline a multi-model pricing book depends on.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these sat in a dashboard nobody opened. Each one closed the loop from a modeled pattern to a recommendation someone in the field could execute.</div>
+  <div class="brand">PRICING AND PACKAGING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on Infoblox's pricing and licensing mandate looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Month 1</div>
+      <div class="ttl">Map the pricing database and the competitive set</div>
+      <div class="body">Sit with Sales, Marketing, Business Development and Finance to pull the current pricing database into one view across delivery models, and build the first competitive benchmarking pass against the pricing environment.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Bleeders and Leakers build, see the real pricing landscape before proposing a framework for it.</div>
+    </div>
+    <div class="card">
+      <div class="label">Month 2-3</div>
+      <div class="ttl">Run the willingness-to-pay and transaction analysis</div>
+      <div class="body">Apply the same segmentation and WTP interview discipline run at Sensata to Infoblox's buyer base, then build the financial model projecting revenue impact of the first pricing or packaging change.</div>
+      <div class="why"><strong>Why now:</strong> the mandate calls for evaluated monetization opportunities with a modeled revenue impact, not a gut call.</div>
+    </div>
+    <div class="card">
+      <div class="label">Through month 6</div>
+      <div class="ttl">Ship the pricing proposal and coordinate the rollout</div>
+      <div class="body">Deliver the pricing proposal to senior leadership and product managers, then coordinate the rollout across Sales and channel the way the Sensata distributor repricing rolled out, so it sticks.</div>
+      <div class="why"><strong>Why this holds:</strong> a pricing program the field actually runs is the same work PriceKeel's audit trail is built to support.</div>
+    </div>
+  </div>
+  <div class="brand">PRICING AND PACKAGING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>Infoblox needs pricing logic that holds across delivery models. I have built that logic twice, with the margin recovered to prove it.</h2>
+  <div class="body">
+    <p>The margin-recovery half: <strong>$700K+ recovered in two quarters</strong> at Sensata and <strong>53% to 61% distributor margins raised</strong> through a rollout the channel could actually run.</p>
+    <p>The system-of-record half: <strong>pricing database and audit trail built from zero</strong> at PriceKeel, the same multi-model pricing discipline Infoblox's delivery and consumption mix needs.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/infoblox</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">PRICING AND PACKAGING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
