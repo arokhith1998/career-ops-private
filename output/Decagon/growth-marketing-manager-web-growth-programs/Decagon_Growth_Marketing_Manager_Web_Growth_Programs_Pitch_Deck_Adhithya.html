@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Decagon Growth Marketing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 28pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eef3fc; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #123a91; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.5in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Decagon Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Decagon Growth Marketing Manager, Web &amp; Growth Programs</div>
+  <h1>Decagon's next account-specific program should run on its own customer proof, not a generic landing page. I already run that exact program, just not yet under the Decagon brand.</h1>
+  <div class="sub">Website ownership, SEO strategy and full-funnel ABM programs, built by someone who ran this discipline across sensing hardware, D2C and enterprise accounts.</div>
+  <div class="tags">
+    <div class="tag"><strong>35%</strong> organic search visibility lift from owned keyword strategy, Plug Power</div>
+    <div class="tag"><strong>3x ROAS</strong> full-funnel rebuild tying retargeting into one program, Pixis</div>
+    <div class="tag"><strong>30%</strong> win-rate lift from account-specific decks and case studies, Sensata</div>
+    <div class="tag"><strong>50%</strong> cost-per-lead cut running the WordPress/Pardot flow day-to-day</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate reporting at scale today</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-growth-ai.vercel.app/ref/decagon</div>
+  </div>
+  <div class="brand">DECAGON GROWTH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A website-and-growth seat like this does not fail on volume. It fails when <span class="accent">the website roadmap, SEO/AEO strategy and ABM programs run as three separate projects instead of one funnel.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What a growth seat at this stage runs into</h4>
+      <div class="line">Decagon already has the proof: real customers like Avis Budget, Cash App and Square, Chime, Oura Health and Hunter Douglas running production AI agents. The risk is that proof stays a generic case-studies page instead of becoming account-specific material sales can hand a target account.</div>
+      <div class="line">Organic and AI-driven search are converging fast enough that a site built for one and not the other starts losing ground the moment a competitor ships programmatic content at scale.</div>
+      <div class="line">The fix is one owner who treats the website, search and ABM programs as a single funnel: ship the page, rank it, then turn the same proof into the account-specific asset that closes the deal.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, at comparable scale</h4>
+      <div class="line">At <b>Plug Power</b>, I set the keyword strategy and SEO partnerships that raised organic search visibility 35%, while running the WordPress and Pardot lead flow day-to-day so the site kept pace.</div>
+      <div class="line">At <b>Pixis</b>, I rebuilt a client's channel mix into 3x ROAS by tying shopping-feed cleanup, retargeting and lookalike expansion into one program instead of isolated tactics.</div>
+      <div class="line">At <b>Sensata</b>, I built the account-specific decks and case studies that gave 50+ reps real material for strategic accounts, the exact instinct behind a custom landing page built from one account's own data.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Website execution, SEO/AEO strategy, and full-funnel ABM programs are describing one loop, not three jobs: ship the page, earn the ranking, then turn the same proof into account-specific material sales can actually use.</div>
+  </div>
+  <div class="brand">DECAGON GROWTH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Growth Marketing Manager opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own and execute SEO and AEO strategy: set the strategy for how Decagon shows up in traditional and AI-driven search... and do the hands-on work yourself."</div></div>
+      <div class="quote"><div class="q">"Build full-funnel growth programs: connect warm-up content, retargeting, and conversion into an actual funnel, not one-off channel tactics."</div></div>
+      <div class="quote"><div class="q">"Build out ABM programs: account-specific marketing assets, custom landing pages, tailored reports and content built from Decagon's own data."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>SEO strategy, owned and executed:</b> set the keyword strategy and SEO partnerships that raised organic search visibility 35% at Plug Power, and ran the traditional SEO site audits (backlinks, keywords, internal linking, content) behind a 30% data-accessibility gain at GenY Medium.</div></div>
+      <div class="proof"><div class="p"><b>Full-funnel programs, not channel tactics:</b> rebuilt a client's funnel into 3x ROAS at Pixis by tying shopping-feed cleanup, retargeting and lookalike expansion together, and executed full-funnel launch campaigns at Sensata that generated +35% qualified leads.</div></div>
+      <div class="proof"><div class="p"><b>Account-specific assets, built from real data:</b> created the account-specific decks and case studies for 50+ Sensata reps that lifted win rates 30%, drawing on the same competitive benchmarking across 10+ players that drove a 12% revenue lift.</div></div>
+      <div class="proof"><div class="p"><b>Day-to-day site ownership, no engineer needed per task:</b> ran the WordPress and Pardot lead flow at Plug Power day-to-day, cutting cost per lead 50% by fixing the handoff instead of working around it.</div></div>
+    </div>
+  </div>
+  <div class="brand">DECAGON GROWTH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The SEO and full-funnel proof, in depth</div>
+  <h2>35% more organic visibility, 3x ROAS from one rebuilt funnel: <span class="accent">one growth discipline, applied to search and to paid.</span></h2>
+  <div class="lede">Whether the lever was a keyword gap or a channel silo, the pattern held: find where the funnel was leaking or invisible, fix the system behind it instead of the symptom, then measure what moved.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">35%</div>
+      <div class="lbl">Organic Search Visibility Lift, Plug Power</div>
+      <div class="desc">Closed keyword-strategy gaps and built SEO partnerships, then ran the WordPress and Pardot lead flow day-to-day so the site kept shipping against the strategy.</div>
+    </div>
+    <div class="stat">
+      <div class="n">3x ROAS</div>
+      <div class="lbl">Full-Funnel Rebuild, Pixis</div>
+      <div class="desc">Tied shopping-feed cleanup, smart bidding, creative refresh and lookalike expansion into one program for a fashion brand instead of running them as separate levers.</div>
+    </div>
+    <div class="stat">
+      <div class="n">30%</div>
+      <div class="lbl">Win-Rate Lift from Account-Specific Assets, Sensata</div>
+      <div class="desc">Built decks and case studies tailored to 50+ reps' strategic accounts, drawing on competitive benchmarking across 10+ players to make each one specific, not generic.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The common thread: a growth program only compounds when the website, the search strategy and the account-specific content are built and measured together, not handed off between three owners.</div>
+  <div class="brand">DECAGON GROWTH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month owning Decagon's website and growth programs looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Audit the site, the search position and the backlog</div>
+      <div class="body">Run a full SEO/AEO audit (backlinks, keywords, internal linking, content, plus how Decagon's own pages read in AI-driven search results), and pull the current website roadmap backlog to see where publishing is actually bottlenecked.</div>
+      <div class="why"><strong>Why first:</strong> the same move that raised organic search visibility 35% at Plug Power: find the keyword and workflow gaps before touching a single page.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first account-specific ABM asset</div>
+      <div class="body">Build one custom landing page and tailored report using Decagon's own customer data (the Avis Budget, Chime, Oura or Hunter Douglas case studies) for one target-account segment, and connect it to retargeting so it is a funnel, not a one-off page.</div>
+      <div class="why"><strong>Why now:</strong> the same logic behind the Sensata decks that lifted win rates 30%, specific material beats a generic one-pager every time sales uses it.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Put the full-funnel program and its metrics in front of the team</div>
+      <div class="body">Report what the Week 1 audit and Week 2-3 asset actually moved (search position, pipeline influence, content velocity), and scope the next programmatic push so publishing speed stops depending on one person's bandwidth.</div>
+      <div class="why"><strong>Why this fast:</strong> the same discipline behind the 3x ROAS rebuild at Pixis, ship, measure, then scale what worked instead of refining a plan for a quarter.</div>
+    </div>
+  </div>
+  <div class="brand">DECAGON GROWTH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to make Decagon's own customer proof do more work, on the site, in search and in front of strategic accounts. I have already run that program, just under other brand names.</h2>
+  <div class="body">
+    <p>The SEO proof is direct: <strong>35% more organic search visibility</strong> at Plug Power, from a keyword strategy and SEO partnerships I set and owned myself, while running the site's lead flow day-to-day.</p>
+    <p>The full-funnel and ABM side is not borrowed from a different job either. I rebuilt a client funnel into <strong>3x ROAS</strong> at Pixis by tying paid, retargeting and creative into one program, and I built the account-specific decks and case studies that lifted Sensata's win rates <strong>30%</strong>. I'd like to run that same program on Decagon's own customer proof.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-growth-ai.vercel.app/ref/decagon</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">DECAGON GROWTH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
