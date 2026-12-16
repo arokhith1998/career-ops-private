@@ -1,0 +1,28 @@
+Subject: Payments autonomy: what the agent can do alone, and what it can't
+
+Hi {Hiring Manager, Persistent Agents Platform},
+
+Your posting spends more time on what the agent may not do alone than on what it can, inside a business that moves $40B a year. That governance line, not
+the model choice underneath it, is the side of the problem I already work in, on the pricing and roadmap side rather than the model side: building the
+rules and the paper trail that let a business trust a decision it didn't make itself. That's what pulled me to write in rather than wait on a form.
+
+At PriceKeel, the company I founded, I designed the guardrail engine and the audit trail that shows RevOps and Finance which discount decisions a system
+can clear alone and which ones still need a human, before I wrote a line of marketing copy about either.
+At Sensata I partnered with senior executives on multimillion-dollar customer quotes and AP26 revenue models, carrying the kind of sign-off risk your
+posting assigns to a human reviewing the agent's payments work, and raised distributor margins from 53% to 61% on data instead of instinct.
+I wrote the specs and ran the prioritization behind Sensata's 100+ feature backlog, working Agile with engineering across three regions, the same
+spec-writing your posting says the agent still has to learn from a person.
+I build forecasting and market-sizing models across multiple product groups at Applied Materials, partnering with Sales, Engineering and Accounts, and
+I run Claude-built AI agents there daily to automate repetitive analysis, so cross-functional work and working alongside an agent are both habits already.
+
+Here's the portfolio: https://adhi-product-ai.vercel.app/ref/instacart
+
+I'd value 15 minutes to hear how much of the governance layer, versus the model work itself, actually sits with this seat day to day.
+If that split lives with someone else on your team, a pointer their way would help just as much.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
