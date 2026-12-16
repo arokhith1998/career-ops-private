@@ -2,11 +2,16 @@ Subject: The human-validation line your posting spends more words on than the mo
 
 Hi {Recruiter, Business Banking AI Products},
 
-I don't normally reach out before applying, but your posting spends more space on "the role of human validation and oversight" than it spends on the model itself, and that is the exact discipline I have already built, not read about.
+I don't normally reach out before applying, but your posting spends more space on "the role of human validation and oversight" than it spends on the
+model itself, and that is the exact discipline I have already built, not read about.
 
-At PriceKeel, the company I founded, I designed the guardrail engine and audit trail behind an AI-assisted pricing decision layer: every recommendation ships with an explainable rationale and a record a Finance or Risk reviewer can check after the fact, the same decision trail your Business Banking products need before Risk and Compliance will sign off on them.
-At Sensata I owned a 100+ feature backlog in Agile with engineering across three regions, turning 30+ OEM and distributor interviews into requirements and acceptance criteria tight enough to raise CSAT 22% and cut time to market 20%.
-At Applied Materials I run AI agents built on Claude to automate analysis work daily, and the job is not done when the agent runs, it is done once I have checked the output against the real numbers and decided whether it is reliable enough to act on.
+At PriceKeel, the company I founded, I designed the guardrail engine and audit trail behind an AI-assisted pricing decision layer: every recommendation
+ships with an explainable rationale and a record a Finance or Risk reviewer can check after the fact, the same decision trail your Business Banking
+products need before Risk and Compliance will sign off on them.
+At Sensata I owned a 100+ feature backlog in Agile with engineering across three regions, turning 30+ OEM and distributor interviews into requirements
+and acceptance criteria tight enough to raise CSAT 22% and cut time to market 20%.
+At Applied Materials I run AI agents built on Claude to automate analysis work daily, and the job is not done when the agent runs, it is done once I
+have checked the output against the real numbers and decided whether it is reliable enough to act on.
 I also built an AI product, SwipeHire, from a blank page: wrote the PRD, scoped the MVP, and shipped it to 50+ early users on real usage data.
 
 Here's the portfolio: https://adhi-product.vercel.app/ref/us-bank

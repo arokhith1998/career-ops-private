@@ -2,16 +2,24 @@ Subject: What happens when the model's output disagrees with the data
 
 Hi {Hiring Manager, Business Banking AI Products},
 
-Your posting asks for someone who can investigate inconsistent AI outputs and challenge the technical assumptions under them, not just manage a backlog around the model. That is the part of this job I already do, on a smaller surface than Business Banking but the same judgment call.
+Your posting asks for someone who can investigate inconsistent AI outputs and challenge the technical assumptions under them, not just manage a backlog
+around the model. That is the part of this job I already do, on a smaller surface than Business Banking but the same judgment call.
 
-At PriceKeel, the company I founded, I designed the guardrail engine and audit trail behind an AI-assisted pricing decision layer: every recommendation carries an explainable rationale and a record a Finance or Risk reviewer can check after the fact, so when a recommendation looks wrong there is a trail to find out why instead of a black box to trust.
-At Applied Materials I run AI agents built on Claude daily to automate analysis work, and I do not close the loop until I have checked the output against the real numbers and decided whether it is dependable enough to act on, the same call your posting asks for on model behavior and output variability.
-At Sensata I translated 30+ OEM and distributor interviews into requirements and acceptance criteria for a 100+ feature backlog, running Agile with engineering across three regions, which raised CSAT 22% and cut time to market 20%, releases tight enough that engineering was not guessing at intent.
-I also built SwipeHire, an AI product, from a blank page: wrote the PRD, scoped the MVP, and shipped it to 50+ early users on real usage data, so I have sat on both sides of the product-and-model line.
+At PriceKeel, the company I founded, I designed the guardrail engine and audit trail behind an AI-assisted pricing decision layer: every recommendation
+carries an explainable rationale and a record a Finance or Risk reviewer can check after the fact, so when a recommendation looks wrong there is a trail
+to find out why instead of a black box to trust.
+At Applied Materials I run AI agents built on Claude daily to automate analysis work, and I do not close the loop until I have checked the output
+against the real numbers and decided whether it is dependable enough to act on, the same call your posting asks for on model behavior and output
+variability.
+At Sensata I translated 30+ OEM and distributor interviews into requirements and acceptance criteria for a 100+ feature backlog, running Agile with
+engineering across three regions, which raised CSAT 22% and cut time to market 20%, releases tight enough that engineering was not guessing at intent.
+I also built SwipeHire, an AI product, from a blank page: wrote the PRD, scoped the MVP, and shipped it to 50+ early users on real usage data, so I have
+sat on both sides of the product-and-model line.
 
 Here's the portfolio: https://adhi-product.vercel.app/ref/us-bank
 
-If this initiative is one you are staffing, I would value 15 minutes on where the model's judgment stops and a person's has to start in your pipeline. If it is someone else's req, a pointer would help just as much.
+If this initiative is one you are staffing, I would value 15 minutes on where the model's judgment stops and a person's has to start in your pipeline.
+If it is someone else's req, a pointer would help just as much.
 
 Thank you,
 
