@@ -1,0 +1,28 @@
+Subject: Where guests disappear between homepage and booking confirmation
+
+Hi {Recruiter, Guest Discovery & Search},
+
+Your posting draws the guest journey as one connected funnel, homepage impression through booking confirmation, instead of splitting search from checkout the way most "search PM" reqs do. That wider frame is the part that made me stop scrolling.
+
+I have spent the last few years finding exactly where a shopping funnel like that loses people, then proving the fix with a test instead of an opinion. A few places that shows up:
+
+- At Pixis, I used Amplitude and Tableau across a 30-campaign portfolio to find exactly where shoppers dropped off, then fixed it with a shopping-feed cleanup, smart bidding and a creative refresh, lifting ROAS 40% and hitting 3x in one month for a fashion brand.
+- At Plug Power, I ran 15+ A/B tests across Google, Microsoft, Meta and LinkedIn that cut CPA 25%, then layered in customer research that pushed conversion up another 20% and CPA down another 15%, two separate levers, tested separately, stacked.
+- I built SwipeHire, a two-sided AI matching marketplace, from zero: owned the discovery, matching and personalization logic end to end, ran 8+ A/B tests and 12+ user interviews across 50+ early users, and lifted activation 25%.
+- At Sensata I carry a 100+ feature product roadmap across a cross-functional engineering team in 3 regions, shipping releases 25% faster, the operating rhythm a discovery team needs to actually ship experiments on schedule instead of just planning them.
+
+Pickup-location search and a booking funnel are a different surface than a paid feed or a matching marketplace, but the discipline transfers directly: instrument the drop-off, test one change at a time, measure it honestly.
+
+I can walk through experiment-design specifics for whichever surface matters most once I know where this sits on your roadmap right now.
+
+Here's the portfolio: https://adhi-product.vercel.app/ref/turo
+
+Would you have 15 minutes this week to talk through where the guest funnel is losing the most bookings right now?
+Happy to be redirected if Discovery and Search sits with someone else on your team.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

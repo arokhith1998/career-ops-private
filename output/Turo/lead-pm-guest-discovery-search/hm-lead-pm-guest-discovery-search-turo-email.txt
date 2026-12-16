@@ -1,0 +1,28 @@
+Subject: Building the discovery layer, not just tuning one
+
+Hi {Director of Product, Guest Discovery & Search},
+
+Your posting pairs "AI strategy for shopping and discovery" with a personalization mandate across homepage and booking flow, which reads like whoever owns this is building the matching logic itself, not bolting a chat widget onto an existing search box. That is the exact problem I have built from zero, and it is why I am reaching out before applying.
+
+A few places that shows up directly:
+
+- I built SwipeHire, a two-sided AI matching marketplace, end to end: owned the discovery, matching and personalization logic, wrote the PRD, ran 8+ A/B tests and 12+ user interviews across 50+ early users, and lifted activation 25%.
+- At Applied Materials, I build Claude-based AI agents that automate market analysis that used to eat a week, the same compression between a signal and a shipped experiment that "AI strategy for discovery" needs once it leaves the slide.
+- At Sensata, I ran 30+ customer interviews with OEMs and distributors to surface friction points, driving changes that lifted CSAT 22%, while carrying a 100+ feature roadmap across a cross-functional team in 3 regions.
+- At Plug Power, I tested targeting and creative across Google, Microsoft, Meta and LinkedIn, cutting CPA 25%, then let customer research push conversion up another 20% on top of that.
+
+Personalization on a booking flow is a different surface than a job-matching funnel or a paid campaign, but the muscle is the same one: build the logic, instrument it, let real behavior tell you which version wins.
+
+I would like to hear where personalization across the guest funnel feels weakest today, before I guess at it from the outside.
+
+Here's the portfolio: https://adhi-product.vercel.app/ref/turo
+
+Would you have 15 minutes this week to talk through it?
+Happy to be redirected if Discovery and Search sits with someone else on your team.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
