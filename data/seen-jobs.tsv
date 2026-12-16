@@ -1,6 +1,6 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 linkedin.com/jobs/view/4493986440	Brex	Senior Product Manager, Expenses	https://www.linkedin.com/jobs/view/4493986440	dropped	DROP:duplicate-already-built (tracker row 3089, BUILT no_deck 2026-11-26)	2026-11-24	2026-12-16	8	
-linkedin.com/jobs/view/4493936713	Brex	Senior Lifecycle Marketing Manager, Customer	https://www.linkedin.com/jobs/view/4493936713	jd_extracted		2026-11-24	2026-12-16	6	
+linkedin.com/jobs/view/4493936713	Brex	Senior Lifecycle Marketing Manager, Customer	https://www.linkedin.com/jobs/view/4493936713	dropped	BUILT	2026-11-24	2026-12-16	7	
 linkedin.com/jobs/view/4485752869	Kastle	Senior Product Manager	https://www.linkedin.com/jobs/view/4485752869	dropped	DROP:below-3.0	2026-11-03	2026-12-16	5	
 linkedin.com/jobs/view/4501851743	OpenAI	GTM Pricing Lead	https://www.linkedin.com/jobs/view/4501851743	dropped	DROP:over-cap (10+ yrs pricing strategy experience required, cap 6)	2026-12-16	2026-12-16	4	
 instacart.careers/job?gh_jid=8487516	Instacart	Senior Product Manager - Persistent Agents, Platform	https://instacart.careers/job/?gh_jid=8487516	queued		2026-12-16	2026-12-16	7	
@@ -575,26 +575,26 @@ linkedin.com/jobs/view/4502631511	FRND	Chief of Staff	https://www.linkedin.com/j
 linkedin.com/jobs/view/4470620205	Decagon	Growth Marketing Manager, Web & Search	https://www.linkedin.com/jobs/view/4470620205	dropped	DROP:superseded-by-tracker-row-1321-rescored-4.1 (merge-tracker fuzzy-matched to the same company+title as the 2026-12-16 req; higher score kept, this older posting's queue slot replaced)	2026-09-23	2026-12-16	50	
 linkedin.com/jobs/view/4501878782	NVIDIA	Product Marketing Manager, Industrial and Computational Engineering	https://www.linkedin.com/jobs/view/4501878782	dropped	DROP:over-cap (8+ years of experience in product marketing required, cap 6)	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4502711634	Cisco	Product Marketing Manager, Edge AI & Workloads Modernization	https://www.linkedin.com/jobs/view/4502711634	dropped	DROP:over-cap (8+ years of experience required, cap 6)	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4377296725	Veeva Systems	Senior Product Manager - Patient CRM	https://www.linkedin.com/jobs/view/4377296725	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501892539	SupplyValid	Chief of Staff to the CEO	https://www.linkedin.com/jobs/view/4501892539	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4377296725	Veeva Systems	Senior Product Manager - Patient CRM	https://www.linkedin.com/jobs/view/4377296725	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501892539	SupplyValid	Chief of Staff to the CEO	https://www.linkedin.com/jobs/view/4501892539	dropped	DROP:below-comp-floor	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4372649369	Databricks	Staff Product Manager, Serverless Workspaces	https://www.linkedin.com/jobs/view/4372649369	dropped	DROP:over-cap (7+ years of PM experience required, cap 6)	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4494408901	Zuora	Sr Product Manager	https://www.linkedin.com/jobs/view/4494408901	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4494408901	Zuora	Sr Product Manager	https://www.linkedin.com/jobs/view/4494408901	queued		2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4499630997	Embedding VC	Product Manager	https://www.linkedin.com/jobs/view/4499630997	dropped	NO-BUILD:hidden-employer	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4502115318	Soch Street	Founder's Office - Finance	https://www.linkedin.com/jobs/view/4502115318	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501159010	Wizarding Media	Founder's Office Associate (Founder's Shadow)	https://www.linkedin.com/jobs/view/4501159010	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501484278	Foxsense Innovations	Chief of Staff	https://www.linkedin.com/jobs/view/4501484278	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501482581	Unicel Greens	Chief of Staff	https://www.linkedin.com/jobs/view/4501482581	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4502115318	Soch Street	Founder's Office - Finance	https://www.linkedin.com/jobs/view/4502115318	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501159010	Wizarding Media	Founder's Office Associate (Founder's Shadow)	https://www.linkedin.com/jobs/view/4501159010	dropped	DROP:below-comp-floor	2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501484278	Foxsense Innovations	Chief of Staff	https://www.linkedin.com/jobs/view/4501484278	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501482581	Unicel Greens	Chief of Staff	https://www.linkedin.com/jobs/view/4501482581	queued		2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4502707060	Uplers	Chief of Staff	https://www.linkedin.com/jobs/view/4502707060	dropped	DROP:over-cap (10-12 years of experience required, cap 8)	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4467899613	Perplexity	Product Marketing Manager	https://www.linkedin.com/jobs/view/4467899613	dropped	DROP:over-cap (8+ years of experience required, cap 6)	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4502725971	Monolithic Power Systems	Product Marketing Manager	https://www.linkedin.com/jobs/view/4502725971	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4502713398	MRL Consulting Group | Global Niche Technology Recruitment	Product Marketing Manager	https://www.linkedin.com/jobs/view/4502713398	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4502725971	Monolithic Power Systems	Product Marketing Manager	https://www.linkedin.com/jobs/view/4502725971	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4502713398	MRL Consulting Group | Global Niche Technology Recruitment	Product Marketing Manager	https://www.linkedin.com/jobs/view/4502713398	dropped	DROP:below-3.0	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4493692510	Snap Inc.	Lead, Product Marketing Manager - Measurement	https://www.linkedin.com/jobs/view/4493692510	dropped	DROP:over-cap (8+ years of experience required, cap 6)	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4500744987	Frankenmuth Insurance	Pricing & Analytics-Pricing and Analytics - Actuarial Analyst II	https://www.linkedin.com/jobs/view/4500744987	dropped	SKIP:no-sponsorship-opt-cpt-wall	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4500751627	CrowdStrike	Sr. Product Manager - TDP Sensor (Hybrid)	https://www.linkedin.com/jobs/view/4500751627	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4502734010	Outbuild	Senior Product Manager, Field Intelligence	https://www.linkedin.com/jobs/view/4502734010	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4500751627	CrowdStrike	Sr. Product Manager - TDP Sensor (Hybrid)	https://www.linkedin.com/jobs/view/4500751627	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4502734010	Outbuild	Senior Product Manager, Field Intelligence	https://www.linkedin.com/jobs/view/4502734010	queued		2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4501496074	Google	Product Manager, Customer Success Agentic Operations, Google Cloud Agentic Applications	https://www.linkedin.com/jobs/view/4501496074	dropped	DROP:over-cap (8 years of experience in product management required, cap 6)	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4502737222	Amazon	Senior Product Manager - Tech, Devices & Services New Initiatives	https://www.linkedin.com/jobs/view/4502737222	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4502697491	Series-A Hiring	Entrepreneur in Residence (Founder's Office)	https://www.linkedin.com/jobs/view/4502697491	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4502737222	Amazon	Senior Product Manager - Tech, Devices & Services New Initiatives	https://www.linkedin.com/jobs/view/4502737222	dropped	DROP:below-3.0	2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4502697491	Series-A Hiring	Entrepreneur in Residence (Founder's Office)	https://www.linkedin.com/jobs/view/4502697491	queued		2026-12-16	2026-12-16	4	
 zapply.jobs/l/d/workday-tysonfoods-tsn-r0499998	Tyson Foods	General Labor 1st Shift Forest, MS	https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0499998?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-16	2026-12-16	1	
 zapply.jobs/l/d/workday-uline-uline-careers-r269904	Uline	Ayudante de Almacén - Turno Matutino	https://zapply.jobs/l/d/workday-uline-uline-careers-R269904?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-16	2026-12-16	1	
 zapply.jobs/l/d/workday-uline-uline-careers-r269905	Uline	Forklift Operator	https://zapply.jobs/l/d/workday-uline-uline-careers-R269905?s=gh-new-grad-jobs-2027	dropped	DROP:no-target-role-match	2026-12-16	2026-12-16	1	
