@@ -1,36 +1,36 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
-linkedin.com/jobs/view/4493986440	Brex	Senior Product Manager, Expenses	https://www.linkedin.com/jobs/view/4493986440	jd_extracted		2026-11-24	2026-12-16	6	
+linkedin.com/jobs/view/4493986440	Brex	Senior Product Manager, Expenses	https://www.linkedin.com/jobs/view/4493986440	dropped	DROP:duplicate-already-built (tracker row 3089, BUILT no_deck 2026-11-26)	2026-11-24	2026-12-16	8	
 linkedin.com/jobs/view/4493936713	Brex	Senior Lifecycle Marketing Manager, Customer	https://www.linkedin.com/jobs/view/4493936713	jd_extracted		2026-11-24	2026-12-16	6	
-linkedin.com/jobs/view/4485752869	Kastle	Senior Product Manager	https://www.linkedin.com/jobs/view/4485752869	jd_extracted		2026-11-03	2026-12-16	4	
+linkedin.com/jobs/view/4485752869	Kastle	Senior Product Manager	https://www.linkedin.com/jobs/view/4485752869	dropped	DROP:below-3.0	2026-11-03	2026-12-16	5	
 linkedin.com/jobs/view/4501851743	OpenAI	GTM Pricing Lead	https://www.linkedin.com/jobs/view/4501851743	dropped	DROP:over-cap (10+ yrs pricing strategy experience required, cap 6)	2026-12-16	2026-12-16	4	
-instacart.careers/job?gh_jid=8487516	Instacart	Senior Product Manager - Persistent Agents, Platform	https://instacart.careers/job/?gh_jid=8487516	jd_extracted		2026-12-16	2026-12-16	3	
+instacart.careers/job?gh_jid=8487516	Instacart	Senior Product Manager - Persistent Agents, Platform	https://instacart.careers/job/?gh_jid=8487516	queued		2026-12-16	2026-12-16	4	
 instacart.careers/job?gh_jid=8487549	Instacart	Senior Product Manager - Persistent Agents, Platform	https://instacart.careers/job/?gh_jid=8487549	dropped	DROP:non-us-role (Canada-only hiring, out of scope for US F-1/OPT work authorization)	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4492678239	Robinhood	Staff Product Manager, AI	https://www.linkedin.com/jobs/view/4492678239	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4502781176	U.S. Bank	Sr. Digital Product Manager - AI Implementation	https://www.linkedin.com/jobs/view/4502781176	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4479440255	Air Apps	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4479440255	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4463662110	Brex	Senior Growth Marketing Manager, Paid Social	https://www.linkedin.com/jobs/view/4463662110	jd_extracted		2026-12-16	2026-12-16	3	
-jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9	LangChain	Product Marketing, Agent Runtime and Infrastructure	https://jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9	jd_extracted		2026-12-16	2026-12-16	3	
-zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-jr2022366	NVIDIA	Go-to-Market Product Manager	https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2022366?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-16	2026-12-16	3	
-zapply.jobs/l/d/apple-200699962	Apple	Product Manager - Auction	https://zapply.jobs/l/d/apple-200699962?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501119321	Meta	Product Manager	https://www.linkedin.com/jobs/view/4501119321	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4465794598	ERGO NEXT Insurance	Product Manager	https://www.linkedin.com/jobs/view/4465794598	jd_extracted		2026-12-16	2026-12-16	3	
-fivetran.com/careers/job?gh_jid=8235735003	Fivetran	Revenue Operations Manager	https://www.fivetran.com/careers/job?gh_jid=8235735003	jd_extracted		2026-12-16	2026-12-16	3	
-fivetran.com/careers/job?gh_jid=8235731003	Fivetran	Revenue Operations Manager	https://www.fivetran.com/careers/job?gh_jid=8235731003	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4492678239	Robinhood	Staff Product Manager, AI	https://www.linkedin.com/jobs/view/4492678239	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4502781176	U.S. Bank	Sr. Digital Product Manager - AI Implementation	https://www.linkedin.com/jobs/view/4502781176	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4479440255	Air Apps	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4479440255	dropped	DROP:below-3.0	2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4463662110	Brex	Senior Growth Marketing Manager, Paid Social	https://www.linkedin.com/jobs/view/4463662110	dropped	DROP:duplicate-already-built (tracker row 177, BUILT full_pack 2026-09-21)	2026-12-16	2026-12-16	5	
+jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9	LangChain	Product Marketing, Agent Runtime and Infrastructure	https://jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9	queued		2026-12-16	2026-12-16	4	
+zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-jr2022366	NVIDIA	Go-to-Market Product Manager	https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2022366?s=gh-new-grad-jobs-2027	queued		2026-12-16	2026-12-16	4	
+zapply.jobs/l/d/apple-200699962	Apple	Product Manager - Auction	https://zapply.jobs/l/d/apple-200699962?s=gh-new-grad-jobs-2027	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501119321	Meta	Product Manager	https://www.linkedin.com/jobs/view/4501119321	dropped	DROP:below-3.0	2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4465794598	ERGO NEXT Insurance	Product Manager	https://www.linkedin.com/jobs/view/4465794598	queued		2026-12-16	2026-12-16	4	
+fivetran.com/careers/job?gh_jid=8235735003	Fivetran	Revenue Operations Manager	https://www.fivetran.com/careers/job?gh_jid=8235735003	queued		2026-12-16	2026-12-16	4	
+fivetran.com/careers/job?gh_jid=8235731003	Fivetran	Revenue Operations Manager	https://www.fivetran.com/careers/job?gh_jid=8235731003	queued		2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4501469452	Anthropic	Product Manager, Claude Science	https://www.linkedin.com/jobs/view/4501469452	dropped	DROP:over-cap (8+ yrs PM/founder experience preferred, cap 6)	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4453516281	Rundoo	Product Manager	https://www.linkedin.com/jobs/view/4453516281	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4453516281	Rundoo	Product Manager	https://www.linkedin.com/jobs/view/4453516281	queued		2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4401573837	Early Warning	Technical Product Manager - Data & MLOps	https://www.linkedin.com/jobs/view/4401573837	dropped	SKIP:no-sponsorship-explicit-wall	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4485779680	Anthropic	Product Manager, Public Sector	https://www.linkedin.com/jobs/view/4485779680	dropped	SKIP:us-person-required-citizenship-wall	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4502679217	Franklin Fitch	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4502679217	dropped	DROP:over-cap (7+ yrs B2B SaaS PMM required, cap 6)	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4499961673	Closr	Product Marketing Manager	https://www.linkedin.com/jobs/view/4499961673	dropped	SKIP:no-new-visa-sponsorship	2026-12-16	2026-12-16	4	
-linkedin.com/jobs/view/4459465025	Intel	Intel Foundry Strategic Marketing	https://www.linkedin.com/jobs/view/4459465025	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501846711	Clera-HQ	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4501846711	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4501804351	JFrog	Omnichannel Marketing Manager	https://www.linkedin.com/jobs/view/4501804351	jd_extracted		2026-12-16	2026-12-16	3	
-linkedin.com/jobs/view/4502788148	Decagon	Growth Marketing Manager, Web & Growth Programs	https://www.linkedin.com/jobs/view/4502788148	jd_extracted		2026-12-16	2026-12-16	3	
+linkedin.com/jobs/view/4459465025	Intel	Intel Foundry Strategic Marketing	https://www.linkedin.com/jobs/view/4459465025	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501846711	Clera-HQ	Growth Marketing Manager	https://www.linkedin.com/jobs/view/4501846711	dropped	DROP:below-3.0	2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4501804351	JFrog	Omnichannel Marketing Manager	https://www.linkedin.com/jobs/view/4501804351	queued		2026-12-16	2026-12-16	4	
+linkedin.com/jobs/view/4502788148	Decagon	Growth Marketing Manager, Web & Growth Programs	https://www.linkedin.com/jobs/view/4502788148	queued		2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4501811230	Remote Hunter	Digital Marketing Manager	https://www.linkedin.com/jobs/view/4501811230	dropped	NO-BUILD:employer-hidden-cannot-gate	2026-12-16	2026-12-16	4	
 linkedin.com/jobs/view/4501846000	Haystack	Business Operations Analyst	https://www.linkedin.com/jobs/view/4501846000	dropped	NO-BUILD:employer-hidden-cannot-gate	2026-12-16	2026-12-16	4	
-zapply.jobs/l/d/google-82527136564290246	Google	Product Manager, Field Enablement, Google Cloud Agentic Applications	https://zapply.jobs/l/d/google-82527136564290246?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-16	2026-12-16	3	
-zapply.jobs/l/d/google-104658106608165574	Google	Product Manager, Customer Success Agentic Operations, Google Cloud Agentic Applications	https://zapply.jobs/l/d/google-104658106608165574?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-16	2026-12-16	3	
-zapply.jobs/l/d/google-120882500187628230	Google	Product Manager, Market Activation and Solutions, Google Cloud Agentic Applications	https://zapply.jobs/l/d/google-120882500187628230?s=gh-new-grad-jobs-2027	jd_extracted		2026-12-16	2026-12-16	3	
+zapply.jobs/l/d/google-82527136564290246	Google	Product Manager, Field Enablement, Google Cloud Agentic Applications	https://zapply.jobs/l/d/google-82527136564290246?s=gh-new-grad-jobs-2027	queued		2026-12-16	2026-12-16	4	
+zapply.jobs/l/d/google-104658106608165574	Google	Product Manager, Customer Success Agentic Operations, Google Cloud Agentic Applications	https://zapply.jobs/l/d/google-104658106608165574?s=gh-new-grad-jobs-2027	queued		2026-12-16	2026-12-16	4	
+zapply.jobs/l/d/google-120882500187628230	Google	Product Manager, Market Activation and Solutions, Google Cloud Agentic Applications	https://zapply.jobs/l/d/google-120882500187628230?s=gh-new-grad-jobs-2027	queued		2026-12-16	2026-12-16	4	
 metacareers.com/jobs/1209043004893414	Meta	Research Science Intern - Optimization and ML	https://www.metacareers.com/jobs/1209043004893414	dropped	DROP:intern-coop-phd	2026-12-16	2026-12-16	1	
 metacareers.com/jobs/2220426085498247	Meta	Research Scientist Intern - Physical Foundational Model - PhD	https://www.metacareers.com/jobs/2220426085498247	dropped	DROP:intern-coop-phd	2026-12-16	2026-12-16	1	
 apply.careers.microsoft.com/careers/job/1970393557138831	Microsoft	Research Intern - AI GPU Optimization for Inference	https://apply.careers.microsoft.com/careers/job/1970393557138831	dropped	DROP:intern-coop-phd	2026-12-16	2026-12-16	1	
@@ -571,6 +571,8 @@ linkedin.com/jobs/view/4502647885	Amazon	Senior Program Manager, RBS BQA	https:/
 linkedin.com/jobs/view/4502701618	Brookfield	Vice President, Legal Transformation	https://www.linkedin.com/jobs/view/4502701618	dropped	DROP:no-target-role-match	2026-12-16	2026-12-16	1	
 linkedin.com/jobs/view/4486044278	Golden Opportunities	PMO Leader - CRE - Chennai - GO/JC/4933/2026	https://www.linkedin.com/jobs/view/4486044278	dropped	DROP:no-target-role-match	2026-12-16	2026-12-16	1	
 michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	Michael Page (client)	CEO's Office (Fintech)	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489	queued		2026-12-12	2026-12-16	9	
+linkedin.com/jobs/view/4502631511	FRND	Chief of Staff	https://www.linkedin.com/jobs/view/4502631511	dropped	DROP:duplicate-already-applied (tracker row 2392, BUILT 2026-11-07, same company+title, 38-day repost)	2026-12-15	2026-12-16	4	
+linkedin.com/jobs/view/4470620205	Decagon	Growth Marketing Manager, Web & Search	https://www.linkedin.com/jobs/view/4470620205	dropped	DROP:superseded-by-tracker-row-1321-rescored-4.1 (merge-tracker fuzzy-matched to the same company+title as the 2026-12-16 req; higher score kept, this older posting's queue slot replaced)	2026-09-23	2026-12-16	50	
 linkedin.com/jobs/view/4458665857	PsiQuantum	Senior Quantum Chemistry Product Manager	https://www.linkedin.com/jobs/view/4458665857	dropped	DROP:expired-liveness	2026-10-11	2026-12-15	6	
 zapply.jobs/l/d/apple-200699578	Apple	Product Manager, Siri AI	https://zapply.jobs/l/d/apple-200699578?s=gh-new-grad-jobs-2027	dropped	DROP:expired-liveness	2026-12-15	2026-12-15	1	
 linkedin.com/jobs/view/4419214001	Palo Alto Networks	Senior IT Product Manager - FinOps AI	https://www.linkedin.com/jobs/view/4419214001	dropped	DROP:expired-liveness	2026-12-15	2026-12-15	1	
@@ -816,7 +818,6 @@ linkedin.com/jobs/view/4480147209	Andromeda	Revenue Operations Lead	https://www.
 jobs.apple.com/en-us/details/200689066/solutions-ai-product-manager	Apple	Solutions AI Product Manager	https://jobs.apple.com/en-us/details/200689066/solutions-ai-product-manager	queued		2026-10-16	2026-12-15	41	
 linkedin.com/jobs/view/4479890044	Cisco	Product Marketing Manager, Switching	https://www.linkedin.com/jobs/view/4479890044	queued		2026-10-16	2026-12-15	43	
 linkedin.com/jobs/view/4468908997	Carta	Performance Marketing Manager	https://www.linkedin.com/jobs/view/4468908997	queued		2026-09-23	2026-12-15	45	
-linkedin.com/jobs/view/4470620205	Decagon	Growth Marketing Manager, Web & Search	https://www.linkedin.com/jobs/view/4470620205	queued		2026-09-23	2026-12-15	49	
 linkedin.com/jobs/view/4479792081	Globeia	Chief of Staff	https://www.linkedin.com/jobs/view/4479792081	queued		2026-10-15	2026-12-15	45	
 linkedin.com/jobs/view/4478435054	Earthful.me	D2C Growth Head	https://www.linkedin.com/jobs/view/4478435054	queued	queued	2026-10-14	2026-12-15	44	
 linkedin.com/jobs/view/4478140106	RagaAI Inc	Founder's Office – Strategy, GTM & Corporate Development	https://www.linkedin.com/jobs/view/4478140106	queued	queued	2026-10-14	2026-12-15	44	
@@ -881,7 +882,6 @@ linkedin.com/jobs/view/4502644090	Recrew AI	Founder's Office	https://www.linkedi
 linkedin.com/jobs/view/4502272100	Cisco	Product Marketing Manager - Industrial Switching	https://www.linkedin.com/jobs/view/4502272100	dropped	DROP:over-cap	2026-12-15	2026-12-15	4	
 linkedin.com/jobs/view/4500340709	Jerry	Senior Associate, Business Operations (growth-stage startup)	https://www.linkedin.com/jobs/view/4500340709	built	BUILT	2026-12-15	2026-12-15	5	
 linkedin.com/jobs/view/4501441403	TAAS Partners	Chief of Staff	https://www.linkedin.com/jobs/view/4501441403	built	BUILT	2026-12-15	2026-12-15	5	
-linkedin.com/jobs/view/4502631511	FRND	Chief of Staff	https://www.linkedin.com/jobs/view/4502631511	jd_extracted		2026-12-15	2026-12-15	3	
 linkedin.com/jobs/view/4500355491	Applied Materials	Senior Product Manager, Applied Global Services	https://www.linkedin.com/jobs/view/4500355491	dropped	DROP:current-employer-duplicate-req	2026-12-15	2026-12-15	4	
 linkedin.com/jobs/view/4500700450	TalentHop	Analyst, Revenue Management	https://www.linkedin.com/jobs/view/4500700450	dropped	SKIP:NO-BUILD-hidden-employer	2026-12-15	2026-12-15	4	
 salesloft.com/company/careers?gh_jid=8477659	Salesloft	Content Marketing Manager	https://www.salesloft.com/company/careers?gh_jid=8477659	dropped	DROP:below-3.0	2026-12-15	2026-12-15	4	
