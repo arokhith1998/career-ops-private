@@ -1,32 +1,25 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	NVIDIA	Go-to-Market Product Manager	US, CA, Santa Clara	https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2022366?s=gh-new-grad-jobs-2027	1797397409	0.25			New Grad
-zapply-ng	zapply-ng	Apple	Product Manager - Auction	San Francisco Bay Area	https://zapply.jobs/l/d/apple-200699962?s=gh-new-grad-jobs-2027	1797383009	0.42			New Grad
-zapply-ng	zapply-ng	Google	Product Manager, Customer Success Agentic Operations, Google Cloud Agentic Applications	United States	https://zapply.jobs/l/d/google-104658106608165574?s=gh-new-grad-jobs-2027					New Grad
-zapply-ng	zapply-ng	Google	Product Manager, Field Enablement, Google Cloud Agentic Applications	United States	https://zapply.jobs/l/d/google-82527136564290246?s=gh-new-grad-jobs-2027					New Grad
-board:greenhouse	board:greenhouse	Fivetran	Revenue Operations Manager	Remote, California, United States, AMER	https://www.fivetran.com/careers/job?gh_jid=8235735003	2026-12-15	1.5			
-board:greenhouse	board:greenhouse	Fivetran	Revenue Operations Manager	Remote, Texas, United States, AMER	https://www.fivetran.com/careers/job?gh_jid=8235731003	2026-12-15	1.5			
-board:ashby	board:ashby	LangChain	Product Marketing, Agent Runtime and Infrastructure	San Francisco, CA	https://jobs.ashbyhq.com/langchain/13c1f3e8-2fb9-4b50-8785-82aaae799af9	2026-12-15	1.5			
-board:greenhouse	board:greenhouse	Instacart	Senior Product Manager - Persistent Agents, Platform	United States - Remote	https://instacart.careers/job/?gh_jid=8487516	2026-12-15	1.5			
-linkedin	linkedin	Foxsense Innovations	Chief of Staff	Coimbatore, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4501484278	2026-12-15	1.46			
-linkedin	linkedin	Unicel Greens	Chief of Staff	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4501482581	2026-12-15	1.46			
-linkedin	linkedin	SupplyValid	Chief of Staff to the CEO	Noida, Uttar Pradesh, India	https://www.linkedin.com/jobs/view/4501892539	2026-12-16	0.46			
-linkedin	linkedin	Uplers	Chief of Staff	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4502707060	2026-12-15	1.46			
-linkedin	linkedin	Series-A Hiring	Entrepreneur in Residence (Founder's Office)	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4502697491	2026-12-15	1.46			
-linkedin	linkedin	Soch Street	Founder's Office - Finance	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4502115318	2026-12-16	0.46			
-linkedin	linkedin	Wizarding Media	Founder's Office Associate (Founder's Shadow)	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4501159010	2026-12-16	0.46			
-linkedin	linkedin	Perplexity	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4467899613	2026-12-15	1.46			
-linkedin	linkedin	Cisco	Product Marketing Manager, Edge AI & Workloads Modernization	San Jose, CA	https://www.linkedin.com/jobs/view/4502711634	2026-12-15	1.46			
-linkedin	linkedin	NVIDIA	Product Marketing Manager, Industrial and Computational Engineering	Santa Clara, CA	https://www.linkedin.com/jobs/view/4501878782	2026-12-16	0.46			
-linkedin	linkedin	Monolithic Power Systems	Product Marketing Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4502725971	2026-12-15	1.46			
-linkedin	linkedin	MRL Consulting Group | Global Niche Technology Recruitment	Product Marketing Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4502713398	2026-12-15	1.46			
-linkedin	linkedin	Snap Inc.	Lead, Product Marketing Manager - Measurement	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4493692510	2026-12-15	1.46			
-linkedin	linkedin	Frankenmuth Insurance	Pricing & Analytics-Pricing and Analytics - Actuarial Analyst II	United States	https://www.linkedin.com/jobs/view/4500744987	2026-12-15	1.46			
-linkedin	linkedin	CrowdStrike	Sr. Product Manager - TDP Sensor (Hybrid)	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4500751627	2026-12-15	1.46			
-linkedin	linkedin	Databricks	Staff Product Manager, Serverless Workspaces	San Francisco, CA	https://www.linkedin.com/jobs/view/4372649369	2026-12-16	0.46			
-linkedin	linkedin	Zuora	Sr Product Manager	Foster City, CA	https://www.linkedin.com/jobs/view/4494408901	2026-12-16	0.46			
-linkedin	linkedin	Outbuild	Senior Product Manager, Field Intelligence	San Francisco, CA	https://www.linkedin.com/jobs/view/4502734010	2026-12-15	1.46			
-linkedin	linkedin	Google	Product Manager, Customer Success Agentic Operations, Google Cloud Agentic Applications	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4501496074	2026-12-15	1.46			
-linkedin	linkedin	Embedding VC	Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4499630997	2026-12-16	0.46			
-linkedin	linkedin	Veeva Systems	Senior Product Manager - Patient CRM	Pleasanton, CA	https://www.linkedin.com/jobs/view/4377296725	2026-12-15	1.46			
-linkedin	linkedin	Amazon	Senior Product Manager - Tech, Devices & Services New Initiatives	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4502737222	2026-12-15	1.46			
-websearch-agent	websearch-agent	Confidential (Michael Page, Fintech)	CEO's Office | Fintech | Bengaluru	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489					ceo_office
+zapply-ng	zapply-ng	HPE	AIOps Product Manager Graduate	Sunnyvale, California, United...	https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214043?s=gh-new-grad-jobs-2027	1797480665	0.08			New Grad
+zapply-ng	zapply-ng	Lyft	Product Manager, Rider App	San Francisco, CA	https://zapply.jobs/l/d/greenhouse-lyft-8982324002?s=gh-new-grad-jobs-2027	1797459065	0.33			New Grad
+zapply-ng	zapply-ng	Apple	Product Manager, Apple Store Online	Cupertino	https://zapply.jobs/l/d/apple-200700175?s=gh-new-grad-jobs-2027	1797437465	0.58			New Grad
+zapply-ng	zapply-ng	Apple	Product Manager - Auction	San Francisco Bay Area	https://zapply.jobs/l/d/apple-200699962?s=gh-new-grad-jobs-2027	1797401465	1.00			New Grad
+simplify	simplify	Hewlett Packard Enterprise	AIOps Product Manager Graduate	Sunnyvale, CA	https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043	1797379200	1.26			Product
+board:greenhouse	board:greenhouse	Airtable	Deal Desk Senior Manager	Remote - US	https://job-boards.greenhouse.io/airtable/jobs/8981359002	2026-12-16	1.3			
+linkedin	linkedin	AMAX	Marketing Manager	Fremont, CA	https://www.linkedin.com/jobs/view/4502308377	2026-12-16	1.26			
+linkedin	linkedin	A10 Networks, Inc	Senior Product Marketing Manager	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4485642492	2026-12-16	1.26			
+linkedin	linkedin	Anyscale	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4501624258	2026-12-16	1.26			
+linkedin	linkedin	Q-CTRL	Senior Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4503246566	2026-12-16	1.26			
+linkedin	linkedin	Rambus	Sr Mgr Product Marketing	San Jose, CA	https://www.linkedin.com/jobs/view/4493027798	2026-12-16	1.26			
+linkedin	linkedin	Google	Program Manager, Data Center Real Estate Market Intelligence	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4502125193	2026-12-16	1.26			
+linkedin	linkedin	Squint	Product Marketing Lead	San Francisco, CA	https://www.linkedin.com/jobs/view/4502320311	2026-12-17	0.26			
+linkedin	linkedin	Fortinet	Sr. Field Marketing Manager	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4503410097	2026-12-17	0.26			
+linkedin	linkedin	WorkWave	Senior Product-Led Growth Marketing Manager	United States	https://www.linkedin.com/jobs/view/4503219427	2026-12-16	1.26			
+linkedin	linkedin	ClickHouse	Senior Deal Desk Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4502329292	2026-12-17	0.26			
+linkedin	linkedin	TalentHop	Deal Desk Manager, Revenue Operations - Capital One Software (Remote)	United States	https://www.linkedin.com/jobs/view/4501626723	2026-12-17	0.26			
+linkedin	linkedin	Remote Hunter	RevOps Deal Desk Analyst	United States	https://www.linkedin.com/jobs/view/4502189020	2026-12-16	1.26			
+linkedin	linkedin	Airtable	Deal Desk Senior Manager	United States	https://www.linkedin.com/jobs/view/4502198193	2026-12-16	1.26			
+linkedin	linkedin	Intapp	Deal Desk Analyst	United States	https://www.linkedin.com/jobs/view/4502313380	2026-12-17	0.26			
+linkedin	linkedin	AT&T	Associate Director-Chief of Staff	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4501181852	2026-12-16	1.26			
+linkedin	linkedin	Ridhira Group - Building World's largest Wellness Communities	Founder’s Office – Business Operations & Strategy Executive	Hyderabad, Telangana, India	https://www.linkedin.com/jobs/view/4502323690	2026-12-17	0.26			
+linkedin	linkedin	Josh Talks	Founder's Office Associate	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4502125674	2026-12-16	1.26			
+websearch-agent	websearch-agent	Google	Product Strategy and Operations Lead, Market Intelligence	San Francisco, CA	https://jobs.anitab.org/companies/google-24698/jobs/84325043-product-strategy-and-operations-lead-market-intelligence			176000-257000 USD	us	
