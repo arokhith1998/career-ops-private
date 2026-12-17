@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anyscale Product Marketing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0e7490; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0e7490; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #cffafe 100%); }
+  .cover h1 { font-size: 21.5pt; max-width: 11.6in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0e7490; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 11pt; border-top: 1.5pt solid #0e7490; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0e7490; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #ecfeff; border-left: 3pt solid #0e7490; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #155e63; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0e7490; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #ecfeff; border-left: 4pt solid #0e7490; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #155e63; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0e7490; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #0e7490; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0e7490; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0e7490; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0e7490; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #cffafe 100%); }
+  .close h2 { font-size: 22pt; max-width: 11in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.8in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0e7490; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Anyscale Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Anyscale Product Marketing Manager</div>
+  <h1>Anyscale needs one category-creation story that lands with the engineer deciding on Ray and KubeRay, and the enterprise buyer signing the contract. I have already built that two-buyer story twice, with no playbook to inherit either time.</h1>
+  <div class="sub">A battlecard-and-benchmarking system built from zero, and a zero-to-one AI product GTM, on the same resume.</div>
+  <div class="tags">
+    <div class="tag"><strong>+30% win rate</strong> from a sales-enablement system built for 50+ reps at Sensata</div>
+    <div class="tag"><strong>10+-player benchmarking</strong> behind a 12% YoY price realignment</div>
+    <div class="tag"><strong>$2M+ first-year revenue</strong> from an end-to-end, two-buyer GTM launch</div>
+    <div class="tag"><strong>Zero-to-one AI product GTM</strong> built with no existing playbook</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating my own recurring analysis today</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/anyscale</div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The role is not "write positioning for an established category." It is building the category story and the two-buyer enablement system, with <span class="accent">no existing playbook to copy.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What that actually requires</h4>
+      <div class="line">A competitive and category narrative explaining why a multi-cloud AI platform built on Ray, KubeRay and SkyRL beats single-cloud lock-in, mapped before the first battlecard gets built.</div>
+      <div class="line">Website updates, eBooks and solution briefs that carry one story through a PLG motion (the engineer who adopts Ray) and an SLG motion (the buyer who signs the enterprise contract).</div>
+      <div class="line">Sales enablement and persona maps built once as a system Sales can reuse across technical and business buyers, not recreated per deal.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">At <b>Sensata</b>, built the sales-enablement system, battlecards, decks, case studies, for 50+ reps selling into a two-buyer journey, OEM engineers and distributor executives, moving win rates 30%.</div>
+      <div class="line">At <b>Sensata</b> again, built 10+-player competitive benchmarking that fed a 12% YoY price realignment, the same market-and-competitor read a category story runs on.</div>
+      <div class="line">Shipped <b>SwipeHire</b>, an AI product, zero-to-one, with no team and no playbook, the exact operating mode a founding-style PMM hire runs on at a fast-moving AI-native startup.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: every system I have built started with no existing playbook and no established category, and ended with a number Sales or Product leadership could point to.</div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">Own full-funnel metrics and sales enablement, and help define and lead a new category.</div></div>
+      <div class="quote"><div class="q">Sell to both technical and business buyers at medium and large enterprises.</div></div>
+      <div class="quote"><div class="q">Experience with AI or data infrastructure, PLG and SLG selling, or AI-native technology.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Sensata, the sales-enablement system:</b> battlecards, decks and case studies built from scratch for 50+ reps, moving win rates 30%.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, the two-buyer GTM:</b> one positioning story that won both OEM engineers and distributor executives, closing at $2M+ first-year revenue.</div></div>
+      <div class="proof"><div class="p"><b>SwipeHire and Applied Materials:</b> an AI product built zero-to-one (Python, OpenAI API, React), plus AI agents built on Claude automating my own reporting today.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, market intelligence:</b> 10+-player competitive benchmarking behind a 12% YoY price realignment, plus EMEA/US competitor tracking.</div></div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Map the category, build the two-buyer enablement, then <span class="accent">put a number on it.</span></h2>
+  <div class="lede">Same pattern across two companies and a solo AI product: map the competitive terrain, ship the enablement or positioning asset, then measure whether it moved a number Sales or Product leadership was accountable for.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">+30% Win Rate</div>
+      <div class="lbl">Sales-Enablement System for 50+ Reps</div>
+      <div class="desc">Battlecards, decks and case studies built from scratch for a two-buyer sale, OEM engineers and distributor executives, at Sensata.</div>
+    </div>
+    <div class="stat">
+      <div class="n">10+ Players</div>
+      <div class="lbl">Competitive Benchmarking Behind a Price Move</div>
+      <div class="desc">Fed a 12% YoY revenue and 8% market-share gain, the same market read a category pitch needs before it ships.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$2M+ Revenue</div>
+      <div class="lbl">End-to-End GTM, Zero to Launch</div>
+      <div class="desc">Positioning, pricing, channel and launch owned start to finish for a new, deeply technical product line.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these was a positioning doc that sat in a folder. Each one closed the loop from message to a number the business was accountable for.</div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month building Anyscale's category story and two-buyer enablement system looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the category and competitive landscape</div>
+      <div class="body">Build the first Ray/KubeRay/SkyRL-versus-single-cloud-lock-in competitor map and win/loss review, so the first battlecard is built on where Anyscale actually wins, not a guess.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the 10+-player benchmarking at Sensata, map before you message.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first two-buyer enablement system</div>
+      <div class="body">Build the first battlecard, solution brief and case-study set with Sales and Product, versioned once so it serves the PLG engineer and the SLG buyer from the same source.</div>
+      <div class="why"><strong>Why now:</strong> the same build that moved Sensata's win rate 30% instead of a deck no rep opened twice.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Stand up the recurring customer-insight loop</div>
+      <div class="body">Run the direct-contact discipline behind 30+ structured interviews at Sensata, now pointed at Anyscale's own Ray users and enterprise buyers, then automate the reporting step with the first AI agent so insight ships every cycle.</div>
+      <div class="why"><strong>Why this fast:</strong> the same habit that keeps my own reporting moving at Applied Materials today, not a plan for someday.</div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to build the category story and the two-buyer enablement system behind a multi-cloud AI platform. I have already built that system twice, with a number on each one.</h2>
+  <div class="body">
+    <p>The enablement half: <strong>+30% win rate</strong> from a battlecard, deck and case-study system built from scratch for 50+ reps at Sensata, selling into the same two-buyer journey, technical and business, Anyscale sells into today.</p>
+    <p>The category half: <strong>10+-player competitive benchmarking</strong> behind a 12% YoY price move, plus a zero-to-one AI product shipped with no team at all. At Applied Materials I now automate my own recurring market analysis with agents built on Claude, because rebuilding the same report every cycle is time that should go into the next battlecard.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/anyscale</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
