@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anthropic GTM Strategy &amp; Ops, Frontier - Market Intelligence Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f7f7f5; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f7f7f5; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #9c9690; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #9c9690; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #b45309; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #171412; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #171412; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #b45309; }
+  .lede { font-size: 12pt; color: #534e49; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f7f7f5 0%, #fde7c7 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #534e49; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #ddd6ce; color: #3a3530; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #b45309; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #b45309; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #171412; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #534e49; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #9c9690; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #b45309; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #171412; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .line { font-size: 9.3pt; color: #3a3530; line-height: 1.46; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e7e2da; }
+  .line b { color: #171412; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e7e2da; }
+  .proof .p { font-size: 9.3pt; color: #3a3530; line-height: 1.46; }
+  .proof .p b { color: #171412; font-weight: 700; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e7e2da; border-left: 4pt solid #b45309; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #b45309; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #171412; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #6b655e; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e7e2da; border-left: 4pt solid #b45309; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #b45309; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #171412; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #3a3530; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #6b655e; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #ddd6ce; }
+  .card .why strong { color: #b45309; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f7f7f5 0%, #fde7c7 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #3a3530; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #b45309; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #534e49; line-height: 1.6; }
+  .close .contact strong { color: #171412; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Anthropic Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Anthropic GTM Strategy &amp; Ops, Frontier - Market Intelligence</div>
+  <h1>The frontier model landscape resets every quarter. I have already built the standing system that tracks a market like that, not a one-time snapshot of it.</h1>
+  <div class="sub">A $627M-target competitive dashboard built from zero, and the benchmarking case behind an 8-point share gain.</div>
+  <div class="tags">
+    <div class="tag"><strong>10+ competitors benchmarked</strong> into a recommendation that moved pricing and share</div>
+    <div class="tag"><strong>$433M surfaced</strong> from an intelligence dashboard built from scratch</div>
+    <div class="tag"><strong>5-consultant team led</strong> on a TAM/SAM/SOM market-entry study</div>
+    <div class="tag"><strong>Cross-functional by design</strong>: Sales, Engineering and Accounts in one view</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating my own recurring research</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/anthropic</div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A market-intelligence function on a frontier roadmap is not a quarterly report. It is a <span class="accent">standing read that a GTM team can act on the same week</span> a competitor moves.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A tracking system built from first principles, since the frontier AI landscape has no off-the-shelf competitive template to pull from.</div>
+      <div class="line">Signal pulled from Sales, Product and field teams into one read, because a single team's view of a competitor move is always partial.</div>
+      <div class="line">A read that survives contact with GTM leadership, built to change a pricing, positioning or launch-timing call, not just describe the market.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Sensata</b>, I benchmarked 10+ competitors into a recommendation that moved pricing and go-to-market calls enough to drive +8% market share.</div>
+      <div class="line">At <b>Applied Materials</b>, I partner directly with Sales, Engineering and Accounts to turn scattered field signal into one market view leadership plans against.</div>
+      <div class="line">I built the FY2026 Bleeders and Leakers dashboard from scratch at Sensata, no existing tool answered the question, and ran it as a standing review, not a one-off report.</div>
+    </div>
+  </div>
+  <div class="bridge" style="margin-top: 14pt; background: #fdf3e2; border-left: 4pt solid #b45309; padding: 11pt 16pt;">
+    <div class="t" style="font-size: 10.5pt; color: #92400e; line-height: 1.46; font-weight: 600;">The through-line: every intelligence system I have built was designed to outlive the quarter it was built in, not to get filed away after one briefing.</div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, as the title reads it</div>
+  <h2>GTM Strategy &amp; Ops for a frontier team means the market read has to move as fast as the model releases.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the function has to own</h3>
+      <div class="line">A living view of where competing labs and products sit, refreshed on the cadence the market actually moves at, not a calendar one.</div>
+      <div class="line">A synthesis step that turns scattered competitive signal into a position GTM and leadership can act on without re-deriving it.</div>
+      <div class="line">A regular briefing cadence into the teams that plan pricing, positioning and launch timing off that read.</div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Sensata, competitive benchmarking:</b> 10+ key players tracked into a strategic recommendation that drove +8% market share and +12% YoY revenue.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, dashboard built from scratch:</b> designed the FY2026 pricing intelligence system end to end, surfacing $433M in margin gaps for leadership to prioritize.</div></div>
+      <div class="proof"><div class="p"><b>Applied Materials, cross-functional by design:</b> partners with Sales, Engineering and Accounts on every market-sizing model.</div></div>
+      <div class="proof"><div class="p"><b>Executive briefing cadence:</b> modeled site transition strategy and revenue scenarios directly with senior executives at Sensata.</div></div>
+    </div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Track the landscape, build the model, then <span class="accent">defend the read in the room that plans off it.</span></h2>
+  <div class="lede">The same three-step pattern, run twice at Sensata and once for Safran: track the competitive and market signal, build the analytical model that quantifies it, then brief the people who plan against it.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$433M Surfaced</div>
+      <div class="lbl">Intelligence System Built From Scratch</div>
+      <div class="desc">1,200 pricing opportunities ranked against a $627M target across 3 regions and 20 product lines, no existing tool to build from.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+8% Share</div>
+      <div class="lbl">Competitive Benchmarking Case</div>
+      <div class="desc">10+ competitors tracked into a strategic recommendation that also drove +12% YoY revenue.</div>
+    </div>
+    <div class="stat">
+      <div class="n">170 to SAM 28</div>
+      <div class="lbl">Market-Entry Study, Safran</div>
+      <div class="desc">Led a 5-consultant team through TAM/SAM/SOM analysis across 150+ facilities and 10+ competitors.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these were a report that sat in a folder. Each one closed the loop from raw market signal to a recommendation leadership acted on.</div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month inside Anthropic's Frontier Market Intelligence function looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the existing competitive signal</div>
+      <div class="body">Pull together what GTM, Product and field teams already know about where competing labs and products sit, and find where the view is already shared versus still assumed.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Sensata dashboard, size what is known before building what is missing.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Build the tracking model for one market question</div>
+      <div class="body">Pick the highest-ambiguity question, where a competitor's recent move actually changes a pricing or positioning call, and build the quantitative read with Sales and Product input.</div>
+      <div class="why"><strong>Why now:</strong> the same cross-functional build that produced the Bleeders and Leakers case, not a solo analysis.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Brief GTM leadership and set the cadence</div>
+      <div class="body">Apply the executive-briefing discipline from the Sensata and Safran work to Anthropic's GTM teams, with a documented refresh cadence so the next cycle builds on it instead of restarting.</div>
+      <div class="why"><strong>Why this fast:</strong> the same operating cadence (OKRs, weekly and quarterly reviews) I run today at Applied Materials.</div>
+    </div>
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to keep a fast-moving frontier market legible to GTM leadership. I have already built that kind of standing read, twice, and put a number on each one.</h2>
+  <div class="body">
+    <p>The intelligence half: a <strong>$627M-target dashboard built from scratch</strong>, surfacing $433M in margin gaps, and a <strong>10+ competitor benchmarking case</strong> that drove +8% market share at Sensata.</p>
+    <p>The cross-functional half: partnering with Sales, Engineering and Accounts on every model at Applied Materials today, and leading a 5-consultant team through a market-entry study presented directly to Safran's leadership.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/anthropic</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">MARKET INTELLIGENCE PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

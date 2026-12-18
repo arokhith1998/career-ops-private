@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Applied Materials NSO Product Marketing Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .cover h1 { font-size: 23pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eff6ff; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #1e40af; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eff6ff; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #1e40af; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 21pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Applied Materials Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Applied Materials NSO Product Marketing</div>
+  <h1>This req asks for one person to carry a product from launch recommendation through end of life: positioning it, pricing it, supporting the field selling it, and partnering with Engineering and Manufacturing the whole way. I already run that loop.</h1>
+  <div class="sub">A go-to-market launch, a field-enablement build, and a cross-functional product backlog, on the same calendar as everything else.</div>
+  <div class="tags">
+    <div class="tag"><strong>$2M+ first-year revenue</strong> from a new sensing-product launch at Sensata</div>
+    <div class="tag"><strong>50+ reps enabled</strong> on OEM and distributor accounts, +30% win rates</div>
+    <div class="tag"><strong>+12% YoY revenue, +8% market share</strong> from a launch-timed price realignment</div>
+    <div class="tag"><strong>100+ feature backlog</strong> aligned with Engineering across 3 regions, -20% time-to-market</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring market and competitive analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product.vercel.app/ref/applied-materials</div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The req reads as one title. It is really <span class="accent">a product's whole life, compressed into one role.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What the role actually requires</h4>
+      <div class="line">Business and marketing plans that assess market penetration and product positioning well enough to recommend where to invest in a new product, not just describe the market.</div>
+      <div class="line">Competitive analysis that supports pricing strategy and product launches, then field and customer-account support once the product is live.</div>
+      <div class="line">Partnering with Engineering, Manufacturing and Sales through development, and managing the product through end of life when its run is done.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">At <b>Sensata</b>, I ran go-to-market end to end, positioning, channel and launch, for a new sensing-product line, closing $2M+ in first-year revenue against incumbent suppliers.</div>
+      <div class="line">I built field-facing sales enablement for 50+ reps calling on OEM and distributor accounts, and ran competitive analysis across EMEA and the US that fed new-product investment calls.</div>
+      <div class="line">I aligned <b>Engineering</b> on a 100+ feature backlog across 3 regions, and today I size new-product investment decisions with Sales, Engineering and Accounts at Applied Materials.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: every launch I have run stayed owned by me from the positioning call through the people in the field selling it, not handed off at the ribbon-cutting.</div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Develops business and marketing plans, assesses market penetration and product positioning, and recommends new product investments."</div></div>
+      <div class="quote"><div class="q">"Conducts competitive analysis; supports pricing strategy and product launches."</div></div>
+      <div class="quote"><div class="q">"Works with Engineering, Manufacturing and Sales on product development; supports field and customer accounts."</div></div>
+      <div class="quote"><div class="q">"Manages products through end of life."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Sensata, product launch:</b> go-to-market end to end for a new sensing-product line, $2M+ first-year revenue, taking share from incumbent suppliers.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, pricing and competitive analysis:</b> launch-timed price realignment built on benchmarking across 10+ key players, +12% YoY revenue and +8% market share.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, field and account support:</b> sales enablement for 50+ reps calling on OEM and distributor accounts, +30% win rates.</div></div>
+      <div class="proof"><div class="p"><b>Sensata and current role, cross-functional build:</b> 100+ feature backlog aligned with Engineering across 3 regions; today size investment decisions with Sales, Engineering and Accounts.</div></div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Launch the product, price it to hold share, then keep the field <span class="accent">selling it, in that order.</span></h2>
+  <div class="lede">Same pattern across every stop: position and launch, realign price against the competitive field, then build the enablement and roadmap work that keeps a product alive through its run.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$2M+</div>
+      <div class="lbl">First-Year Revenue From a New Launch</div>
+      <div class="desc">Ran go-to-market end to end for a new sensing-product line at Sensata, positioning, channel and launch, taking share from incumbent suppliers.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+12% / +8%</div>
+      <div class="lbl">YoY Revenue and Market Share</div>
+      <div class="desc">From a launch-timed price realignment built on competitive benchmarking across 10+ key players, closed out with executive-level customer quotes.</div>
+    </div>
+    <div class="stat">
+      <div class="n">50+ Reps</div>
+      <div class="lbl">Field Enablement, +30% Win Rates</div>
+      <div class="desc">Sales enablement (decks, case studies) built for reps calling on OEM and distributor accounts, the field and customer-account support this req names directly.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these were a market view handed down from someone else. Each one started with me running the launch, then staying with it.</div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month owning this mandate looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the current product and field picture</div>
+      <div class="body">Pull the existing positioning, pricing and competitive benchmarks for the assigned product lines, and talk to the field and customer accounts closest to each one to find where support is thin.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Sensata launch, know the field and the account before recommending a positioning or pricing change.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Run one new-product investment recommendation end to end</div>
+      <div class="body">Pick the highest-stakes line, rebuild the competitive view against real players, and turn it into a specific pricing or launch recommendation with Engineering, Manufacturing and Sales.</div>
+      <div class="why"><strong>Why now:</strong> the same build that moved Sensata's price realignment to +12% YoY revenue and +8% market share.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Stand up the recurring reporting loop</div>
+      <div class="body">Automate the repetitive side of that market and competitive analysis with the first AI agent, built on Claude, so the field and account view refreshes every cycle instead of once.</div>
+      <div class="why"><strong>Why this fast:</strong> the same habit that keeps my own market and competitive reporting moving today.</div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>This req covers a product's whole life in one title: launch it, price it, keep the field selling it, and carry it through end of life. I have already put a number on each stage.</h2>
+  <div class="body">
+    <p>The launch half: <strong>$2M+ in first-year revenue</strong> from a new sensing-product line at Sensata, taking share from incumbent suppliers. The pricing half: <strong>+12% YoY revenue and +8% market share</strong> from a launch-timed price realignment built on benchmarking across 10+ key players.</p>
+    <p>The field half: <strong>50+ reps enabled</strong> on OEM and distributor accounts, lifting win rates 30%, plus a <strong>100+ feature backlog</strong> aligned with Engineering across 3 regions. AI agents built on Claude now automate the recurring analysis behind all of it.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product.vercel.app/ref/applied-materials</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
