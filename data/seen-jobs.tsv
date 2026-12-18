@@ -1,6 +1,6 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 linkedin.com/jobs/view/4469992964	Avathon	Corporate Strategist, Go-to-Market Strategy	https://www.linkedin.com/jobs/view/4469992964	dropped	DROP:duplicate-of-tracker-1277-already-queued	2026-09-22	2026-12-18	58	
-samsara.com/company/careers/roles/8439071?gh_jid=8439071	Samsara	Applied Product Manager, AI Agents	https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071&utm_source=zapply	queued		2026-12-18	2026-12-18	7	
+samsara.com/company/careers/roles/8439071?gh_jid=8439071	Samsara	Applied Product Manager, AI Agents	https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071&utm_source=zapply	built	BUILT	2026-12-18	2026-12-18	8	
 linkedin.com/jobs/view/4502409596	Almond Partners (Buy-Side Executive Search)	Strategy Associate, Founder's Office | AI Stealth Startup	https://www.linkedin.com/jobs/view/4502409596	dropped	NO-BUILD-hidden-employer	2026-12-18	2026-12-18	4	
 linkedin.com/jobs/view/4501661622	TalentHop	Deal Desk Manager, Revenue Operations - Capital One Software (Remote)	https://www.linkedin.com/jobs/view/4501661622	dropped	DROP:duplicate-of-tracker-3804-already-built	2026-12-18	2026-12-18	4	
 linkedin.com/jobs/view/4503702421	Weekday AI (YC W21)	Chief of Staff	https://www.linkedin.com/jobs/view/4503702421	jd_extracted		2026-12-18	2026-12-18	3	
@@ -989,7 +989,7 @@ linkedin.com/jobs/view/4501668425	SkillDzire	Business Operations Analyst	https:/
 linkedin.com/jobs/view/4502434912	Times Travel	Executive PA to the CEO	https://www.linkedin.com/jobs/view/4502434912	dropped	DROP:no-target-role-match	2026-12-18	2026-12-18	1	
 linkedin.com/jobs/view/4434192375	Affirm	Senior Product Manager, Credit & Pricing	https://www.linkedin.com/jobs/view/4434192375	dropped	DUP:same-night-duplicate-posting	2026-11-27	2026-12-18	7	
 linkedin.com/jobs/view/4478810615	Nextpower	Senior Technical Product Manager – Solar Plant IOT Systems	https://www.linkedin.com/jobs/view/4478810615	dropped	DROP:below-3.0	2026-12-18	2026-12-18	4	
-linkedin.com/jobs/view/4502459743	TikTok	Product Operations Lead, Creative AI - Global Monetization Product and Technology	https://www.linkedin.com/jobs/view/4502459743	queued		2026-12-18	2026-12-18	4	
+linkedin.com/jobs/view/4502459743	TikTok	Product Operations Lead, Creative AI - Global Monetization Product and Technology	https://www.linkedin.com/jobs/view/4502459743	built	BUILT	2026-12-18	2026-12-18	5	
 hpe.wd5.myworkdayjobs.com/acjobsite/job/sunnyvale-california-united-states-of-america/aiops-product-manager-graduate_1214043-2	HPE	AIOps Product Manager Graduate	https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2?utm_source=zapply	jd_extracted		2026-12-18	2026-12-18	3	
 linkedin.com/jobs/view/4486812074	Cohesity	Senior Product Manager, Distributed Storage Filesystem	https://www.linkedin.com/jobs/view/4486812074	dropped	DROP:below-3.0	2026-12-18	2026-12-18	4	
 linkedin.com/jobs/view/4442208270	Nextpower	Product Marketing Manager, Power Conversion	https://www.linkedin.com/jobs/view/4442208270	dropped	DROP:over-cap-8y-vs-6	2026-12-18	2026-12-18	5	
