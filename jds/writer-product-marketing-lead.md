@@ -1,90 +1,65 @@
-# Writer (WRITER) - Product marketing lead
+# Product marketing lead - WRITER
 
-**Company:** Writer (WRITER)
-**Title:** Product marketing lead
-**URL:** https://jobs.ashbyhq.com/writer/4736bca1-f862-4091-8d4a-d7f80a307253 (also shortlisted via LinkedIn mirror https://www.linkedin.com/jobs/view/4471676363 - same posting, both shortlist rows resolve here)
-**Req/Posting ID:** Ashby id 4736bca1-f862-4091-8d4a-d7f80a307253
-**Posted Date:** 2026-09-24T18:08:55.345+00:00
-**Location(s):** San Francisco, CA
-**Comp Band Stated:** $170K – $240K • Offers Equity • Multiple Ranges
-**Source:** Ashby posting-api job-board (api.ashbyhq.com/posting-api/job-board/writer?includeCompensation=true), matched by id; direct page confirmed live via WebFetch (title renders, no closed message) but is client-rendered so full text came from the API JSON.
-**Track:** us | **Visa gate:** required
+**URL:** https://jobs.ashbyhq.com/WRITER/9d175c27-ff49-45e4-98f6-832bbb3fe8fb
+**Req ID:** not shown (Ashby internal id 9d175c27-ff49-45e4-98f6-832bbb3fe8fb)
+**Posted date:** 2026-11-03
+**Location(s):** San Francisco, CA (primary); secondary location New York City, NY. Workplace type: Hybrid. isRemote flag: true per API, but hybrid workplaceType stated.
+**Comp band:** SF & NYC tier: Base Compensation $180K - $240K, offers equity. Other US Locations tier: Base Compensation $170K - $200K, offers equity. Combined summary: $170K - $240K.
+**Legal entity:** Not stated beyond "WRITER" (WRITER.com)
 
-## Work authorization / sponsorship / citizenship / clearance / degree / grad-year sentences (verbatim)
-None found. Note: EEO clause present (race, color, religion, ... citizenship, or any other basis protected by law) - this is a standard non-discrimination clause, not a sponsorship/authorization statement.
+## Work authorization / sponsorship / citizenship / clearance / degree / grad-year text (verbatim)
 
-**seen_company (shortlist):** yes-check-tracker-row-first - Writer already has a tracker row for a different role; check data/applications.md first.
-**pack_incomplete (shortlist):** yes-audit-and-finish-do-not-regenerate - an existing output pack for this role is incomplete; audit/finish, do not regenerate (downstream work).
-**Note:** a different, unrelated Writer req already has a JD on disk at jds/writer-senior-paid-marketing-manager.md (Senior Paid Marketing Manager, Ashby id 44a78f04-...) - do not confuse the two.
+No sentence addresses work authorization, sponsorship, clearance, required degree field, or graduation year.
 
-## Full JD Text
+Citizenship appears only in the EEO boilerplate, as a protected category, not a requirement:
+"We don't make hiring or employment decisions based on race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other basis protected by applicable local, state or federal law."
 
-🚀 About WRITER
+Note on experience requirement (not a visa/degree item but relevant to Agent 3/eval context): "8+ years of product marketing experience in a B2B SaaS environment" is stated under "What you need."
 
-WRITER is where the world's leading enterprises orchestrate AI-powered work. Our vision is to expand human capacity through superintelligence. And we're proving it's possible – through powerful, trustworthy AI that unites IT and business teams together to unlock enterprise-wide transformation. With WRITER's end-to-end platform, hundreds of companies like Mars, Marriott, Uber, and Vanguard are building and deploying AI agents that are grounded in their company's data and fueled by WRITER's enterprise-grade LLMs. Valued at $1.9B and backed by industry-leading investors including Premji Invest, Radical Ventures, and ICONIQ Growth, WRITER is rapidly cementing its position as the leader in enterprise generative AI.
+## Full JD text
 
- Founded in 2020 with office hubs in San Francisco, New York City, Seattle, Austin, Chicago, and London, our team thinks big and moves fast, and we're looking for smart, hardworking builders and scalers to join us on our journey to create a better future of work with AI.
+About WRITER
 
-📐 About the role
+WRITER is the AI platform built for the world's most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance.
 
-Writer is the enterprise AI platform for agentic work, purpose-built for the Fortune 500 — and our platform is expanding fast. As a product marketing lead, you'll own the go-to-market strategy for new products and features in our Core app, helping prospects understand how WRITER empowers marketing and sales teams to transform their work, and driving new feature adoption among current customers. You'll sit at the intersection of product, sales, and marketing — translating complex platform capabilities into crisp messaging that resonates with enterprise buyers.
+Fortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com.
 
-🦸🏻‍♀️ What you’ll do
+About the role
 
-- Own end-to-end product marketing for WRITER Agent and other key features of our core app, including positioning, messaging, launch strategy, and competitive differentiation – translating new agentic capabilities into clear enterprise value
+Writer is the enterprise AI platform for agentic work, purpose-built for the Fortune 500, and our platform is expanding fast. As a product marketing lead, you'll own the go-to-market strategy for new products and features, helping prospects understand how WRITER empowers marketing and sales teams to transform their work, and driving new feature adoption among current customers. You'll sit at the intersection of product, sales, and marketing, translating complex platform capabilities into crisp messaging that resonates with enterprise buyers.
 
+What you'll do
+
+- Own end-to-end product marketing for a suite of our core products, including positioning, messaging, launch strategy, and competitive differentiation, translating new agentic capabilities into clear enterprise value
 - Partner with product, demand generation, content, comms, and customer marketing teams to drive go-to-market for product and feature launches
-
-- Translate product investments into sales-ready narratives, partner with sales enablement to educate the field, and develop assets — pitch materials, one-pagers, objection-handling guides — that equip the field to sell our latest innovations
-
+- Translate product investments into sales-ready narratives, partner with sales enablement to educate the field, and develop assets (pitch materials, one-pagers, objection-handling guides) that equip the field to sell our latest innovations
 - Drive product and feature adoption through regular user communications and programs
-
 - Conduct ongoing competitive intelligence and market research to sharpen differentiation against both point solutions and broader AI platforms
-
 - Collaborate with cross-functional marketing partners to ensure consistent product messaging across the buyer journey
 
-⭐️ What you need
+What you need
 
-- 6+ years of product marketing experience, or 3+ years of product marketing experience paired with 5+ years in a related field (e.g. sales enablement, customer success, customer education, or product management), in a B2B SaaS environment
-
+- 8+ years of product marketing experience in a B2B SaaS environment
 - AI native mindset with proven experience using agentic AI to automate GTM workflows
-
 - Proven track record of bringing complex products to market with clear, compelling positioning for both technical and business audiences
-
-- Strong sales enablement instincts — you know how to build narratives and assets that actually get used in the field
-
+- Strong sales enablement instincts, you know how to build narratives and assets that actually get used in the field
 - Experience working cross-functionally with Product, Sales, and Customer Success in a fast-moving environment
-
 - Excellent written communication
+- Experience with the enterprise AI or agentic AI landscape is a strong plus
 
-- Experience or familiarity with the enterprise AI or agentic AI landscape is a strong plus
-
-🍩 Benefits & perks (US Full-time employees)
+Benefits & perks (US Full-time employees)
 
 - Generous PTO, plus company holidays
-
 - Medical, dental, and vision coverage for you and your family
-
 - Paid parental leave for all parents (16 weeks)
-
 - Fertility and family planning support
-
 - Early-detection cancer testing through Galleri
-
 - Flexible spending account and dependent FSA options
-
 - Health savings account for eligible plans with company contribution
-
-- Annual work-life stipends for:
-
-- Wellness stipend for gym, massage/chiropractor, personal training, etc.
-
-- Learning and development stipend
-
+- Annual work-life stipends for: wellness stipend for gym, massage/chiropractor, personal training, etc.; learning and development stipend
 - Company-wide off-sites and team off-sites
-
 - Competitive compensation, company stock options and 401k
 
 WRITER is an equal-opportunity employer and is committed to diversity. We don't make hiring or employment decisions based on race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other basis protected by applicable local, state or federal law. Under the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
 
-By submitting your application on the application page,  you acknowledge and agree to WRITER's Global Candidate Privacy Notice.
+By submitting your application on the application page, you acknowledge and agree to WRITER's Global Candidate Privacy Notice.

@@ -1,0 +1,77 @@
+# Deal Manager, Commercialization & Pricing - Grafana Labs
+
+**Company:** Grafana Labs
+**Title:** Deal Manager, Commercialization & Pricing | United States | Remote
+**URL:** https://www.linkedin.com/jobs/view/4504116643
+**Req ID:** Not stated. LinkedIn job ID 4504116643. (Disambiguation note: a different Grafana Labs posting already exists at `jds/grafana-labs-senior-product-marketing-manager.md`, LinkedIn job ID 4483190529, a different title/req.)
+**Posted:** "13 hours ago" at fetch time. Fetched 2026-12-19.
+**Location(s):** United States (Remote)
+**Comp band (stated):** OTE (On-Target Earnings) compensation range for the United States: USD 144,629 - USD 173,553. "Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process." All roles include RSUs. "Compensation ranges are country specific."
+**Track:** us | **Visa gate:** required
+**seen_company note:** Shortlist row carries `seen_company: yes-check-tracker-row-first` - flag for the orchestrator/Agent 3 to check the tracker before building anything.
+**Status at fetch:** Live, full description present. First fetch attempt redirected to LinkedIn's generic sign-in home (bot-challenge); succeeded on retry.
+**Source:** LinkedIn jobs-guest posting API, extracted via browser-extract.mjs.
+
+## Work authorization / sponsorship / citizenship / clearance / degree / grad-year (verbatim)
+No sentence anywhere in the posting addresses work authorization, visa sponsorship, citizenship, security clearance, required degree field, or graduation year. "None found."
+
+## Full JD text (verbatim, as extracted)
+
+Deal Manager, Commercialization & Pricing | United States | Remote
+Grafana Labs
+United States
+
+Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X.
+
+We're scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.
+
+You may not meet every requirement, and that's okay. If this role excites you, we'd love you to raise your hand for what could be a truly career-defining opportunity.
+
+Deal Manager, Commercialization & Pricing
+Grafana's Commercialization & Pricing team is looking for a Deal Manager. The Deal Manager will support the Go-to-Market (GTM) & Finance teams on value & pricing positioning, deal structuring, deal negotiations, deal execution (e.g. quote creation, custom terms, deal bookings), pricing policy development & governance, and deal pricing analytics. This role is also expected to take on strategic projects to help the Commercialization & Pricing team scale to drive business impact for Grafana Labs.
+
+The Deal Manager will be an individual contributor (IC) role and will report directly to the head of the Commercialization & Pricing function. The Commercialization & Pricing function at Grafana Labs includes Pricing Strategy, Competitive Strategy, and Deal Strategy and its charter is to drive sustainable, long term revenue growth for Grafana Labs.
+
+What You'll Be Doing
+- Drive customer facing pricing discussions including creating & presenting customer facing pricing collateral
+- Recommend deal pricing frameworks and discount strategy
+- Develop best practices & governance for deal structuring, discounting, and special terms in partnership with Finance, Legal, and GTM teams
+- Drive system & process improvements for end to end deal execution (e.g. CPQ system improvements, deal bookings policy)
+- Support end to end deal execution including quote approval process, non-standard deal requirements & commercial terms, and deal review cycle in partnership with Finance, Legal, and Product & Engineering teams
+
+What Makes You a Great Fit
+- 5+ years of experience in deal strategy, deal desk, or pricing in enterprise B2B SaaS
+- Strong knowledge of deal structuring and negotiation, bookings policies and revenue recognition for subscription models for both cloud and on-prem scenarios
+- Strong analytical skills and experience with profitability analysis and pricing strategy
+- Excellent verbal and written communication skills
+- Familiarity with working with Sales, Finance, and Legal teams in a deal desk or commercial-selling function
+- Capable of explaining concepts clearly and credibly across all levels of the organization
+- Ability to build relationships and work collaboratively to drive results
+
+Compensation & Rewards
+In the United States, the OTE (On-Target Earnings) compensation range for this role is USD 144,629 - USD 173,553. Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process. All of our roles include Restricted Stock Units (RSUs), giving every team member ownership in Grafana Labs' success. We believe in shared outcomes - RSUs help us stay aligned and invested as we scale globally.
+
+Compensation ranges are country specific. If you are applying for this role from a different location than listed above, your recruiter will discuss your specific market's defined pay range & benefits at the beginning of the process.
+
+Why You'll Thrive At Grafana Labs
+- 100% Remote, Global Culture - As a remote-only company, we bring together talent from around the world, united by a culture of collaboration and shared purpose.
+- Scaling Organization - Tackle meaningful work in a high-growth, ever-evolving environment.
+- Transparent Communication - Expect open decision-making and regular company-wide updates.
+- Innovation-Driven - Autonomy and support to ship great work and try new things.
+- Open Source Roots - Built on community-driven values that shape how we work.
+- Empowered Teams - High trust, low ego culture that values outcomes over optics.
+- Career Growth Pathways - Defined opportunities to grow and develop your career.
+- Approachable Leadership - Transparent execs who are involved, visible, and human.
+- Passionate People - Join a team of smart, supportive folks who care deeply about what they do.
+- In-Person onboarding - We want you to thrive from day 1 with your fellow new 'Grafanistas' to learn all about what we do and how we do it.
+- Balance is Key - We operate a global annual leave policy of 30 days per annum. 3 days of your annual leave entitlement are reserved for Grafana Shutdown Days to allow the team to really disconnect. *We will comply with local legislation where applicable.
+
+Equal Opportunity Employer: Grafana Labs is an equal opportunities employer. We welcome applications from everyone regardless of race, colour, nationality, origin, caste, sex, gender reassignment identity or expression, sexual orientation, age, religion or belief, disability, veteran status, genetic information, pregnancy, maternity, marital, family or carer status, or any other characteristic which is protected by local law. We believe that equality and diversity build a strong organisation, and we work hard to ensure that is the foundation of our organisation as we grow.
+
+Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings. The recruitment team will continue to review inbound CVs manually to identify alignment with current openings.
+
+For information about how your personal data is used once you've applied to a job, check out our privacy policy.
+
+Seniority level: Not Applicable
+Employment type: Full-time
+Industries: Software Development
