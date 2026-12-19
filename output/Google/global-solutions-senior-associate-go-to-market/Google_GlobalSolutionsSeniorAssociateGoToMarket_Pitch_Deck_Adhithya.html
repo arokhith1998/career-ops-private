@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Google Global Solutions Senior Associate, Go-To-Market Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 32pt; font-weight: 800; color: #0f172a; line-height: 1.08; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.1pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.5in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Google Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Google Global Solutions Senior Associate, Go-To-Market</div>
+  <h1>A sales narrative only holds up once it survives a seller's live objection and a product team's roadmap review. I have built that loop twice already.</h1>
+  <div class="sub">Enablement decks and case studies that lifted win rates 30% for 50+ reps, a Google Ads and SA360 seat run hands on, and the Claude-based automation that keeps a cross-functional narrative current instead of a quarter behind.</div>
+  <div class="tags">
+    <div class="tag"><strong>30%</strong> win-rate lift once sellers had a story built from 30+ structured OEM and distributor interviews</div>
+    <div class="tag"><strong>50+</strong> reps equipped with enablement decks and case studies I built myself</div>
+    <div class="tag"><strong>Google Ads and SA360</strong> run directly, alongside Microsoft Ads, Meta and LinkedIn, at $100K/month budgets</div>
+    <div class="tag"><strong>22%</strong> CSAT lift from customer feedback I routed straight into engineering's roadmap</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate my recurring cross-functional market analysis today</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/google</div>
+  </div>
+  <div class="brand">GOOGLE GLOBAL SOLUTIONS GTM</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A sales org moving as fast as Google's loses sellers in three places at once, and <span class="accent">most GTM hires only ever fix one of them.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>Where the narrative actually breaks</h4>
+      <div class="line">A seller hits a live objection in the room before the enablement material has caught up to a recent product or pricing change.</div>
+      <div class="line">Product teams hear field feedback informally, so what reaches the roadmap depends on which seller happened to raise it that week.</div>
+      <div class="line">A priority product pitch to a strategic customer reads differently depending on which rep is telling the story that day.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, hands on</h4>
+      <div class="line">At <b>Sensata</b>, I ran 30+ structured interviews with OEMs and distributors, turned the objections into enablement decks and case studies for 50+ reps, and win rates moved 30%.</div>
+      <div class="line">At <b>Plug Power</b>, I sat in the seller's seat myself on Google Ads and SA360, managing $100K/month budgets, so the narrative I would build has already lived on the other side of the account.</div>
+      <div class="line">At <b>Applied Materials</b>, I partner with Sales, Engineering and Accounts today to turn field input into one market view leadership acts on, automating the repeat analysis with Claude agents.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Equipping sellers with a story, closing the loop back to product, and pitching a priority product to a strategic account are three different muscles. I have run each one already.</div>
+  </div>
+  <div class="brand">GOOGLE GLOBAL SOLUTIONS GTM</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">What a Global Solutions seat spans</div>
+  <h2>The title pairs seller enablement with the Ads product itself. Here is where my proof sits against each half.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>The enablement half</h3>
+      <div class="proof"><div class="p"><b>Objection handling, decks and case studies:</b> turned 30+ OEM and distributor interviews into enablement material for 50+ reps, lifting win rates 30% at Sensata.</div></div>
+      <div class="proof"><div class="p"><b>Cross-functional narrative building:</b> partner with Sales, Engineering and Accounts at Applied Materials today, turning field input and objections into one market view.</div></div>
+      <div class="proof"><div class="p"><b>Positioning that survives a real call:</b> turned technical features into customer value propositions, lifting conversion 15% on priority launches at Sensata.</div></div>
+    </div>
+    <div class="col">
+      <h3>The Ads product half</h3>
+      <div class="proof"><div class="p"><b>Hands-on Google Ads and SA360:</b> ran Paid Search across Google Ads, SA360, Microsoft Ads, Meta and LinkedIn at Plug Power, with bid optimization and A/B testing cutting CPA 25%.</div></div>
+      <div class="proof"><div class="p"><b>Budget and leadership fluency:</b> owned $100K/month marketing budgets, built the plans and forecasts presented to the leadership team for approval.</div></div>
+      <div class="proof"><div class="p"><b>AI productivity tools in daily use:</b> automate repetitive market analysis with Claude agents at Applied Materials today, the same habit a priority-product pitch cadence rewards.</div></div>
+    </div>
+  </div>
+  <div class="brand">GOOGLE GLOBAL SOLUTIONS GTM</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>One interview program, one enablement system, <span class="accent">one win-rate number sellers actually felt.</span></h2>
+  <div class="lede">30+ structured interviews with OEMs and distributors surfaced the objections and product questions sellers were hearing in the field. Those findings fed straight into engineering's roadmap and became the enablement decks and case studies 50+ reps carried into their next call.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">30+</div>
+      <div class="lbl">Structured Field Interviews</div>
+      <div class="desc">OEM and distributor conversations that surfaced the objections and product questions sellers were actually hearing.</div>
+    </div>
+    <div class="stat">
+      <div class="n">22%</div>
+      <div class="lbl">CSAT Lift</div>
+      <div class="desc">From routing those findings straight into engineering's roadmap instead of letting them sit in call notes.</div>
+    </div>
+    <div class="stat">
+      <div class="n">30%</div>
+      <div class="lbl">Win-Rate Lift</div>
+      <div class="desc">Once 50+ reps had a story built from the same interviews, answering objections before the customer raised them.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">A Global Solutions seat runs the same loop at Google's scale: take seller objections and customer feedback, build the narrative and the training, and hand it back as a pitch that closes a strategic account.</div>
+  <div class="brand">GOOGLE GLOBAL SOLUTIONS GTM</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">How I would ramp into this seat</div>
+  <h2>A realistic first year, built from how I actually ramped at Sensata and Applied Materials.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">First 90 Days</div>
+      <div class="ttl">Learn the products, sit with the sellers</div>
+      <div class="body">Shadow Google sales teams across priority accounts to hear the live objections and product questions first hand, the same opening move behind the Sensata interview program.</div>
+      <div class="why"><strong>Why this is realistic:</strong> structured field interviews are how I built the enablement system at Sensata before writing a single deck.</div>
+    </div>
+    <div class="card">
+      <div class="label">Months 4 to 6</div>
+      <div class="ttl">Ship the first sales narrative</div>
+      <div class="body">Convert the most common objection pattern into a battle card or training session, run it with a cohort of sellers, and read the pitch outcome before and after.</div>
+      <div class="why"><strong>Why now:</strong> the same interview-then-ship sequence that built the Sensata enablement decks for 50+ reps.</div>
+    </div>
+    <div class="card">
+      <div class="label">Months 7 to 12</div>
+      <div class="ttl">Close the loop back to product</div>
+      <div class="body">Stand up a recurring channel that turns seller and customer feedback into roadmap input, with Claude agents covering the repeat analysis so it stays current.</div>
+      <div class="why"><strong>Why this sticks:</strong> it is the same field-to-roadmap loop I run at Applied Materials today, extended across sales teams.</div>
+    </div>
+  </div>
+  <div class="brand">GOOGLE GLOBAL SOLUTIONS GTM</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>Google's sellers need a narrative that moves as fast as the product does. I have built that narrative, run it from the Ads seat myself, and closed the loop back to product.</h2>
+  <div class="body">
+    <p>The core proof is two sided: <strong>30% higher win rates</strong> for 50+ reps once I turned 30+ field interviews into enablement decks and case studies, and a <strong>Google Ads and SA360 seat run hands on</strong> at $100K/month budgets, so the narrative I build has already lived on the other side of the account.</p>
+    <p>What connects them is the habit of closing the loop: routing seller and customer feedback straight into a roadmap or a pricing model, automating the repeat analysis with Claude agents so the narrative never falls a quarter behind.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/google</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">GOOGLE GLOBAL SOLUTIONS GTM</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

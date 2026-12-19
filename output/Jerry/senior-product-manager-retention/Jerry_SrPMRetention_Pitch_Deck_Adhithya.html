@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jerry Senior Product Manager, Retention Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #0f766e; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f0fdfa; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #115e59; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .line { font-size: 9.3pt; color: #334155; line-height: 1.5; margin-bottom: 8pt; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #0f766e; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+
+  .bridge { margin-top: 14pt; background: #f0fdfa; border-left: 4pt solid #0f766e; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #115e59; line-height: 1.46; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Jerry Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Jerry Senior Product Manager, Retention</div>
+  <h1>Jerry is scaling post-purchase from 5M users to 50M. That is a retention problem before it is a feature problem, and retention is the exact P&amp;L I have already carried.</h1>
+  <div class="sub">An 8-client retention portfolio where churn fell 50%, and a consumer product built zero-to-one on nothing but a PRD.</div>
+  <div class="tags">
+    <div class="tag"><strong>Churn -50%</strong> across an 8-client retention portfolio at Pixis</div>
+    <div class="tag"><strong>SwipeHire, zero-to-one</strong> to 50+ consumer users</div>
+    <div class="tag"><strong>18% adoption lift</strong> from a 30+-interview discovery loop at Sensata</div>
+    <div class="tag"><strong>SQL + GA4 cohort models</strong> run at 50K+ connected devices</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating my own recurring analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/jerry</div>
+  </div>
+  <div class="brand">SENIOR PM, RETENTION PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The job is not "ship retention features." It is <span class="accent">owning what happens after the sale</span>, at a user count that is about to grow 10x.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A retention motion that holds together at 5M users and does not fall apart at 50M, document checks, wallet, policy changes, renewals, re-shopping and support, all at once.</div>
+      <div class="line">Consumer product instincts, not just enterprise process, because the customer deciding to re-shop or churn is a person, not a procurement committee.</div>
+      <div class="line">Comfort with data analysis deep enough to find which post-purchase moment is actually driving churn, not the moment a dashboard happens to surface.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>Pixis</b>, I owned an 8-client consumer and D2C retention portfolio end to end and cut churn 50% by fixing the account moments that actually caused it.</div>
+      <div class="line">At <b>SwipeHire</b>, I built a consumer product zero-to-one, PRD to MVP to 50+ users, the exact consumer-facing product-building this seat asks for.</div>
+      <div class="line">At <b>Sensata</b>, I ran SQL and GA4 cohort analysis across 50K+ connected devices to find the behavioral signal behind adoption and churn.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: every retention number I have moved started from finding the real post-purchase moment, not the one that was easiest to measure.</div>
+  </div>
+  <div class="brand">SENIOR PM, RETENTION PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Owns the post-purchase customer experience... document verification, wallet/payments, policy changes, renewals and re-shopping, and support when things go wrong."</div></div>
+      <div class="quote"><div class="q">"4+ years... consumer-facing product-building at a high-growth startup."</div></div>
+      <div class="quote"><div class="q">"Consumer product instincts. Comfort with data analysis."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Pixis, support when things go wrong:</b> cut churn 50% across 8 consumer accounts through proactive account strategy and retention playbooks built for when the relationship was already at risk.</div></div>
+      <div class="proof"><div class="p"><b>SwipeHire, consumer-facing product-building:</b> wrote the PRD, scoped the MVP and shipped to 50+ users at a fast-moving, zero-to-one consumer startup.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, data analysis:</b> SQL and GA4 cohort models plus 30+ customer interviews turned into an 18% adoption lift and a 22-point CSAT gain.</div></div>
+      <div class="proof"><div class="p"><b>Applied Materials, scale without linear headcount:</b> build Claude AI agents today to automate the repetitive analysis a growing support queue would otherwise need more people for.</div></div>
+    </div>
+  </div>
+  <div class="brand">SENIOR PM, RETENTION PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Find the churn moment, fix it, then <span class="accent">prove the fix held at scale.</span></h2>
+  <div class="lede">The same three-step pattern, run on a consumer retention portfolio, a zero-to-one product, and an industrial-scale data loop: find what breaks after the sale, ship the fix, measure whether it actually held.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">Churn -50%</div>
+      <div class="lbl">8-Client Retention Portfolio, Pixis</div>
+      <div class="desc">Rebuilt account strategy, channel diversification and vertical retention playbooks around the moments clients actually churned at.</div>
+    </div>
+    <div class="stat">
+      <div class="n">50+ Users</div>
+      <div class="lbl">Zero-to-One Consumer Product, SwipeHire</div>
+      <div class="desc">PRD to MVP to shipped: 8+ A/B tests and 12+ interviews on the activation funnel lifted activation 25%.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+18% Adoption</div>
+      <div class="lbl">Cohort Discovery Loop, Sensata</div>
+      <div class="desc">30+ customer interviews plus SQL/GA4 cohort models across 50K+ devices, raising CSAT 22 points in the process.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these were a one-time save. Each one was a repeatable loop: find the real signal, fix the root cause, re-measure.</div>
+  <div class="brand">SENIOR PM, RETENTION PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month owning retention at Jerry looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the post-purchase funnel</div>
+      <div class="body">Pull the existing data on where customers drop off after purchase, document checks, wallet setup, first policy change, first renewal window, and find which step is already instrumented and which is assumed.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Pixis churn work, size what is known before fixing what is guessed.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship one fix on the highest-leakage moment</div>
+      <div class="body">Pick the post-purchase moment losing the most customers, renewal, re-shopping, or a support loop, and ship a scoped fix with Engineering and Support, the same PRD-to-shipped discipline behind SwipeHire.</div>
+      <div class="why"><strong>Why now:</strong> the same cohort-first approach that drove the 18% adoption lift at Sensata, not a guess dressed up as a roadmap.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Instrument it to hold at 50M</div>
+      <div class="body">Build the cohort and retention dashboard that tracks whether the fix holds as the user base grows, then document the loop so the next fix does not start from zero.</div>
+      <div class="why"><strong>Why this fast:</strong> the same operating cadence, OKRs, weekly and quarterly reviews, I run today at Applied Materials.</div>
+    </div>
+  </div>
+  <div class="brand">SENIOR PM, RETENTION PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to make retention hold from 5M users to 50M. I have already cut churn 50% on a live consumer portfolio and shipped a consumer product zero-to-one.</h2>
+  <div class="body">
+    <p>The retention half: <strong>churn -50% across an 8-client portfolio</strong> at Pixis, built on finding the real moment customers left at, not the easiest one to measure.</p>
+    <p>The product and data half: <strong>SwipeHire shipped zero-to-one</strong> to 50+ users, and <strong>SQL/GA4 cohort models across 50K+ devices</strong> at Sensata that turned 30+ interviews into an 18% adoption lift.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/jerry</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">SENIOR PM, RETENTION PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
