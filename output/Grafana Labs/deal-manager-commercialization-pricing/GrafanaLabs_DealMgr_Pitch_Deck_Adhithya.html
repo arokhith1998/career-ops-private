@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grafana Labs Deal Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #ea580c; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #ea580c; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ffedd5 100%); }
+  .cover h1 { font-size: 22.5pt; max-width: 11.5in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #ea580c; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 11pt; border-top: 1.5pt solid #ea580c; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #ea580c; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #fff7ed; border-left: 3pt solid #ea580c; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #9a3412; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #ea580c; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #fff7ed; border-left: 4pt solid #ea580c; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #9a3412; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #ea580c; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #ea580c; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #ea580c; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #ea580c; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #ea580c; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ffedd5 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.8in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #ea580c; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Grafana Labs Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Grafana Labs Deal Manager, Commercialization &amp; Pricing</div>
+  <h1>I built the exact tool this role runs manually: a decision-integrity layer that governs discount exceptions with an audit trail Finance can trust.</h1>
+  <div class="sub">Deal pricing, discount governance and margin recovery built on both sides of the deal desk.</div>
+  <div class="tags">
+    <div class="tag"><strong>Founder of PriceKeel</strong>, a deal-pricing guardrail and audit-trail platform</div>
+    <div class="tag"><strong>$700K+ margin recovered</strong> in 2 quarters as Pricing Lead at Sensata</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margin lift via deal-level repricing</div>
+    <div class="tag"><strong>1,200 pricing opportunities</strong> against a $627M target, modeled in Power BI</div>
+    <div class="tag"><strong>3 subscription pricing tiers</strong> modeled from willingness-to-pay data</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/grafana-labs</div>
+  </div>
+  <div class="brand">DEAL PRICING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Deal pricing is not a rate card. It is a governance system that has to hold up under <span class="accent">every non-standard term Sales negotiates.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What that actually requires</h4>
+      <div class="line">A deal pricing framework and discount strategy that Finance, Legal and Sales can all point to, not a judgment call made fresh on every deal.</div>
+      <div class="line">An audit trail for every non-standard term and special-terms exception, so a discount decision can survive a revenue-recognition review.</div>
+      <div class="line">Profitability analysis that holds for both cloud and on-prem subscription scenarios, across bookings policy and CPQ.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">I built <b>PriceKeel</b> to do exactly this: read a live discount exception and recommend an explainable guardrail with an audit trail Finance can rely on.</div>
+      <div class="line">At <b>Sensata</b>, I recovered $700K+ in margin in two quarters running the Bleeders and Leakers negotiation program.</div>
+      <div class="line">At <b>Sensata</b> again, I structured multimillion-dollar customer quotes and AP26 revenue models directly with Finance and Legal.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: I did not just negotiate deals, I built the governance system that makes every future deal pricing decision defensible.</div>
+  </div>
+  <div class="brand">DEAL PRICING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Recommend deal pricing frameworks and discount strategy... develop best practices &amp; governance for deal structuring, discounting, and special terms."</div></div>
+      <div class="quote"><div class="q">"Support end to end deal execution including quote approval process, non-standard deal requirements &amp; commercial terms."</div></div>
+      <div class="quote"><div class="q">"Strong analytical skills and experience with profitability analysis and pricing strategy."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>PriceKeel, discount governance:</b> an explainable guardrail engine and audit trail built for exactly this discount-exception workflow.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, profitability analysis:</b> a BU-wide Power BI price-increase model flagging line items where a price change lifts profitability 50%+.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, deal execution:</b> multimillion-dollar customer quotes and site-transition revenue models structured with Finance and Legal.</div></div>
+      <div class="proof"><div class="p"><b>SwipeHire, subscription pricing:</b> 3 pricing tiers modeled from competitor benchmarks and willingness-to-pay signals.</div></div>
+    </div>
+  </div>
+  <div class="brand">DEAL PRICING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Recover the margin, govern the discount, then <span class="accent">put a number on both.</span></h2>
+  <div class="lede">Same pattern across an industrial BU and a B2B SaaS startup: find where the deal is leaking value, build the governance or pricing fix, then measure whether it held.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Bleeders and Leakers Negotiation Program</div>
+      <div class="desc">Margin recovered in two quarters by pricing on competitive gaps and customer willingness to pay at Sensata.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Distributor Margin Lift via Repricing</div>
+      <div class="desc">Driving +12% YoY revenue and +8% market share through deal-level price realignment.</div>
+    </div>
+    <div class="stat">
+      <div class="n">1,200 Opportunities</div>
+      <div class="lbl">Pricing Pipeline Against a $627M Target</div>
+      <div class="desc">Modeled in a Power BI dashboard that surfaced $433M in margin gaps for leadership.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these was a pricing memo that sat in a folder. Each one closed the loop from a deal-level gap to a number the business was accountable for.</div>
+  <div class="brand">DEAL PRICING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on Commercialization &amp; Pricing's Deal Manager seat looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the current deal pricing and discount workflow</div>
+      <div class="body">Sit with Sales, Finance and Legal to trace how a non-standard term moves through quote, approval and booking today, the same cross-functional mapping PriceKeel's guardrail engine is built on.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Bleeders and Leakers program at Sensata, map before you price.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first deal pricing framework and discount playbook</div>
+      <div class="body">Build the first customer-facing pricing collateral and discount governance draft directly with Finance and Legal, versioned once as a reusable framework instead of negotiated fresh per deal.</div>
+      <div class="why"><strong>Why now:</strong> the same build that recovered $700K+ in margin at Sensata, not a policy no one opens twice.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Stand up the deal pricing analytics loop</div>
+      <div class="body">Build the first profitability-analysis view across cloud and on-prem scenarios, then automate the recurring reporting step with the first AI agent so the pricing team sees it every cycle.</div>
+      <div class="why"><strong>Why this fast:</strong> the same habit that keeps my own analysis moving at Applied Materials today, not a plan for someday.</div>
+    </div>
+  </div>
+  <div class="brand">DEAL PRICING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to make deal pricing defensible, not just negotiated. I have already built the tool and run the recovery.</h2>
+  <div class="body">
+    <p>The recovery half: <strong>$700K+ in margin recovered</strong> in two quarters and a <strong>53% to 61% distributor margin lift</strong> at Sensata, built on competitive gaps and customer willingness to pay.</p>
+    <p>The governance half: I founded <strong>PriceKeel</strong> to build the exact discount-exception guardrail and audit trail this role manages by hand today, and I automate my own recurring pricing analysis with agents built on Claude, so the next deal review gets more runway than the last one did.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/grafana-labs</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">DEAL PRICING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

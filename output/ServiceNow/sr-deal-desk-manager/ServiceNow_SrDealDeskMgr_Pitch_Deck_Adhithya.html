@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ServiceNow Sr Deal Desk Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .cover h1 { font-size: 22.5pt; max-width: 11.5in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 11pt; border-top: 1.5pt solid #0f766e; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f0fdfa; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #115e59; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0f766e; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #f0fdfa; border-left: 4pt solid #0f766e; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #115e59; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #0f766e; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.8in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the ServiceNow Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | ServiceNow Sr Deal Desk Manager</div>
+  <h1>Orchestrating compliant, compelling SOWs across Sales, Legal, Finance and Delivery is the exact cross-functional deal work I already run, on both sides of the desk.</h1>
+  <div class="sub">Deal structuring, discount governance and multi-stakeholder proposal coordination built on a multi-$100M business, and in a company I founded myself.</div>
+  <div class="tags">
+    <div class="tag"><strong>Founder of PriceKeel</strong>, a deal-pricing guardrail and audit-trail platform</div>
+    <div class="tag"><strong>Multimillion-dollar customer quotes</strong> structured with Finance and Legal</div>
+    <div class="tag"><strong>$700K+ margin recovered</strong> in 2 quarters as Pricing Lead at Sensata</div>
+    <div class="tag"><strong>50+ reps armed</strong> with proposal and enablement materials (+30% win rate)</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring deal analysis today</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/servicenow</div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A Deal Desk Manager is not a document formatter. It is the person who makes <span class="accent">a complex deal defensible before it reaches the customer.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What that actually requires</h4>
+      <div class="line">Compelling, compliant SOWs and proposals built jointly with Services Sales, Advisory, Delivery, Legal and Finance, not drafted alone and routed for sign-off.</div>
+      <div class="line">A content library and knowledgebase that stays current, plus the training to get Services Sales and Advisors using it.</div>
+      <div class="line">Judgment under pressure: qualifying requests, scoping estimates, and managing deal validation for the largest, most complex customers.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">I built <b>PriceKeel</b> to govern discount exceptions with an audit trail Finance and Legal can rely on, the exact defensibility this role builds into every SOW.</div>
+      <div class="line">At <b>Sensata</b>, I structured multimillion-dollar customer quotes directly with senior executives across Finance, Legal and Sales.</div>
+      <div class="line">At <b>Sensata</b> again, I armed 50+ reps with proposal and enablement materials, the training and content-library discipline this role runs for Services Sales.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: I have already orchestrated complex, multi-stakeholder deals end to end, and built the tool that makes the next one defensible.</div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Orchestrate, develop and deliver compliant, cohesive and compelling SOWs, Proposals and other supporting materials... partner closely with Services Sales, Advisory, Delivery, Legal, Finance, Sales Operations."</div></div>
+      <div class="quote"><div class="q">"Help maintain our content library, build the team, train our stakeholders, and define and refine processes, procedures, standards and tools."</div></div>
+      <div class="quote"><div class="q">"The ability to comprehend, communicate, and cohesively orchestrate complex business, technical and legal requirements, information and materials."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>PriceKeel, deal governance:</b> an explainable guardrail engine and audit trail built for exactly this discount-exception and compliance workflow.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, cross-functional deal structuring:</b> multimillion-dollar customer quotes and AP26 revenue models built with Finance and Legal.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, enablement and training:</b> battlecards, decks and case studies built from scratch for 50+ reps, moving win rates 30%.</div></div>
+      <div class="proof"><div class="p"><b>SwipeHire, proposal writing:</b> wrote the PRD and scoped the MVP for a consumer AI platform from a blank page.</div></div>
+    </div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Structure the deal, defend the margin, then <span class="accent">put a number on the outcome.</span></h2>
+  <div class="lede">Same pattern across an industrial BU and a B2B SaaS startup: build the governance or proposal system, run it with Finance and Legal, then measure whether it held.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Bleeders and Leakers Negotiation Program</div>
+      <div class="desc">Margin recovered in two quarters by pricing on competitive gaps and customer willingness to pay at Sensata.</div>
+    </div>
+    <div class="stat">
+      <div class="n">1,200 Opportunities</div>
+      <div class="lbl">Deal Pipeline Governed Against a $627M Target</div>
+      <div class="desc">Modeled in a Power BI dashboard with win rate, avg $/win and stage distribution by salesperson.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+30% Win Rate</div>
+      <div class="lbl">Proposal and Enablement System for 50+ Reps</div>
+      <div class="desc">Battlecards, decks and case studies built from scratch for live sensing-product launches.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these was a template that sat in a folder. Each one closed the loop from a deal-level risk to a number the business was accountable for.</div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on ServiceNow's Professional Services Deal Desk looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the current SOW and proposal workflow</div>
+      <div class="body">Sit with Services Sales, Advisory and Delivery to trace how a request moves from qualification to scope to proposal today, the same mapping PriceKeel's guardrail engine is built on.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind every deal I have structured with Finance and Legal.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first content-library and template update</div>
+      <div class="body">Build the first boilerplate and custom-content refresh directly with Legal and Finance, versioned once as a reusable asset instead of rebuilt per proposal.</div>
+      <div class="why"><strong>Why now:</strong> the same build that armed 50+ reps at Sensata, not a template no one opens twice.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Stand up the deal-validation and training cadence</div>
+      <div class="body">Run the first Deal Validation meeting for a large SOW, then train Services Sales and Advisors on the refreshed process, automating the recurring update step with the first AI agent.</div>
+      <div class="why"><strong>Why this fast:</strong> the same habit that keeps my own reporting moving at Applied Materials today, not a plan for someday.</div>
+    </div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to make every complex SOW defensible before it reaches the customer. I have already run that discipline, and built the tool for it.</h2>
+  <div class="body">
+    <p>The structuring half: <strong>multimillion-dollar customer quotes</strong> and AP26 revenue models built with Finance and Legal, plus <strong>$700K+ in margin recovered</strong> in two quarters at Sensata.</p>
+    <p>The governance half: I founded <strong>PriceKeel</strong> to build the exact discount-exception guardrail and audit trail this role manages by hand today, and I automate my own recurring deal analysis with agents built on Claude.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/servicenow</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Visa Manager Sales Operations Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1d4ed8; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1d4ed8; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .cover h1 { font-size: 22.5pt; max-width: 11.5in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1d4ed8; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 11pt; border-top: 1.5pt solid #1d4ed8; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1d4ed8; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eff6ff; border-left: 3pt solid #1d4ed8; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #1e3a8a; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1d4ed8; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eff6ff; border-left: 4pt solid #1d4ed8; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #1e3a8a; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1d4ed8; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #1d4ed8; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1d4ed8; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1d4ed8; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1d4ed8; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbeafe 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.8in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1d4ed8; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Visa Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Visa Manager, Sales Operations, Global CMS</div>
+  <h1>Global CMS needs pipeline governance and AI-driven reporting that holds up at Visa's scale. I have already built that exact dashboard, on a $627M target.</h1>
+  <div class="sub">Pipeline governance, forecasting and commercial analytics built for a multi-$100M business, on the same resume.</div>
+  <div class="tags">
+    <div class="tag"><strong>$627M pipeline</strong> governed through the Bleeders and Leakers Power BI dashboard</div>
+    <div class="tag"><strong>$700K+ margin recovered</strong> in 2 quarters at Sensata</div>
+    <div class="tag"><strong>Founder of PriceKeel</strong>, running CRM, CPQ and forecast reviews today</div>
+    <div class="tag"><strong>100+-feature roadmap</strong> carried with Engineering across 3 regions</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating recurring analysis today</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/visa</div>
+  </div>
+  <div class="brand">REVENUE OPERATIONS PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>CRM adoption is not a system migration. It is a pipeline-governance system that has to hold up across <span class="accent">every region and every forecast cycle.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What that actually requires</h4>
+      <div class="line">Global pipeline standards and territory mapping that Sales, Finance and leadership all read the same way, not a spreadsheet rebuilt per region.</div>
+      <div class="line">Modernized reporting with Power BI and AI-driven analytics that replaces manual rollups with a dashboard leadership actually opens.</div>
+      <div class="line">Forecasting and business reviews that hold up under stakeholder scrutiny, across CRM, CPQ and deal approvals.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">At <b>Sensata</b>, I built the FY2026 Bleeders and Leakers Power BI dashboard: 1,200 opportunities against a $627M target, with pipeline funnel, regional scorecards and stage distribution.</div>
+      <div class="line">As founder of <b>PriceKeel</b>, I run CRM, CPQ, forecast and pipeline reviews, and deal approvals today, with an audit trail Finance can rely on.</div>
+      <div class="line">At <b>Sensata</b> again, I structured multimillion-dollar customer quotes and AP26 revenue models with senior executives across Finance and Sales.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: I have already built the exact pipeline-governance dashboard this role is scoped to modernize, at Visa's scale of ambition.</div>
+  </div>
+  <div class="brand">REVENUE OPERATIONS PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Advance the CRM roadmap, establish global pipeline standards, and modernize reporting with Power BI and AI-driven analytics."</div></div>
+      <div class="quote"><div class="q">"Lead forecasting and business reviews, and govern territory mapping."</div></div>
+      <div class="quote"><div class="q">"Pipeline and forecasting experience; SQL and visualization tools; familiarity with AI and automation tools."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Sensata, pipeline governance:</b> the Bleeders and Leakers dashboard covering 1,200 opportunities, 3 regions, win rate and stage distribution.</div></div>
+      <div class="proof"><div class="p"><b>PriceKeel, CRM and forecasting today:</b> CRM, CPQ, forecast and pipeline reviews run daily as founder.</div></div>
+      <div class="proof"><div class="p"><b>Applied Materials, AI-driven analytics:</b> AI agents built on Claude automating the recurring analysis behind forecasting models.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, stakeholder management:</b> multimillion-dollar customer quotes structured directly with Finance and Sales leadership.</div></div>
+    </div>
+  </div>
+  <div class="brand">REVENUE OPERATIONS PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Govern the pipeline, modernize the reporting, then <span class="accent">put a number on both.</span></h2>
+  <div class="lede">Same pattern across an industrial BU and a B2B SaaS startup: build the pipeline-governance system, modernize the reporting layer, then measure whether it moved a number leadership was accountable for.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$627M Target</div>
+      <div class="lbl">Pipeline Governed in Power BI</div>
+      <div class="desc">1,200 opportunities, 3 regions, win rate and stage distribution surfaced $433M in margin gaps.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Margin Recovery in Two Quarters</div>
+      <div class="desc">Bleeders and Leakers negotiation program built on competitive gaps and willingness to pay.</div>
+    </div>
+    <div class="stat">
+      <div class="n">100+ Features</div>
+      <div class="lbl">Roadmap Carried With Engineering, 3 Regions</div>
+      <div class="desc">Cut time-to-market 20% and sped releases 25% on the same cross-functional loop this role runs.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these was a pipeline report that sat in a folder. Each one closed the loop from raw data to a number the business was accountable for.</div>
+  <div class="brand">REVENUE OPERATIONS PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on Visa's Global CMS Sales Operations seat looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map the current pipeline and CRM workflow end to end</div>
+      <div class="body">Sit with Sales, Finance and the CMS team to trace how pipeline moves from lead to forecast today, the same mapping the Bleeders and Leakers dashboard was built on at Sensata.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind a $627M pipeline dashboard, map before you govern.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship the first global pipeline standards draft</div>
+      <div class="body">Build the first territory-mapping and pipeline-standards framework with Sales and Finance, versioned once as a reusable system instead of rebuilt per region.</div>
+      <div class="why"><strong>Why now:</strong> the same build that governed 1,200 opportunities at Sensata, not a policy no one opens twice.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Stand up the AI-driven reporting layer</div>
+      <div class="body">Build the first modernized Power BI view on top of the Microsoft Dynamics roadmap, then automate the recurring reporting step with the first AI agent so leadership sees it every cycle.</div>
+      <div class="why"><strong>Why this fast:</strong> the same habit that keeps my own reporting moving at Applied Materials today, not a plan for someday.</div>
+    </div>
+  </div>
+  <div class="brand">REVENUE OPERATIONS PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to make Global CMS's pipeline defensible and its reporting modern. I have already built that exact system.</h2>
+  <div class="body">
+    <p>The governance half: a <strong>$627M pipeline dashboard</strong> built in Power BI, 1,200 opportunities across 3 regions, and <strong>$700K+ in margin recovered</strong> in two quarters at Sensata.</p>
+    <p>The modernization half: I founded <strong>PriceKeel</strong> to run CRM, CPQ and forecast reviews with an audit trail, and I automate my own recurring analysis with agents built on Claude today, so the next business review gets more runway than the last one did.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/visa</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">REVENUE OPERATIONS PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
