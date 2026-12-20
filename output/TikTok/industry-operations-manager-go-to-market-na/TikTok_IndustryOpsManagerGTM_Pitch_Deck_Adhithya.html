@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TikTok Industry Operations Manager, Go-To-Market NA Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0d6e5e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 28pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.4pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0d6e5e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d9f0e8 100%); }
+  .cover h1 { font-size: 27pt; max-width: 11.3in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #0d6e5e; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 10pt; border-top: 1.5pt solid #0d6e5e; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 4pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0d6e5e; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.6pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #e3f4ee; border-left: 4pt solid #0d6e5e; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0d6e5e; line-height: 1.46; font-weight: 600; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0d6e5e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #e3f4ee; border-left: 3pt solid #0d6e5e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0d6e5e; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d6e5e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 23pt; font-weight: 800; color: #0d6e5e; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d6e5e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0d6e5e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.18; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0d6e5e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d9f0e8 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.8in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0d6e5e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the TikTok Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | TikTok Industry Operations Manager, Go-To-Market NA</div>
+  <h1>An industry team does not need another market map. It needs one client portfolio read into a business case the quarter can act on. I have run that loop across two industries.</h1>
+  <div class="sub">Client-portfolio and account-health analysis, competitive research and the ROI models that turn a vertical insight into a funded GTM play.</div>
+  <div class="tags">
+    <div class="tag"><strong>8 clients</strong>, full P&amp;L and revenue-target ownership, account health read client by client at Pixis</div>
+    <div class="tag"><strong>$433M</strong> in margin gaps surfaced from a 1,200-line competitive and account model at Sensata</div>
+    <div class="tag"><strong>+12% YoY revenue</strong> from a business case built on benchmarking 10+ competitors</div>
+    <div class="tag"><strong>$2M+</strong> first-year revenue from a regional GTM playbook across North America and Europe</div>
+    <div class="tag"><strong>5-consultant</strong> TAM/SAM/SOM study across 150+ facilities and 10+ competitors for Safran</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-growth-ai.vercel.app/ref/tiktok</div>
+  </div>
+  <div class="brand">TIKTOK INDUSTRY OPERATIONS GTM</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>An industry team never runs short on market signal. It runs short on time to turn that signal into a vertical playbook <span class="accent">before the account needs it.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What an industry operations team runs into</h4>
+      <div class="line">Every vertical throws off its own market and competitive signal; the job is reading a client portfolio's composition and account health fast enough to decide where to put resources next.</div>
+      <div class="line">A GTM playbook only earns its keep if it is backed by a business case and an ROI model leadership can fund, not a slide of observations.</div>
+      <div class="line">Clients expect high-touch service, so the research has to land as a specific recommendation for their account, not a generic deck.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, at comparable scale</h4>
+      <div class="line">At <b>Pixis</b>, I carried P&amp;L and revenue targets across an 8-client portfolio, reading account health and building a vertical-specific playbook for each one before the client asked.</div>
+      <div class="line">At <b>Sensata</b>, I turned competitive benchmarking across 10+ players into a business case for price realignment that drove +12% YoY revenue and +8% market share.</div>
+      <div class="line">At <b>Sensata</b> again, I built the regional GTM playbook for a new product line across North America and Europe, backed by 30+ customer interviews, for $2M+ first-year revenue.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">This req asks for market and competitive research turned into GTM strategy, client-portfolio and account-health analysis, and business cases with ROI models. That is the same loop above, run on TikTok's advertiser verticals.</div>
+  </div>
+  <div class="brand">TIKTOK INDUSTRY OPERATIONS GTM</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Industry Operations Manager opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Analyzing client portfolios and account health, building business cases and ROI models."</div></div>
+      <div class="quote"><div class="q">"Supporting go-to-market strategies and regional playbooks."</div></div>
+      <div class="quote"><div class="q">"Managing complex, multi-market campaign portfolios for branding and performance advertisers."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>8-client portfolio at Pixis:</b> P&amp;L and revenue targets, per-client budgets of $15K-$90K/month, account health read and acted on client by client.</div></div>
+      <div class="proof"><div class="p"><b>Bleeders and Leakers model at Sensata:</b> a $433M margin-gap model built on 1,200 accounts across 3 regions, scored for where to act first.</div></div>
+      <div class="proof"><div class="p"><b>Regional GTM playbook at Sensata:</b> North America and Europe launch plan, 30+ OEM and distributor interviews, $2M+ first-year revenue.</div></div>
+      <div class="proof"><div class="p"><b>Multi-market campaign ownership at Plug Power:</b> Google, Microsoft, Meta and LinkedIn Ads across multiple business units, -25% CPA.</div></div>
+    </div>
+  </div>
+  <div class="brand">TIKTOK INDUSTRY OPERATIONS GTM</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Pixis proof, in depth</div>
+  <h2>An 8-client portfolio read client by client, <span class="accent">not averaged into one number.</span></h2>
+  <div class="lede">Hired and managed an 8-person team covering 8 clients, each carrying its own $15K-$90K monthly media budget and revenue target, across international and non-English markets, retail media and iOS app user acquisition.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">50%</div>
+      <div class="lbl">Churn Cut</div>
+      <div class="desc">Driven by reading each account's health signal early and building a vertical-specific playbook before the client asked.</div>
+    </div>
+    <div class="stat">
+      <div class="n">40%</div>
+      <div class="lbl">ROAS Lift</div>
+      <div class="desc">Amplitude and Tableau turned 30+ campaigns' worth of behavior data into the account-health read behind each playbook.</div>
+    </div>
+    <div class="stat">
+      <div class="n">3x</div>
+      <div class="lbl">ROAS In One Month</div>
+      <div class="desc">For a fashion-vertical client, via full-funnel restructuring once the account's specific bottleneck was identified.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">That same discipline, portfolio composition first, then a vertical-specific recommendation, is what the Sensata regional playbook and the Safran TAM/SAM/SOM study (170 facilities, a SAM of 28, 4 verticals) both ran on next.</div>
+  <div class="brand">TIKTOK INDUSTRY OPERATIONS GTM</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on TikTok's Industry Operations team looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Read the portfolio before touching a playbook</div>
+      <div class="body">Pull the current client portfolio by vertical, account size and health signal, the same first move that shaped which 2 of 8 Pixis clients got a rebuilt playbook first.</div>
+      <div class="why"><strong>Why first:</strong> a vertical playbook built before the portfolio is understood is a guess, not a business case.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Build the first business case with an ROI model attached</div>
+      <div class="body">Take one vertical's growth opportunity, size it with competitive and market research, and attach the ROI model leadership needs to fund the regional playbook, in Excel and the team's dashboard stack.</div>
+      <div class="why"><strong>Why now:</strong> this is the same build that turned 10+ competitor benchmarks at Sensata into a funded price-realignment case.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Hand clients a playbook backed by their own numbers</div>
+      <div class="body">Bring the first vertical-specific recommendation to the account team with the ROI case attached, so the client hears a plan grounded in their own portfolio, not a generic deck.</div>
+      <div class="why"><strong>Why this fast:</strong> high-touch service only works when the research is already specific to that account.</div>
+    </div>
+  </div>
+  <div class="brand">TIKTOK INDUSTRY OPERATIONS GTM</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to read a client portfolio and turn it into a GTM business case the quarter can fund. I have already run that loop, twice.</h2>
+  <div class="body">
+    <p>The core proof is Pixis: an <strong>8-client portfolio</strong> with full P&amp;L and revenue-target ownership, account health read client by client, cutting churn <strong>50%</strong> and lifting ROAS <strong>40%</strong>.</p>
+    <p>The analytics half sits at Sensata: a <strong>$433M margin-gap model</strong> across 1,200 accounts, and a <strong>regional GTM playbook</strong> that turned competitive research into <strong>$2M+</strong> in first-year revenue, both backed by the multi-market campaign ownership I built at Plug Power.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-growth-ai.vercel.app/ref/tiktok</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">TIKTOK INDUSTRY OPERATIONS GTM</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

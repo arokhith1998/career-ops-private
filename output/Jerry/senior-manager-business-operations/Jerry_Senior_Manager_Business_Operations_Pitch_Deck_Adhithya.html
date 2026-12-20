@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jerry Senior Manager, Business Operations Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 26pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .cover h1 { font-size: 23pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #0f766e; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .line { font-size: 9.6pt; color: #334155; line-height: 1.46; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .quote { background: #f0fdfa; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #115e59; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 20pt; font-weight: 800; color: #0f766e; line-height: 1.05; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.18; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Jerry Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Jerry Senior Manager, Business Operations</div>
+  <h1>Car Repair Shop Bids is a pricing and trust problem wearing a growth hat. I have already built the guardrail model that solves that exact shape of problem, twice.</h1>
+  <div class="sub">A bid-quality scoring framework for the repair shop marketplace, built on the same logic behind a $700K+ margin recovery and a decision-integrity pricing engine.</div>
+  <div class="tags">
+    <div class="tag"><strong>$433M surfaced</strong> from a pricing dashboard built from scratch</div>
+    <div class="tag"><strong>Guardrail engine</strong> built at PriceKeel to score deals from historical outcomes</div>
+    <div class="tag"><strong>SQL and Python</strong> native, no tool-onboarding runway needed</div>
+    <div class="tag"><strong>0-to-1 builder</strong>: shipped SwipeHire end to end, PRD to 50+ users</div>
+    <div class="tag"><strong>Embedded operator</strong>: carries P&amp;L targets, not just a recommendation</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/jerry</div>
+  </div>
+  <div class="brand">BUSINESS OPERATIONS PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A bids marketplace has a quiet failure mode: the lowest bid wins even when it is the <span class="accent">wrong signal</span> to optimize on.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What that actually requires</h3>
+      <div class="line">A hypothesis about what "a good bid" means before building anything, price, but also shop reliability, repeat-customer rate, and comeback-repair rate.</div>
+      <div class="line">A scoring model that turns scattered shop-level signal into one number a user and an ops team can both trust.</div>
+      <div class="line">A partnership lever: shops that win more also need a reason to stay priced honestly, or the marketplace degrades over time.</div>
+    </div>
+    <div class="col">
+      <h3>What I have already run</h3>
+      <div class="line">At <b>PriceKeel</b>, I designed a guardrail engine that scores a pricing decision from each company's own closed-won and closed-lost history, the same structure a shop-bid quality score needs.</div>
+      <div class="line">At <b>Sensata</b>, I built the Bleeders and Leakers dashboard from scratch, ranking 1,200 opportunities against a $627M target when no existing tool answered the question.</div>
+      <div class="line">At <b>Pixis</b>, I ran an 8-client, $15K-$90K/month portfolio where the same problem showed up as vendor quality versus price, and fixed it account by account.</div>
+    </div>
+  </div>
+  <div class="bridge" style="margin-top: 14pt; background: #f0fdfa; border-left: 4pt solid #0f766e; padding: 11pt 16pt;">
+    <div class="t" style="font-size: 10.5pt; color: #115e59; line-height: 1.46; font-weight: 600;">The through-line: every scoring model I have built started from "what are we actually optimizing for," not from the data that happened to be easiest to pull.</div>
+  </div>
+  <div class="brand">BUSINESS OPERATIONS PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Structured thinker: you break ambiguous problems into clear hypotheses before touching data."</div></div>
+      <div class="quote"><div class="q">"Build: scope, validate and pursue new levers... testing new growth channels, launching new partnerships."</div></div>
+      <div class="quote"><div class="q">"Analytically strong (comfortable with SQL or Python)... your instinct is to ask what are we trying to solve."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Hypothesis before data:</b> at Sensata, every opportunity in the Bleeders and Leakers program started as a hypothesis tested against competitive and willingness-to-pay data before a dollar moved.</div></div>
+      <div class="proof"><div class="p"><b>New partnership levers:</b> PriceKeel exists because I scoped, validated and built a new pricing lever from zero, then sold it to RevOps and Finance teams as a partner, not a vendor.</div></div>
+      <div class="proof"><div class="p"><b>SQL and Python, not a learning curve:</b> the KPI framework for a Sensata product launch was built directly in SQL and GA4 across 50K+ connected devices.</div></div>
+      <div class="proof"><div class="p"><b>Owns the outcome:</b> carries P&amp;L and revenue targets today at Applied Materials and at PriceKeel, not just the analysis that feeds someone else's number.</div></div>
+    </div>
+  </div>
+  <div class="brand">BUSINESS OPERATIONS PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Find the metric, build the model, then <span class="accent">own the number it produces.</span></h2>
+  <div class="lede">The same three-step pattern that would apply to a repair-shop bid-quality score: define what "good" means, build the model that scores it, then stay on the result instead of handing it off.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$433M Surfaced</div>
+      <div class="lbl">Dashboard Built From Scratch</div>
+      <div class="desc">1,200 pricing opportunities scored against a $627M target across 3 regions and 20 product lines, no existing tool to start from.</div>
+    </div>
+    <div class="stat">
+      <div class="n">Guardrail Engine</div>
+      <div class="lbl">PriceKeel, Built and Owned</div>
+      <div class="desc">An explainable score learned from each company's own closed-won and closed-lost deals, with an audit trail Finance can check.</div>
+    </div>
+    <div class="stat">
+      <div class="n">8 Clients, $15K-$90K/mo</div>
+      <div class="lbl">Vendor-Quality Portfolio, Pixis</div>
+      <div class="desc">Cut churn 50% by tracing each underperforming account to its real driver, then fixing that driver, not the symptom.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these sat in a slide deck. Each one was built, shipped, and stayed owned past the first version.</div>
+  <div class="brand">BUSINESS OPERATIONS PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month embedded in the Car Repair Shop Bids team looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Define what "a good bid" means</div>
+      <div class="body">Pull existing bid, win-rate and comeback-repair data, structure the hypothesis on what should score a shop higher than a raw low price, before building anything.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Sensata dashboard, size what is known before building what is missing.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Build the bid-quality scoring model</div>
+      <div class="body">In SQL and Python, build the scoring model and design the experiment that tests it against a live slice of bids, working directly with Product and Growth on the rollout.</div>
+      <div class="why"><strong>Why now:</strong> the same guardrail-engine build I run at PriceKeel, applied to a marketplace instead of a deal desk.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Bring the recommendation and the next lever</div>
+      <div class="body">Present the scoring model's early read to product, growth and finance counterparts, with the next lever already scoped: a shop-side incentive tied to the same score.</div>
+      <div class="why"><strong>Why this fast:</strong> the same operating cadence I run today at Applied Materials, OKRs and weekly reviews that turn a model into a decision.</div>
+    </div>
+  </div>
+  <div class="brand">BUSINESS OPERATIONS PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to turn an ambiguous question into a model, then stay on it until it moves the number. I have already built that exact shape of model, more than once.</h2>
+  <div class="body">
+    <p>The structure half: a <strong>$627M-target dashboard built from scratch</strong> at Sensata, and a <strong>guardrail scoring engine</strong> built and owned at PriceKeel.</p>
+    <p>The ownership half: carrying P&amp;L targets today at both PriceKeel and Applied Materials, and a vendor-quality portfolio at Pixis where the fix came from tracing the real driver, not patching the symptom.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/jerry</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">BUSINESS OPERATIONS PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

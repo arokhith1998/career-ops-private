@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amgen Contracts and Pricing Strategy Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 32pt; font-weight: 800; color: #0f172a; line-height: 1.08; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.1pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 26pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.5in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Amgen Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Amgen Contracts and Pricing Strategy Manager</div>
+  <h1>A contract-pricing scenario is only as good as the margin discipline and the cross-functional model behind it. I have built both, inside a multi-$100M business unit.</h1>
+  <div class="sub">Margin recovery that moved $700K+ in two quarters, channel-contract repricing that lifted margins from 53% to 61%, and the cross-functional discipline that made both decisions stick.</div>
+  <div class="tags">
+    <div class="tag"><strong>$627M</strong> pricing-opportunity target tracked live in a Power BI dashboard I built at Sensata</div>
+    <div class="tag"><strong>$700K+</strong> margin recovered in two quarters by acting on that dashboard</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor margin lift from repricing a channel book under 2 quarters</div>
+    <div class="tag"><strong>Multimillion-dollar customer quotes</strong> shaped with senior executives and Finance</div>
+    <div class="tag"><strong>PriceKeel</strong> is the discount-governance tool I now build and run as founder</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/amgen</div>
+  </div>
+  <div class="brand">AMGEN CONTRACTS &amp; PRICING</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A multi-brand oncology portfolio prices and contracts in three places at once, and <span class="accent">most candidates have only run one of them.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>Where a contracting and pricing decision gets tested</h4>
+      <div class="line">Pre-deal analytics has to model coverage, profitability and contracting scenarios before a brand team commits, and the model only earns trust if Finance and Commercial can both audit the assumptions behind it.</div>
+      <div class="line">A multi-brand portfolio drifts from its pricing and contracting baseline differently brand by brand, so a leadership readout needs one consistent margin and scenario view, not three separate ones.</div>
+      <div class="line">Scenario planning and long-range forecasting are only useful if the model updates fast enough to keep pace with competitive and access shifts, not once a quarter.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, hands on</h4>
+      <div class="line">At <b>Sensata</b>, I built the Bleeders and Leakers dashboard that tracked $627M in pricing opportunity across 3 regions, 4 product families and 20 product lines, one consistent view instead of regional silos, surfacing $433M in margin gaps for leadership to prioritize.</div>
+      <div class="line">I partnered with senior executives on AP26 revenue models and multimillion-dollar customer quotes, the same pre-deal, cross-functional modeling discipline a contracting decision needs before it ships.</div>
+      <div class="line">As founder of <b>PriceKeel</b>, I build the audit trail that gives Finance an explainable record behind every pricing exception, the governance habit that keeps a scenario model trusted past the first review.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Margin-recovery analytics, multi-line scenario modeling and cross-functional governance are three different muscles. I have built each one, and I have built the tool that connects them.</div>
+  </div>
+  <div class="brand">AMGEN CONTRACTS &amp; PRICING</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">What this seat covers, mapped to what I have run</div>
+  <h2>The title spans pre-deal analytics and contract execution on purpose. Here is where my proof sits against each half.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>Pre-deal analytics and scenario planning</h3>
+      <div class="proof"><div class="p"><b>Pre-deal profitability analysis:</b> built the Bleeders and Leakers dashboard, modeling 1,200 pricing opportunities against a $627M target before committing resources to each one.</div></div>
+      <div class="proof"><div class="p"><b>Competitive scenario planning:</b> ran competitive benchmarking across 10+ key players to inform which price-realignment scenario to execute.</div></div>
+      <div class="proof"><div class="p"><b>Long-range forecasting:</b> built BU-wide Power BI price-increase models flagging where a change could lift profitability more than 50%.</div></div>
+    </div>
+    <div class="col">
+      <h3>Contracting, forecasting and execution</h3>
+      <div class="proof"><div class="p"><b>Contract pricing decisions:</b> repriced parts sold through distribution contracts, raising channel margin from 53% to 61% in under 2 quarters.</div></div>
+      <div class="proof"><div class="p"><b>Cross-functional execution:</b> shaped AP26 revenue models and multimillion-dollar customer quotes with Finance and Sales leadership.</div></div>
+      <div class="proof"><div class="p"><b>Governance and automation:</b> built PriceKeel's auditable guardrail engine and automate recurring pricing analysis with Claude AI agents at Applied Materials.</div></div>
+    </div>
+  </div>
+  <div class="brand">AMGEN CONTRACTS &amp; PRICING</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>One dashboard, one margin-recovery program, <span class="accent">one executive readout leadership acted on.</span></h2>
+  <div class="lede">The FY2026 Bleeders and Leakers Power BI dashboard tracked 1,200 pricing opportunities against a $627M target across 3 regions, 4 product families and 20 product lines, with win rate and stage-distribution reporting built in. It ran as the live view the Industrial BU's pricing and contracting program worked from every cycle, not a one-time report.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$627M</div>
+      <div class="lbl">Target Tracked Live</div>
+      <div class="desc">1,200 pricing opportunities across 3 regions, 4 product families and 20 product lines, with pipeline funnel and win-rate views.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin Gaps Surfaced</div>
+      <div class="desc">Flagged for leadership to prioritize by salesperson and product line, the same leakage signal a multi-brand pricing book needs surfaced.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin Recovered in 2 Quarters</div>
+      <div class="desc">The payoff of acting on the dashboard's own findings, including the 53% to 61% distributor margin lift that followed.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The same loop applies to a contracts and pricing strategy seat here: build the one view that shows where a brand's realized price or contract terms drift from the model, surface it for leadership, then close the loop with the next scenario.</div>
+  <div class="brand">AMGEN CONTRACTS &amp; PRICING</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">How I would ramp into this seat</div>
+  <h2>A realistic first year for a Contracts and Pricing Strategy Manager, built from how I actually ramped at Sensata and PriceKeel.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">First 90 Days</div>
+      <div class="ttl">Learn the brands, meet the owners of the number</div>
+      <div class="body">Map the current pricing and contracting scenarios across the LVL oncology brands, and sit with Value Strategy, Commercial and Finance to find where each team's definition of a strong scenario already disagrees.</div>
+      <div class="why"><strong>Why this is realistic:</strong> it is the same opening move behind the Sensata dashboard, align the definition first, then build the view everyone trusts.</div>
+    </div>
+    <div class="card">
+      <div class="label">Months 4 to 6</div>
+      <div class="ttl">Ship the first scenario model or readout</div>
+      <div class="body">Build the first consistent pre-deal and margin scenario view across the brand portfolio, with a before and after read on the contracting decision it informs.</div>
+      <div class="why"><strong>Why now:</strong> the same research-then-ship sequence that repriced Sensata's distribution contracts and lifted channel margin 53% to 61%.</div>
+    </div>
+    <div class="card">
+      <div class="label">Months 7 to 12</div>
+      <div class="ttl">Own the cross-functional governance layer</div>
+      <div class="body">Stand up the recurring scenario and margin-tracking view that Value Strategy, Finance, Commercial and Legal all work from, with automation covering the refresh.</div>
+      <div class="why"><strong>Why this sticks:</strong> it is PriceKeel's guardrail engine in miniature, built once, trusted repeatedly.</div>
+    </div>
+  </div>
+  <div class="brand">AMGEN CONTRACTS &amp; PRICING</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>Amgen's oncology portfolio needs contracting and pricing scenarios that move with brand strategy, not behind it. I have built that discipline and recovered real margin doing it.</h2>
+  <div class="body">
+    <p>The core proof is two sided: <strong>$700K+ recovered</strong> in two quarters from a $627M margin-recovery dashboard I built myself, and the cross-functional discipline, AP26 revenue models and multimillion-dollar customer quotes aligned with Finance and Sales leadership, that makes a contracting decision stick.</p>
+    <p>PriceKeel is what connects them: the discount-governance tool I now build and run as founder, built from having sat on both sides of a pricing and contracting decision.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/amgen</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">AMGEN CONTRACTS &amp; PRICING</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
