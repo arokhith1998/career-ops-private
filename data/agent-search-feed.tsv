@@ -1,14 +1,16 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent	websearch-agent	Elevation Capital (portfolio)	Chief of Staff	Bengaluru, India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893.md					role:chief_of_staff
-websearch-agent	websearch-agent	Michael Page (client)	Chief of Staff (GTM, AI)	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727					role:chief_of_staff
-websearch-agent	websearch-agent	Clinikally (YC S22)	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff					role:chief_of_staff
-websearch-agent	websearch-agent	Enerjazz (YC S21)	Chief of Staff	Delhi NCR, India	https://www.workatastartup.com/jobs/83448					role:chief_of_staff
-websearch-agent	websearch-agent	Gushwork	Founder's Office (New Products)	India	https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4/apply					role:founders_office
-websearch-agent	websearch-agent	ZenTrades	Chief of Staff	Pune, India	https://www.iimjobs.com/j/zentrade-chief-of-staff-iit-iim-bits-isb-1646881					role:chief_of_staff
-websearch-agent	websearch-agent	StarApps Studio	Chief of Staff	Pune, India	https://cutshort.io/job/Chief-of-Staff-Pune-StarApps-Studio-f1DqiONL					role:chief_of_staff
-websearch-agent	websearch-agent	Velocity Services	Chief of Staff	Bengaluru, India	https://cutshort.io/job/Chief-of-Staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ					role:chief_of_staff
-websearch-agent	websearch-agent	Qrata (agency)	Chief of Staff	Bengaluru/Noida/Gurugram, India	https://cutshort.io/job/Chief-of-staff-Bengaluru-Bangalore-Noida-Gurugram-Qrata-jgGMaose					role:chief_of_staff
-websearch-agent	websearch-agent	Collate	Product Manager	San Francisco, CA	https://jobs.lever.co/collate/accdd901-bb45-40ab-af3b-9e8ed775dfb8/apply					role:product
-websearch-agent	websearch-agent	Leo Berwick	Chief of Staff	India	https://ats.rippling.com/leoberwick/jobs/b746a21c-5cdc-4bd3-9b7f-cd2d1e856c17					role:chief_of_staff
-websearch-agent	websearch-agent	ElevenLabs	Chief of Staff - India	India	https://www.workingnomads.com/jobs/chief-of-staff-india-elevenlabs					role:chief_of_staff
-websearch-agent	websearch-agent	Chtrbox	Chief of Staff	India	https://www.iimjobs.com/j/chtrbox-chief-of-staff-1716494					role:chief_of_staff
+websearch-agent	websearch-agent	Clinikally	Chief of Staff		https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff
+websearch-agent	websearch-agent	Enterpret	Founder's Office, Chief of Staff to the CEO		https://wellfound.com/jobs/4493418-founder-s-office-chief-of-staff-to-the-ceo
+websearch-agent	websearch-agent	Qureos	Head of Growth	India (remote)	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth
+websearch-agent	websearch-agent	Unnati	Head of Growth	Bangalore	https://cutshort.io/job/Head-of-Growth-Bangalore-Unnati-LbKtG2W9
+websearch-agent	websearch-agent	Merito	Head of Growth for India	Bengaluru / Navi Mumbai	https://cutshort.io/job/Head-of-Growth-for-India-Bengaluru-Bangalore-Navi-Mumbai-Merito-5XTGgWSL
+websearch-agent	websearch-agent	Gushwork	Founder's Office (New Products)		https://jobs.lever.co/gushwork/bdcb4767-be80-428a-8455-b9eddc0008c4/apply
+websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram	https://careers.kula.ai/zamp-ai/14858/
+websearch-agent	websearch-agent	Inspektlabs	Founder's Office		https://jobs.techstars.com/companies/inspektlabs/jobs/65640295-founder-s-office
+websearch-agent	websearch-agent	Pretture	Founder's Office	Mumbai	https://wellfound.com/jobs/4970041-founder-s-office
+websearch-agent	websearch-agent	Ness	Head, Strategic Initiatives (CEO's Office)	Bangalore	https://jobs.jobvite.com/ness/job/oqBWzfwg
+websearch-agent	websearch-agent	Ness	Manager/Senior Manager, Strategic Initiatives (CEO Office)	Bangalore	https://jobs.jobvite.com/ness/job/opBWzfwf
+websearch-agent	websearch-agent	Stirring Minds	Entrepreneur in Residence	Delhi	https://internshala.com/job/detail/entrepreneur-in-residence-job-in-delhi-at-stirring-minds1729764596
+websearch-agent	websearch-agent	Checkr	Senior Pricing Strategy Manager	San Francisco, CA	https://job-boards.greenhouse.io/checkr/jobs/8384206
+websearch-agent	websearch-agent	Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply
+websearch-agent	websearch-agent	Finch	Product Marketing Manager	San Francisco, CA / New York, NY	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35

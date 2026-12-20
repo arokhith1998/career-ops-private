@@ -1,42 +1,40 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-simplify	simplify	Jerry	Product Manager-in-Training	Palo Alto, CA	https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true	1797638400	0.46			Product
-zapply-ng	zapply-ng	Ford Motor Company	Technical Product Manager	United States	https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75486?utm_source=zapply	1797591741	1.00			New Grad
-zapply-ng	zapply-ng	HPE	AIOps Product Manager Graduate	Sunnyvale, California, United...	https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2?utm_source=zapply	1797418941	3.00			New Grad
-board:ashby	board:ashby	Modal	Growth Marketing, Inference	San Francisco	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	2026-12-18	1.5			
-board:ashby	board:ashby	Modal	Product Marketing Manager	San Francisco	https://jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc	2026-12-18	1.5			
-board:ashby	board:ashby	Harvey	Senior/Staff Product Manager, Billing and Insights	San Francisco	https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87	2026-12-18	1.5			
-linkedin	linkedin	PhoenixAI (the original creator of the StarRocks Project)	Product Marketing Manager	Menlo Park, CA	https://www.linkedin.com/jobs/view/4504154909	2026-12-18	1.46			
-linkedin	linkedin	Canals	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4504182172	2026-12-18	1.46			
-linkedin	linkedin	Within	Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4504306369	2026-12-19	0.46			
-linkedin	linkedin	Lam Research	Sr. Mgr, Product Marketing	Fremont, CA	https://www.linkedin.com/jobs/view/4487356456	2026-12-19	0.46			
-linkedin	linkedin	Illumio	Sr. Product Marketing Manager, Segmentation	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4503301685	2026-12-18	1.46			
-linkedin	linkedin	TikTok	Industry Operations Manager - Go-To-Market - NA	San Jose, CA	https://www.linkedin.com/jobs/view/4502990108	2026-12-18	1.46			
-linkedin	linkedin	Applied Materials	Product Marketing V	Santa Clara, CA	https://www.linkedin.com/jobs/view/4502557308	2026-12-18	1.46			
-linkedin	linkedin	Google	Senior Product Manager, Google Global Infrastructure	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4495079497	2026-12-18	1.46			
-linkedin	linkedin	ServiceNow	Sr Deal Desk Manager - Deal Desk	Santa Clara, CA	https://www.linkedin.com/jobs/view/4504303814	2026-12-19	0.46			
-linkedin	linkedin	Google	Global Solutions Senior Associate, Go-To-Market	San Francisco, CA	https://www.linkedin.com/jobs/view/4478490583	2026-12-18	1.46			
-linkedin	linkedin	Visa	Manager, Sales Operations – Global CMS Sales & Commercial Operations	San Francisco, CA	https://www.linkedin.com/jobs/view/4504138573	2026-12-18	1.46			
-linkedin	linkedin	ServiceNow	Senior Manager, Global Field Sales Operations – Strategy & Programs	San Francisco, CA	https://www.linkedin.com/jobs/view/4504176237	2026-12-18	1.46			
-linkedin	linkedin	Orchard	Sales Operations Engineer	San Francisco, CA	https://www.linkedin.com/jobs/view/4455864317	2026-12-19	0.46			
-linkedin	linkedin	Sendbird	GTM Engineer, Sales Operations	San Mateo, CA	https://www.linkedin.com/jobs/view/4488120149	2026-12-18	1.46			
-linkedin	linkedin	CFS	Senior Analyst: Pricing & Analytics	San Francisco, CA	https://www.linkedin.com/jobs/view/4503332912	2026-12-19	0.46			
-linkedin	linkedin	Jerry	Senior Associate, Business Operations (growth-stage startup)	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4503330553	2026-12-19	0.46			
-linkedin	linkedin	Rippling	Product Manager, Growth Platform (Cross-Sell Marketing)	San Francisco, CA	https://www.linkedin.com/jobs/view/4487574169	2026-12-18	1.46			
-linkedin	linkedin	Eve	Revenue Operations, Customer & Solutions Engineering	United States	https://www.linkedin.com/jobs/view/4504183051	2026-12-19	0.46			
-linkedin	linkedin	Hadrian	Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4502526892	2026-12-18	1.46			
-linkedin	linkedin	Veeva Systems	Product Manager - Veeva QMS - AI	Pleasanton, CA	https://www.linkedin.com/jobs/view/4503354847	2026-12-19	0.46			
-linkedin	linkedin	Affirm	Staff Product Manager, Open Banking	San Jose, CA	https://www.linkedin.com/jobs/view/4503303084	2026-12-18	1.46			
-linkedin	linkedin	Amazon Web Services (AWS)	Senior Product Manager - Technical, AFX	Santa Clara, CA	https://www.linkedin.com/jobs/view/4504143510	2026-12-18	1.46			
-linkedin	linkedin	Okta	Senior Product Manager, AI Products (Auth0)	San Francisco, CA	https://www.linkedin.com/jobs/view/4485531683	2026-12-18	1.46			
-linkedin	linkedin	Uber	Sr. Product Manager - Delivery Experience	San Francisco, CA	https://www.linkedin.com/jobs/view/4442752472	2026-12-18	1.46			
-linkedin	linkedin	Anthropic	Product Manager, Claude Science	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4503340475	2026-12-19	0.46			
-linkedin	linkedin	Abby Care	Senior Product Manager, AI Clinical Care	San Francisco, CA	https://www.linkedin.com/jobs/view/4478833663	2026-12-18	1.46			
-linkedin	linkedin	ServiceNow	Staff Inbound Product Manager, Agentic Tooling	Santa Clara, CA	https://www.linkedin.com/jobs/view/4503782402	2026-12-18	1.46			
-linkedin	linkedin	Kaseya	Staff Product Manager, Cyber Resilience Platform	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4468002118	2026-12-18	1.46			
-linkedin	linkedin	Andreessen Horowitz	Partner 18, Product Manager, Global Partnerships	San Francisco, CA	https://www.linkedin.com/jobs/view/4488044200	2026-12-18	1.46			
-linkedin	linkedin	Visa	Visa Pay Sr. Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4504191418	2026-12-19	0.46			
-linkedin	linkedin	Jerry	Senior Product Manager, Retention (5M to 50M users)	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4503343087	2026-12-19	0.46			
-linkedin	linkedin	Intuit	Staff Product Manager, Buy Now Pay Later	Mountain View, CA	https://www.linkedin.com/jobs/view/4470474285	2026-12-18	1.46			
-linkedin	linkedin	Kaiser Permanente	GTM Strategy and Marketing Integration Leader, Marketing Consultant VI	Oakland, CA	https://www.linkedin.com/jobs/view/4502926741	2026-12-18	1.46			
-linkedin	linkedin	Fieldwire by Hilti	Growth Marketing Manager, CrewCenter	San Francisco, CA	https://www.linkedin.com/jobs/view/4503324997	2026-12-19	0.46			
-websearch-agent	websearch-agent	ZenTrades	Chief of Staff	Pune, India	https://www.iimjobs.com/j/zentrade-chief-of-staff-iit-iim-bits-isb-1646881					role:chief_of_staff
+zapply-ng	zapply-ng	Ford Motor Company	Technical Product Manager	United States	https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75486?utm_source=zapply	1797574175	2.00			New Grad
+board:ashby	board:ashby	Demandbase	Lead Product Manager, Platform (Orchestration & AI)	San Francisco, California	https://jobs.ashbyhq.com/demandbase/67ada533-3bd1-4127-94ed-1d0ca0bf75eb	2026-08-21	121.3			
+board:greenhouse	board:greenhouse	Workato	Senior Product Manager (Enterprise MCP/AI Control Plane)	Palo Alto, California	https://www.workato.com/careers?gh_jid=8676108002#open-roles	2026-12-11	9.3			
+board:greenhouse	board:greenhouse	Databricks	Staff Product Manager, Agentic AI Applications	Mountain View, California; San Francisco, California	https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002	2026-12-16	4.3			
+board:lever	board:lever	ModelN	Sr. Manager, Revenue Management Services (Medicaid Operations)	Remote, US	https://jobs.lever.co/modeln/32d1bf28-1d95-45d8-a2e8-2ba72bf1d32e	2026-11-04	46.3			
+board:ashby	board:ashby	Modal	Growth Marketing, Inference	San Francisco	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	2026-12-18	2.3			
+board:ashby	board:ashby	Modal	Product Marketing Manager	San Francisco	https://jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc	2026-12-18	2.3			
+board:ashby	board:ashby	Harvey	Senior/Staff Product Manager, Billing and Insights	San Francisco	https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87	2026-12-18	2.3			
+board:greenhouse	board:greenhouse	Robinhood	Senior Product Manager, Capital Markets	Menlo Park, CA; New York, NY	https://boards.greenhouse.io/robinhood/jobs/8204521?t=gh_src=&gh_jid=8204521	2026-12-15	5.3			
+linkedin	linkedin	ASML	Senior Product Marketing Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4462016785	2026-12-19	1.26			
+linkedin	linkedin	Amgen	Contracts and Pricing Strategy - Manager	United States	https://www.linkedin.com/jobs/view/4503976397	2026-12-19	1.26			
+linkedin	linkedin	Affirm	Senior Product Manager, Credit & Pricing	Palo Alto, CA	https://www.linkedin.com/jobs/view/4434194403	2026-12-19	1.26			
+linkedin	linkedin	Monolithic Power Systems	SSD Product Marketing Engineer	San Jose, CA	https://www.linkedin.com/jobs/view/4280234667	2026-12-19	1.26			
+linkedin	linkedin	Remote Hunter	Pricing Analyst - MAC - Remote	United States	https://www.linkedin.com/jobs/view/4503378467	2026-12-19	1.26			
+linkedin	linkedin	Evlo AI	Revenue Operations Analyst	San Francisco, CA	https://www.linkedin.com/jobs/view/4503382377	2026-12-19	1.26			
+linkedin	linkedin	Veeva Systems	Product Manager - Veeva QMS - AI	Pleasanton, CA	https://www.linkedin.com/jobs/view/4503354847	2026-12-19	1.26			
+linkedin	linkedin	Pinterest	Sr. Product Manager, Ads Quality Delivery	Palo Alto, CA	https://www.linkedin.com/jobs/view/4479726586	2026-12-19	1.26			
+linkedin	linkedin	Coinbase	Product Manager II, Payment Experiences	San Francisco, CA	https://www.linkedin.com/jobs/view/4488095400	2026-12-19	1.26			
+linkedin	linkedin	Affirm	Senior Product Manager, Credit & Pricing	San Francisco, CA	https://www.linkedin.com/jobs/view/4434300199	2026-12-19	1.26			
+linkedin	linkedin	Intuit	Staff Product Manager - QuickBooks Workforce (Benefits & Insurance)	Mountain View, CA	https://www.linkedin.com/jobs/view/4471458032	2026-12-19	1.26			
+linkedin	linkedin	NVIDIA	Data Analytics CPU Workload Performance Product Manager	Santa Clara, CA	https://www.linkedin.com/jobs/view/4479190806	2026-12-19	1.26			
+linkedin	linkedin	Superhuman	Senior Product Manager, B2B Growth	San Francisco, CA	https://www.linkedin.com/jobs/view/4484626530	2026-12-19	1.26			
+linkedin	linkedin	Applied Intuition	Hardware Product Manager	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4478485502	2026-12-19	1.26			
+linkedin	linkedin	Cisco	Technical Product Manager - Support / TAC	San Jose, CA	https://www.linkedin.com/jobs/view/4488456326	2026-12-19	1.26			
+linkedin	linkedin	Prana (YC W26)	Product Manager, Patient Experience	San Francisco, CA	https://www.linkedin.com/jobs/view/4503392429	2026-12-20	0.26			
+linkedin	linkedin	Plaud	Staff Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4452729078	2026-12-19	1.26			
+linkedin	linkedin	PayJoy	Senior Product Manager Trust and Safety	San Francisco, CA	https://www.linkedin.com/jobs/view/4444205276	2026-12-19	1.26			
+linkedin	linkedin	Quince	Staff Product Manager - Search, Discovery, Personalization	Palo Alto, CA	https://www.linkedin.com/jobs/view/4486790796	2026-12-19	1.26			
+linkedin	linkedin	Waymo	Growth Marketing Strategy Lead	Mountain View, CA	https://www.linkedin.com/jobs/view/4479398054	2026-12-19	1.26			
+linkedin	linkedin	Flexhire	Lead Product Marketing Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4503378754	2026-12-19	1.26			
+linkedin	linkedin	You.com	Technical Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4425927157	2026-12-19	1.26			
+linkedin	linkedin	Beckman Coulter Life Sciences	Field Marketing Manager, BioPharma North America	San Jose, CA	https://www.linkedin.com/jobs/view/4469354237	2026-12-19	1.26			
+linkedin	linkedin	Linktree	Senior Product Marketing Manager, Growth	San Francisco, CA	https://www.linkedin.com/jobs/view/4469487325	2026-12-19	1.26			
+linkedin	linkedin	Flexhire	Lead Product Marketing Manager	Palo Alto, CA	https://www.linkedin.com/jobs/view/4503390278	2026-12-19	1.26			
+linkedin	linkedin	NVIDIA	Senior Partner Marketing Manager - ISV	Santa Clara, CA	https://www.linkedin.com/jobs/view/4440297537	2026-12-19	1.26			
+linkedin	linkedin	Blacksmith Agency	Growth Marketing Manager (Remote, San Diego)	United States	https://www.linkedin.com/jobs/view/4504376273	2026-12-19	1.26			
+linkedin	linkedin	Blacksmith Agency	Growth Marketing Manager (Remote, Sacramento)	United States	https://www.linkedin.com/jobs/view/4504375408	2026-12-19	1.26			
+websearch-agent	websearch-agent	Pretture	Founder's Office	Mumbai	https://wellfound.com/jobs/4970041-founder-s-office					
+websearch-agent	websearch-agent	Stirring Minds	Entrepreneur in Residence	Delhi	https://internshala.com/job/detail/entrepreneur-in-residence-job-in-delhi-at-stirring-minds1729764596					
