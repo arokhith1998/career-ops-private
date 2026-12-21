@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Appian Sales Operations Analyst Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 28pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d7f3ec 100%); }
+  .cover h1 { font-size: 27pt; max-width: 11.2in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #0f766e; max-width: 9.4in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #e6f7f2; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0b5a4f; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0f766e; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #e6f7f2; border-left: 4pt solid #0f766e; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0b5a4f; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 23pt; font-weight: 800; color: #0f766e; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d7f3ec 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Appian Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Appian Sales Operations Analyst</div>
+  <h1>This seat turns pipeline and bookings data into the number a sales leader acts on. I already run that loop end to end, from building the dashboard to closing what it surfaces.</h1>
+  <div class="sub">Salesforce, CRM and CPQ ownership, hypothesis-driven analysis, and AI-powered automation already built into how I report.</div>
+  <div class="tags">
+    <div class="tag"><strong>$433M margin gaps surfaced</strong> from a dashboard I built from zero at Sensata</div>
+    <div class="tag"><strong>$700K+ recovered</strong> in two quarters by closing what it found myself</div>
+    <div class="tag"><strong>CRM, CPQ and deal approvals</strong> I run today as founder of PriceKeel</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating my own forecasting at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/appian</div>
+  </div>
+  <div class="brand">SALES OPERATIONS PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>The posting asks for someone who turns Salesforce data into pipeline health and quota attainment a leader can act on, <span class="accent">not a dashboard that sits unread.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What that actually requires</h4>
+      <div class="line">Ownership of the reporting loop end to end: pull the data, analyze productivity and conversion trends, and bring a recommendation to sales leadership, not a request ticket passed to a BI team.</div>
+      <div class="line">Fluency with the tools this actually runs on: Salesforce, advanced Excel and Google Sheets, with Tableau or Looker as the stretch, all applied to real quota and forecasting decisions.</div>
+      <div class="line">AI-powered automation built into the workflow, not bolted on after: the posting names it directly as part of the role, not a nice-to-have.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">At <b>Sensata</b>, I built the Bleeders and Leakers Power BI dashboard from nothing, segmenting 1,200 opportunities by win rate, avg $/win and stage, then closed $700K+ of what it surfaced myself.</div>
+      <div class="line">At <b>PriceKeel</b>, I run the CRM and CPQ, forecast and pipeline reviews, and deal approvals myself, the exact system a bookings and quota-attainment report is built on top of.</div>
+      <div class="line">At <b>Applied Materials</b>, I automate my own recurring forecasting and reporting with AI agents built on Claude, the same automation habit this role is designed around.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: every pipeline number I have reported, I have also been accountable for moving, and AI already does real work in how I get there.</div>
+  </div>
+  <div class="brand">SALES OPERATIONS PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own sales performance reporting: pipeline health, bookings trends, quota attainment."</div></div>
+      <div class="quote"><div class="q">"Analyze productivity, conversion, and opportunity trends; build AI automation and workflows."</div></div>
+      <div class="quote"><div class="q">"Partner with sales leadership on dashboards, forecasting and territory planning; convert Salesforce data into KPIs."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Sensata, the dashboard from zero:</b> 1,200 pricing opportunities against a $627M target across 3 regions and 20 product lines, with win rate, avg $/win and stage distribution by salesperson.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, owning the close:</b> did not stop at the finding. Built the case on competitive and willingness-to-pay data and closed each opportunity myself for $700K+ in two quarters.</div></div>
+      <div class="proof"><div class="p"><b>PriceKeel, the CRM/CPQ system itself:</b> set up and run the CRM, CPQ, forecast and pipeline reviews, and deal approvals that a bookings dashboard like this one reports on.</div></div>
+      <div class="proof"><div class="p"><b>Applied Materials, AI-powered automation:</b> agents built on Claude automate my own recurring forecasting, the exact habit named in the posting.</div></div>
+    </div>
+  </div>
+  <div class="brand">SALES OPERATIONS PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>Build the dashboard, find what it surfaces, then <span class="accent">close it instead of handing off the finding.</span></h2>
+  <div class="lede">The same pattern this role asks for, measured twice: a pipeline model built from scratch, and a result someone else was accountable for.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin Gaps Surfaced</div>
+      <div class="desc">From a Power BI dashboard built from zero, segmenting 1,200 pricing opportunities against a $627M target across 3 regions and 20 product lines.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin Recovered, Two Quarters</div>
+      <div class="desc">Closed each opportunity myself: competitive and willingness-to-pay data built the case, and I carried it through to the number.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Distributor Margins Raised</div>
+      <div class="desc">Partnered with senior executives on revenue models and multimillion-dollar customer quotes, backed by benchmarking across 10+ competitors.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of this was a report handed off to someone else to act on. Each number above is one I defined, built the model for, and then closed myself.</div>
+  <div class="brand">SALES OPERATIONS PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month owning Appian's sales ops reporting looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map pipeline health and bookings to the current gaps</div>
+      <div class="body">Pull current pipeline, bookings and quota-attainment data from Salesforce and sit with sales leadership to find where reporting is lagging the real conversion and productivity trends.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind the Sensata dashboard. The real gap shows up in the data before anyone has named it as one problem.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Stand up the first AI-assisted automation</div>
+      <div class="body">Build the first automation or agent that removes a manual step from pulling or reconciling Salesforce data, whichever is the current bottleneck, and run it against a live reporting cycle.</div>
+      <div class="why"><strong>Why now:</strong> the same habit that automates my own forecasting at Applied Materials and runs CRM/CPQ at PriceKeel today.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Bring territory planning its first real trendline</div>
+      <div class="body">Deliver one clean trendline, pipeline health or quota attainment by territory, moving in the right direction, with the next test already queued behind it.</div>
+      <div class="why"><strong>Why this fast:</strong> a clean number beats a plan. Every role on my resume has been measured by the metric moving, not the dashboard existing.</div>
+    </div>
+  </div>
+  <div class="brand">SALES OPERATIONS PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to turn Salesforce data into a number sales leadership acts on, with AI doing real work in that loop. I have already run that pattern end to end.</h2>
+  <div class="body">
+    <p>The core proof is Sensata: <strong>$433M</strong> in margin gaps surfaced from a dashboard built from zero, and <strong>$700K+</strong> recovered in two quarters because I closed each opportunity myself instead of handing off the finding.</p>
+    <p>What is harder to find is someone who already runs the CRM and CPQ system itself, not just the report on top of it. As founder of PriceKeel I set up and run CRM, CPQ, forecast reviews and deal approvals today, and I automate my own forecasting at Applied Materials with agents built on Claude.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/appian</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">SALES OPERATIONS PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
