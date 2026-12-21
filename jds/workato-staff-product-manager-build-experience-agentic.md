@@ -1,18 +1,23 @@
-# Staff Product Manager (Build Experience - Agentic)
+# Workato - Staff Product Manager (Build Experience - Agentic)
 
 **Company:** Workato
-**Location:** Palo Alto, California
-**URL:** https://www.workato.com/careers?gh_jid=8326092002#open-roles
-**Req ID:** 2468
-**Posted:** 2025-12-17
-**Comp:** Not specified in posting
-**Track:** us
+**Title:** Staff Product Manager (Build Experience - Agentic)
+**URL:** https://www.linkedin.com/jobs/view/4425988979
+**Req/Posting ID:** Workato req 2468 (LinkedIn job id 4425988979)
+**Track:** us | **Visa gate:** required | **Extracted:** 2026-12-21
+**Extraction method:** LinkedIn jobs-guest posting API, no login required.
+**Location(s):** Palo Alto, CA
+**Posted:** "20 hours ago"
+**Comp Band Stated:** Not stated
 
-## Experience required
-7+ years in Product Management.
+## Work Authorization / Sponsorship / Citizenship / Clearance
 
-## Work authorization / sponsorship language
-No statement on work authorization, sponsorship, citizenship, or clearance. Degree language: "Bachelor's degree or equivalent experience."
+Not mentioned in the posting. Degree: "Bachelor's degree or equivalent experience."
 
-## JD summary
-Workato seeks a Staff Product Manager to own the build experience for Agent Studio, how customers create, configure, and iterate on AI agents within Workato: define/own/transform the builder experience for agents used in recipes; work closely with PMs owning recipe editor, knowledge base, platform infrastructure; spend significant time with customers understanding where they get stuck; drive product lifecycle (ideation, design, prioritization, delivery, adoption); articulate product differentiation to stakeholders; define key metrics. Nice to have: design background, low-code/no-code or IDE-like tool experience, serving both technical and non-technical users.
+## Job Description (summarized)
+
+Owns the build experience for Agent Studio (where customers create/configure/iterate AI agents). Balances AI capability against usability for business technologists. Defines/improves agent-building and recipe usage, aligns with PMs for recipe editor/knowledge base/platform infrastructure, spends significant time with customers, owns product lifecycle/success metrics.
+
+Requirements: 7+ years of product management; experience with builder/workflow tools; track record simplifying complex products; familiarity with AI concepts (RAG, prompting, evaluation). Nice-to-haves: design background, low-code platform experience.
+
+Note: 7+ years stated requirement exceeds the US-track max_years=6 cap.
