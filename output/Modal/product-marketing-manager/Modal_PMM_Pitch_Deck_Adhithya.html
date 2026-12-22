@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Modal Product Marketing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0e6e4e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 28pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0e6e4e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.8in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d7ecdf 100%); }
+  .cover h1 { font-size: 23pt; max-width: 11.6in; }
+  .cover .sub { font-size: 13.5pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.1pt; font-weight: 500; }
+  .tag strong { color: #0e6e4e; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 10pt; border-top: 1.5pt solid #0e6e4e; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0e6e4e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eaf7f0; border-left: 3pt solid #0e6e4e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0b5a3f; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0e6e4e; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eaf7f0; border-left: 4pt solid #0e6e4e; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0b5a3f; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0e6e4e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #0e6e4e; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0e6e4e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0e6e4e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0e6e4e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d7ecdf 100%); }
+  .close h2 { font-size: 24pt; max-width: 10.9in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.9in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0e6e4e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Modal Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Modal Product Marketing Manager</div>
+  <h1>Modal needs its narrative to stay clear and consistent across every surface while the product and the customer base both move faster than most teams can write.</h1>
+  <div class="sub">Positioning for technical buyers, launch strategy and sales enablement, proven on a product that also had to earn trust from engineers first.</div>
+  <div class="tags">
+    <div class="tag"><strong>$2M+</strong> first-year revenue from a GTM I owned end to end: positioning, pricing, channel, launch</div>
+    <div class="tag"><strong>+15%</strong> conversion lift turning engineering specs into value propositions for technical buyers</div>
+    <div class="tag"><strong>+30%</strong> rep win rate from sales enablement, decks and case studies I built for 50+ reps</div>
+    <div class="tag"><strong>30+</strong> customer interviews that shaped what the narrative said next</div>
+    <div class="tag"><strong>Claude AI agents</strong> - already using AI tools in the actual work, not just marketing them</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/modal</div>
+  </div>
+  <div class="brand">MODAL PMM</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Your posting names the real problem directly: a compelling story that becomes <span class="accent">harder to maintain as the product and customer base both evolve fast.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What makes that hard at this stage</h4>
+      <div class="line">Up 15x in a year and past $1B in run rate, Modal's product surface and its customer list are both changing month to month. A narrative written for last quarter's product reads stale to this quarter's buyer.</div>
+      <div class="line">The audience splits two ways at once: ML engineers who read copy for precision, and technical decision-makers who read it for proof. One writer has to hold both without sounding like two different companies.</div>
+      <div class="line">Sales needs collateral that answers the specific objection blocking a specific deal, not a generic one-pager, and that collateral has to be rebuilt as fast as the product it describes.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run through this exact loop</h4>
+      <div class="line">At <b>Sensata</b>, I owned GTM for a new product line across two continents while the line itself was still being defined, rewriting positioning as the product moved and landing a $2M+ first-year result.</div>
+      <div class="line">30+ interviews with OEMs and distributors kept that positioning honest against what engineers actually needed to hear, not what marketing assumed they wanted.</div>
+      <div class="line">Sales enablement built alongside that narrative, for 50+ reps, raised win rates 30%, proof that the copy held up once it reached a live deal.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">A Product Marketing Manager who can hold one consistent narrative while the product under it keeps changing is describing exactly the GTM motion I ran at Sensata and I am ready to run it again here.</div>
+  </div>
+  <div class="brand">MODAL PMM</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Product Marketing Manager opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Your writing will target ML engineers and technical buyers, so you'll need enough understanding to establish credibility with this audience."</div></div>
+      <div class="quote"><div class="q">"Partner with leadership on GTM strategy, messaging, and product launch strategy."</div></div>
+      <div class="quote"><div class="q">"Partner with Sales to understand what's blocking deals and translate that into sharper messaging and better collateral."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Credibility with technical buyers:</b> sized the semiconductor market and built value-based pricing with Sales and Engineering at Applied Materials, then at Sensata turned engineering specs into value propositions that lifted conversion 15%.</div></div>
+      <div class="proof"><div class="p"><b>GTM and launch strategy:</b> owned positioning, pricing, channel and launch for Sensata's new sensing products across North America and Europe, driving $2M+ first-year revenue.</div></div>
+      <div class="proof"><div class="p"><b>Sales partnership and collateral:</b> built sales enablement, decks and case studies for 50+ reps that raised win rates 30%, and kept enterprise case studies current at an AI platform, supporting a 20% lift in sales performance.</div></div>
+      <div class="proof"><div class="p"><b>Distribution across channels:</b> ran Paid Search and Paid Social across Google Ads, Microsoft Ads, Meta and LinkedIn, cutting CPA 25% while holding one consistent message across every channel.</div></div>
+    </div>
+  </div>
+  <div class="brand">MODAL PMM</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>The Sensata launch: <span class="accent">one narrative, two continents, a technical buyer who had to trust it first.</span></h2>
+  <div class="lede">Owned end to end as sensing products for North America and Europe, with the positioning rewritten as the product itself was still being defined, not handed a finished story to retell.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$2M+</div>
+      <div class="lbl">First-Year Revenue</div>
+      <div class="desc">From a GTM I owned top to bottom: positioning, pricing, channel and launch, the same scope this posting names.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+15%</div>
+      <div class="lbl">Conversion on Priority Launches</div>
+      <div class="desc">From turning engineering features into value propositions an engineer-literate buyer would actually act on.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+30%</div>
+      <div class="lbl">Rep Win Rate</div>
+      <div class="desc">From sales enablement and case studies built for 50+ reps, the content initiative this role is asked to drive.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The discipline behind every number above is 30+ customer interviews with OEMs and distributors, the same discovery habit that would keep Modal's narrative anchored to what ML engineers and technical buyers say in the room, not what a deck assumes.</div>
+  <div class="brand">MODAL PMM</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on Modal's narrative looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Sit with Sales on live deals</div>
+      <div class="body">Shadow a handful of active deals to hear, in the customer's own words, what is blocking them and which pieces of messaging already land versus which collateral reps are improvising around.</div>
+      <div class="why"><strong>Why first:</strong> the same instinct behind 30+ OEM and distributor interviews that shaped Sensata's positioning before a single slide got rewritten.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship one sharper piece of collateral</div>
+      <div class="body">Take the single most common objection from Week 1 and rebuild the case study, deck or page that answers it, working directly with the Head of Product Marketing on where it sits in the narrative.</div>
+      <div class="why"><strong>Why now:</strong> the same sales-enablement motion that raised rep win rates 30% at Sensata, applied to a live objection instead of a hypothetical one.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Draft the next launch's positioning</div>
+      <div class="body">Pair with the engineering and product side of the next launch early enough to write positioning alongside the build, not after it ships, so copy and product stay in sync by default.</div>
+      <div class="why"><strong>Why this fast:</strong> positioning written after launch is always catching up; positioning written alongside it is the GTM motion behind the $2M+ Sensata result.</div>
+    </div>
+  </div>
+  <div class="brand">MODAL PMM</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You need one narrative to hold steady while the product under it keeps moving. I have already written that narrative once, for an audience that also had to trust the technical substance first.</h2>
+  <div class="body">
+    <p>The core proof is Sensata: a GTM I owned end to end, positioning rewritten as the product moved, <strong>$2M+ in first-year revenue</strong> and a <strong>15% conversion lift</strong> from writing for an engineer-literate buyer instead of a generic one.</p>
+    <p>The sales side of that same story, <strong>sales enablement that raised win rates 30%</strong> for 50+ reps, is the proof that the narrative did not just read well, it closed deals.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/modal</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">MODAL PMM</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

@@ -1,7 +1,7 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
 jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87	Harvey	Senior/Staff Product Manager, Billing and Insights	https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87	dropped	DROP:below-3.0	2026-12-19	2026-12-22	24	
 jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	Modal	Growth Marketing, Inference	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	queued		2026-12-19	2026-12-22	27	
-jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc	Modal	Product Marketing Manager	https://jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc	queued		2026-12-19	2026-12-22	26	
+jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc	Modal	Product Marketing Manager	https://jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc	built	BUILT	2026-12-19	2026-12-22	27	
 linkedin.com/jobs/view/4467128989	GigaDevice Semiconductor Inc.	Regional Marketing Manager	https://www.linkedin.com/jobs/view/4467128989	queued		2026-10-28	2026-12-22	50	
 linkedin.com/jobs/view/4505114738	Founding Teams	Head of Growth Marketing - AI startup	https://www.linkedin.com/jobs/view/4505114738	shortlisted		2026-12-22	2026-12-22	2	
 linkedin.com/jobs/view/4504577148	The Bridge Associates	Head of Growth-D2C	https://www.linkedin.com/jobs/view/4504577148	shortlisted		2026-12-22	2026-12-22	2	
@@ -16,7 +16,7 @@ block.xyz/careers/jobs/5517097008?gh_jid=5517097008	Block	Data Product Manager	h
 linkedin.com/jobs/view/4503656465	Waggle	Head of Growth Marketing	https://www.linkedin.com/jobs/view/4503656465	shortlisted		2026-12-22	2026-12-22	2	
 linkedin.com/jobs/view/4502581163	Kin	Manager, Actuarial Pricing	https://www.linkedin.com/jobs/view/4502581163	shortlisted		2026-12-22	2026-12-22	2	
 linkedin.com/jobs/view/4505152075	Genentech	Federal Pricing Manager	https://www.linkedin.com/jobs/view/4505152075	queued		2026-12-22	2026-12-22	8	
-fivetran.com/careers/job?gh_jid=8241064003	Fivetran	Senior Performance Marketing Manager	https://www.fivetran.com/careers/job?gh_jid=8241064003	queued		2026-12-22	2026-12-22	8	
+fivetran.com/careers/job?gh_jid=8241064003	Fivetran	Senior Performance Marketing Manager	https://www.fivetran.com/careers/job?gh_jid=8241064003	built	BUILT	2026-12-22	2026-12-22	9	
 linkedin.com/jobs/view/4502895510	XQtiv Consulting	Chief of Staff, Founder's office	https://www.linkedin.com/jobs/view/4502895510	queued		2026-12-22	2026-12-22	6	
 linkedin.com/jobs/view/4503653887	iMerit	Chief of Staff	https://www.linkedin.com/jobs/view/4503653887	shortlisted		2026-12-22	2026-12-22	2	
 linkedin.com/jobs/view/4479365404	SiTime	Product Marketing Manager | 1539	https://www.linkedin.com/jobs/view/4479365404	dropped	DROP:over-years-experience-10y-cap6	2026-12-22	2026-12-22	5	
@@ -741,7 +741,7 @@ linkedin.com/jobs/view/4494542019	CrowdStrike	Sr. Competitive Intelligence Analy
 amat.wd1.myworkdayjobs.com/external/job/santa-claraca/product-marketing-new-college-grad---masters-degree--santa-clara--ca-_r2633649	Applied Materials	Product Marketing New College Grad - Masters Degree (Santa Clara, CA)	https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Marketing-New-College-Grad---Masters-Degree--Santa-Clara--CA-_R2633649?utm_source=zapply	dropped	DROP:below-3.0	2026-12-22	2026-12-22	4	
 linkedin.com/jobs/view/4503136126	Palo Alto Networks	Lead, GTM Operations and Analytics (Unit 42)	https://www.linkedin.com/jobs/view/4503136126	dropped	DROP:over-years-experience-7y-cap6	2026-12-22	2026-12-22	3	
 linkedin.com/jobs/view/4503134156	Palo Alto Networks	Lead, Renewal Sales Operations	https://www.linkedin.com/jobs/view/4503134156	dropped	DROP:over-years-experience-8to10y-cap6	2026-12-22	2026-12-22	3	
-linkedin.com/jobs/view/4505107596	Rippling	Senior Revenue Operations & Strategy Manager	https://www.linkedin.com/jobs/view/4505107596	queued		2026-12-22	2026-12-22	4	
+linkedin.com/jobs/view/4505107596	Rippling	Senior Revenue Operations & Strategy Manager	https://www.linkedin.com/jobs/view/4505107596	built	BUILT	2026-12-22	2026-12-22	5	
 linkedin.com/jobs/view/4504441562	Haystack	Sales Operations Analyst	https://www.linkedin.com/jobs/view/4504441562	dropped	SKIP:hidden-employer (Haystack/wearehaystack is a UK tech-hiring marketplace/platform, not a direct employer; JD never names the real end employer, same pattern as the already-cached Haystack NO-BUILD entry in skip-list.tsv)	2026-12-22	2026-12-22	4	
 linkedin.com/jobs/view/4505164683	Flodesk	Senior Product Manager	https://www.linkedin.com/jobs/view/4505164683	dropped	DROP:below-3.0	2026-12-22	2026-12-22	4	
 linkedin.com/jobs/view/4503130249	Palo Alto Networks	Senior Product Manager (Cloud Networking- Quantum Safe Security)	https://www.linkedin.com/jobs/view/4503130249	dropped	SKIP:no-sponsorship-this-role (req-level wall, verbatim: "Is role eligible for Immigration Sponsorship? No... we will not sponsor applicants for work visas")	2026-12-22	2026-12-22	4	
