@@ -1,29 +1,45 @@
-# Sitetracker - Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)
+# Senior Product Marketing Manager - Sitetracker Scout (Agentic AI) - Sitetracker
 
 **Company:** Sitetracker
 **Title:** Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)
-**URL:** https://www.linkedin.com/jobs/view/4480065756
-**Req/Posting ID:** Not stated (LinkedIn job id 4480065756)
-**Posted Date:** Fetched 2026-10-23; LinkedIn relative tag "15 hours ago"
+**URL:** https://www.linkedin.com/jobs/view/4503542236
+**Req/Posting ID:** LinkedIn job id 4503542236
 **Location(s):** San Francisco, CA
-**Employment Type:** Full-time
-**Seniority (LinkedIn tag):** Not Applicable
-**Industries (LinkedIn tag):** Software Development and IT Services and IT Consulting
-**Comp Band Stated:** None stated
+**Posted Date:** "16 hours ago" (relative, fetched 2026-12-23), 30 applicants
+**Comp band:** $180,000.00/yr - $220,000.00/yr base
 **Track:** us | **Visa gate:** required
-**Source:** LinkedIn guest API (linkedin.com/jobs-guest/jobs/api/jobPosting/4480065756)
+**Source:** linkedin.com/jobs-guest/jobs/api/jobPosting/4503542236, extracted 2026-12-23
+**Liveness:** Full description and pay range present, Apply/Save buttons, no closed/expired notice. Confirmed live.
 
 ## Work authorization / sponsorship / citizenship / clearance / degree / grad-year sentences (verbatim)
-- None found. No sponsorship, citizenship, clearance, required-degree-field, or graduation-year language in the posting.
+- None found. No sponsorship, visa, citizenship, clearance, required-degree-field, or graduation-year sentence appears in the posting. The only AI/process-disclosure sentence present is: "We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information."
 
 ## Full JD Text
 
+Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)
+
+Sitetracker San Francisco, CA
+
+16 hours ago 30 applicants
+
+Apply Save
+
+Sitetracker provided pay range
+
+This range is provided by Sitetracker. Your actual pay will be based on your skills and experience, talk with your recruiter to learn more.
+
+Base pay range
+
+$180,000.00/yr - $220,000.00/yr
+
 The Opportunity
+
 Sitetracker is looking for a Senior Product Marketing Manager to help scale the go-to-market motion for Scout, our Agentic AI solution. Scout is gaining momentum in the market, and this role will sit at the intersection of Product, Sales, and Marketing to ensure we are positioning the platform effectively, supporting sales opportunities, and driving adoption across our customer base.
 
-This is a highly technical and commercially focused Product Marketing role. You'll need to understand the AI technology stack and translate complex capabilities into clear customer value-whether you're helping position Scout in an active sales opportunity, developing messaging for a new capability, enabling the sales organization, or responding to a rapidly changing competitive landscape.
+This is a highly technical and commercially focused Product Marketing role. You'll need to understand the AI technology stack and translate complex capabilities into clear customer value, whether you're helping position Scout in an active sales opportunity, developing messaging for a new capability, enabling the sales organization, or responding to a rapidly changing competitive landscape.
 
 What You'll Do
+
 You'll work directly with Sales to support active Scout opportunities, helping teams position the platform, communicate its value proposition, navigate objections, and engage executive stakeholders. At any given time, you may be partnering on 5-10 opportunities, giving you a direct connection to what customers are asking for and where our messaging is resonating.
 
 You'll own and evolve Scout's messaging pillars as the product and AI market continue to move quickly. Working closely with Product, you'll lead product marketing for new capabilities and translate technical functionality into differentiated messaging, sales enablement, and customer-facing value propositions.
@@ -81,5 +97,6 @@ Within 365 Days, You'll
 
 We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
 
-## Liveness check
-Live at time of fetch (2026-10-23). No applicant-count shown; no closed/expired tells, full description present.
+Seniority level: Not Applicable
+Employment type: Full-time
+Industries: Software Development and IT Services and IT Consulting

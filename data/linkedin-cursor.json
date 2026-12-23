@@ -1,22 +1,6 @@
 {
-  "cursor": 4,
+  "cursor": 12,
   "runs": [
-    {
-      "at": "2026-12-13T06:09:18.989Z",
-      "terms": [
-        "us:Deal Desk",
-        "india:Chief of Staff",
-        "india:Head of Growth",
-        "india:Founder's Office",
-        "india:CEO Office",
-        "india:Entrepreneur in Residence",
-        "us:Product Marketing Manager",
-        "us:Pricing Manager"
-      ],
-      "queries": 22,
-      "rows": 116,
-      "health": "ok"
-    },
     {
       "at": "2026-12-13T11:02:57.632Z",
       "terms": [
@@ -319,6 +303,22 @@
       ],
       "queries": 24,
       "rows": 100,
+      "health": "ok"
+    },
+    {
+      "at": "2026-12-23T11:03:02.065Z",
+      "terms": [
+        "us:Product Manager",
+        "us:Strategic Marketing",
+        "us:Market Strategy",
+        "us:Competitive Intelligence",
+        "us:Growth Marketing Manager",
+        "us:Deal Desk",
+        "india:Chief of Staff",
+        "india:Head of Growth"
+      ],
+      "queries": 28,
+      "rows": 184,
       "health": "ok"
     }
   ]

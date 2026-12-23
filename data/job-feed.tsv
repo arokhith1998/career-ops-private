@@ -1,22 +1,58 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-zapply-ng	zapply-ng	Google	Product Manager, New Verticals, DeepMind	United States	https://www.google.com/about/careers/applications/jobs/results/123871067281203910?utm_source=zapply					New Grad
-board:greenhouse	board:greenhouse	TogetherAI	Product Marketing Manager, Developer GTM	San Francisco	https://job-boards.greenhouse.io/togetherai/jobs/5332860007	2026-12-21	2.3			
-board:greenhouse	board:greenhouse	Databricks	Staff Product Manager, Security	San Francisco, California	https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002	2026-12-04	19.3			
-board:greenhouse	board:greenhouse	PagerDuty	Event Marketing Manager	San Francisco	https://job-boards.greenhouse.io/pagerduty/jobs/6293828004	2026-12-22	1.3			
-board:ashby	board:ashby	Drata	Senior Product Manager	Hybrid - San Francisco	https://jobs.ashbyhq.com/drata/2924d169-ecc5-4e83-80e4-06eb6123187a	2026-12-22	1.3			
-board:ashby	board:ashby	Modal	Growth Marketing, Inference	San Francisco	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	2026-12-18	5.3			
-board:greenhouse	board:greenhouse	Instacart	Senior Product Manager - Agentic Commerce	United States - Remote	https://instacart.careers/job/?gh_jid=8509099	2026-12-22	1.3			
-board:greenhouse	board:greenhouse	Instacart	Senior Product Manager - Agentic Commerce	Canada - Remote (ON, AB, BC, or NS Only)	https://instacart.careers/job/?gh_jid=8509125	2026-12-22	1.3			
-board:greenhouse	board:greenhouse	Nextdoor	Senior Product Marketing Manager	San Francisco, CA	https://about.nextdoor.com/careers-list/?gh_jid=8477959	2026-12-22	1.3			
-linkedin	linkedin	Karo Sambhav	Founder's Office, 1 - 3 years of experience	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4503567891	2026-12-23	0.26			
-linkedin	linkedin	Infotree Global Solutions	Senior Product Manager	Cupertino, CA	https://www.linkedin.com/jobs/view/4504484300	2026-12-22	1.26			
-linkedin	linkedin	US Tech Solutions	Marketing Manager (III)- #26-31965	San Francisco, CA	https://www.linkedin.com/jobs/view/4504454814	2026-12-22	1.26			
-linkedin	linkedin	EvenUp	Deal Desk Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4504639537	2026-12-23	0.26			
-linkedin	linkedin	Remote	Manager, Pricing & Monetization	United States	https://www.linkedin.com/jobs/view/4499602155	2026-12-23	0.26			
-linkedin	linkedin	Kin	Manager, Actuarial Pricing	United States	https://www.linkedin.com/jobs/view/4502581163	2026-12-22	1.26			
-linkedin	linkedin	PayPal	Lead Product Manager, Loyalty in New Markets	San Jose, CA	https://www.linkedin.com/jobs/view/4496533612	2026-12-22	1.26			
-linkedin	linkedin	OpenAI	Product Manager, Financial Engineering	San Francisco, CA	https://www.linkedin.com/jobs/view/4417161433	2026-12-22	1.26			
-linkedin	linkedin	11:11 Systems	Senior Analyst, Product Pricing	United States	https://www.linkedin.com/jobs/view/4504850149	2026-12-23	0.26			
-linkedin	linkedin	San Jose Sharks	Senior Manager, Lifecycle Marketing	San Jose, CA	https://www.linkedin.com/jobs/view/4504618498	2026-12-22	1.26			
-websearch-agent	websearch-agent	Michael Page (client)	CEO's Office | Fintech	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489			N/A - India track		CEO Office
-websearch-agent	websearch-agent	Firecrawl	Marketing Chief of Staff	San Francisco, CA (Hybrid) / Remote	https://builtin.com/job/marketing-chief-staff/7246145					chief_of_staff
+zapply-ng	zapply-ng	Applied Materials	Product Marketing IV	Santa Clara,CA	https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Marketing-IV_R2633167?utm_source=zapply	1798002139	0.25			New Grad
+zapply-ng	zapply-ng	Apple	Business Operations Project Manager, Marketplace Platforms & Technologies	Cupertino	https://jobs.apple.com/en-us/details/200702588/business-operations-project-manager-marketplace-platforms-technologies?utm_source=zapply	1797984139	0.46			New Grad
+zapply-ng	zapply-ng	Google	Product Manager, Deep Zoom, DeepMind	United States	https://www.google.com/about/careers/applications/jobs/results/101495086532960966?utm_source=zapply					New Grad
+zapply-ng	zapply-ng	Google	Product Manager I, Classroom for Teaching and Learning	United States	https://www.google.com/about/careers/applications/jobs/results/81761498514236102?utm_source=zapply					New Grad
+zapply-ng	zapply-ng	Google	Product Manager I, Education AI Platform and Classroom Integrations	United States	https://www.google.com/about/careers/applications/jobs/results/119706417882899142?utm_source=zapply					New Grad
+board:greenhouse	board:greenhouse	Workato	Staff Product Manager (AI-Powered Developer Experience)	Palo Alto, California	https://www.workato.com/careers?gh_jid=8154474002#open-roles	2026-12-11	12.5			
+board:ashby	board:ashby	Perplexity	Product Marketing Manager	San Francisco	https://jobs.ashbyhq.com/Perplexity/5ec96ca1-319a-4b85-99ce-e06629099cf9	2026-01-15	342.5			
+board:ashby	board:ashby	Perplexity	Solutions Product Marketing Manager	San Francisco	https://jobs.ashbyhq.com/Perplexity/9e3a4516-b893-4579-9a6a-3720658e4b6d	2026-08-11	134.5			
+board:greenhouse	board:greenhouse	TogetherAI	Product Marketing Manager, Developer GTM	San Francisco	https://job-boards.greenhouse.io/togetherai/jobs/5332860007	2026-12-21	2.5			
+board:ashby	board:ashby	Snowflake	Senior Product Manager: Extensible Compute	US-CA-Menlo Park	https://jobs.ashbyhq.com/snowflake/ba140960-361c-4357-8a8e-e4825f0d200b	2026-11-07	46.5			
+board:ashby	board:ashby	Drata	Senior Product Manager	Hybrid - San Francisco	https://jobs.ashbyhq.com/drata/2924d169-ecc5-4e83-80e4-06eb6123187a	2026-12-22	1.5			
+board:ashby	board:ashby	Modal	Growth Marketing, Inference	San Francisco	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	2026-12-18	5.5			
+board:greenhouse	board:greenhouse	Instacart	Senior Product Manager - Agentic Commerce	United States - Remote	https://instacart.careers/job/?gh_jid=8509099	2026-12-22	1.5			
+linkedin	linkedin	Google	Senior Product Manager, AlloyDB	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4504660423	2026-12-23	0.46			
+linkedin	linkedin	Traba	Senior Product Manager (Marketplace)	San Francisco, CA	https://www.linkedin.com/jobs/view/4098519414	2026-12-23	0.46			
+linkedin	linkedin	Juicebox	Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4505493126	2026-12-22	1.46			
+linkedin	linkedin	Intel	Edge Agentic AI and Models Product Manager	Santa Clara, CA	https://www.linkedin.com/jobs/view/4504474432	2026-12-22	1.46			
+linkedin	linkedin	Drata	Senior Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4505482736	2026-12-22	1.46			
+linkedin	linkedin	Eli Lilly and Company	Senior Product Manager, Catalyze360	San Francisco, CA	https://www.linkedin.com/jobs/view/4505622462	2026-12-23	0.46			
+linkedin	linkedin	ServiceNow	PSDS Staff Inbound Product Manager	Santa Clara, CA	https://www.linkedin.com/jobs/view/4504890529	2026-12-22	1.46			
+linkedin	linkedin	TikTok	Senior Product Manager-AI Content Product (LLM)-TikTok Local Service	San Jose, CA	https://www.linkedin.com/jobs/view/4504499632	2026-12-22	1.46			
+linkedin	linkedin	CoreWeave	Staff Product Manager, Data Services	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4461828472	2026-12-22	1.46			
+linkedin	linkedin	Learning Commons	Senior Product Manager, Developer Experience	Redwood City, CA	https://www.linkedin.com/jobs/view/4496588050	2026-12-22	1.46			
+linkedin	linkedin	Roo	Senior Brand & Integrated Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4505496557	2026-12-23	0.46			
+linkedin	linkedin	Abbott	Senior Marketing Manager -Endovascular, US Downstream	Santa Clara, CA	https://www.linkedin.com/jobs/view/4505192178	2026-12-22	1.46			
+linkedin	linkedin	Rubrik	Sr. Manager, Strategic Marketing	Palo Alto, CA	https://www.linkedin.com/jobs/view/4496547830	2026-12-22	1.46			
+linkedin	linkedin	Applied Materials	NSO Product Marketing	Santa Clara, CA	https://www.linkedin.com/jobs/view/4503540076	2026-12-22	1.46			
+linkedin	linkedin	Robeauté	MedTech Go-to-Market Specialist	San Francisco, CA	https://www.linkedin.com/jobs/view/4505443134	2026-12-22	1.46			
+linkedin	linkedin	Nextdoor	Senior Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4505498467	2026-12-23	0.46			
+linkedin	linkedin	Snap Inc.	Lead, Product Marketing Manager - Measurement	San Francisco, CA	https://www.linkedin.com/jobs/view/4505437907	2026-12-22	1.46			
+linkedin	linkedin	Everpure	Market Intelligence Strategist	Santa Clara, CA	https://www.linkedin.com/jobs/view/4496294168	2026-12-22	1.46			
+linkedin	linkedin	Sitetracker	Senior Product Marketing Manager - Sitetracker Scout (Agentic AI)	San Francisco, CA	https://www.linkedin.com/jobs/view/4503542236	2026-12-22	1.46			
+linkedin	linkedin	Roo	Product Marketing Manager (Technicians)	San Francisco, CA	https://www.linkedin.com/jobs/view/4505610062	2026-12-23	0.46			
+linkedin	linkedin	Corelight	Sr. Product Marketing Manager, AI SOC	United States	https://www.linkedin.com/jobs/view/4503132400	2026-12-22	1.46			
+linkedin	linkedin	At-Bay	Growth Marketing Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4504472770	2026-12-22	1.46			
+linkedin	linkedin	Roo	Senior Growth Marketing Manager (B2B - Hospitals)	San Francisco, CA	https://www.linkedin.com/jobs/view/4505608040	2026-12-23	0.46			
+linkedin	linkedin	Backstory	Senior Manager, Demand Generation	San Francisco, CA	https://www.linkedin.com/jobs/view/4504460809	2026-12-22	1.46			
+linkedin	linkedin	B-Stock	Senior Manager, Lifecycle & Buyer Growth Marketing	San Francisco, CA	https://www.linkedin.com/jobs/view/4484212299	2026-12-22	1.46			
+linkedin	linkedin	Brex	Lifecycle Marketing Manager, Retention and Integrated Campaigns	San Francisco, CA	https://www.linkedin.com/jobs/view/4496545496	2026-12-22	1.46			
+linkedin	linkedin	Intuit	Staff Lifecycle Marketing Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4505431544	2026-12-22	1.46			
+linkedin	linkedin	US Tech Solutions	Marketing Manager (Senior)- #26-31961	Mountain View, CA	https://www.linkedin.com/jobs/view/4504452830	2026-12-22	1.46			
+linkedin	linkedin	Teli Labs	Product Marketing Manager, Developer GTM	San Francisco, CA	https://www.linkedin.com/jobs/view/4504672030	2026-12-23	0.46			
+linkedin	linkedin	MADE Hoops	Marketing Manager, Performance & Ecommerce	United States	https://www.linkedin.com/jobs/view/4503513765	2026-12-22	1.46			
+linkedin	linkedin	EvenUp	Deal Desk Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4504639537	2026-12-23	0.46			
+linkedin	linkedin	KLA	Sales Operations Analyst	Milpitas, CA	https://www.linkedin.com/jobs/view/4503561892	2026-12-23	0.46			
+linkedin	linkedin	CFS	Senior Analyst, Pricing & Analytics	Palo Alto, CA	https://www.linkedin.com/jobs/view/4503562017	2026-12-22	1.46			
+linkedin	linkedin	EvenUp	Deal Desk Manager	United States	https://www.linkedin.com/jobs/view/4504646230	2026-12-23	0.46			
+linkedin	linkedin	Confidential Hires	RevOps Manager - TAMPA (Hybrid)	Greater Tampa Bay Area	https://www.linkedin.com/jobs/view/4505441867	2026-12-22	1.46			
+linkedin	linkedin	Slang AI	Senior Manager, Revenue Operations	United States	https://www.linkedin.com/jobs/view/4505179833	2026-12-22	1.46			
+linkedin	linkedin	Confidentiel	Chief of Staff	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4504450200	2026-12-22	1.46			
+linkedin	linkedin	Stealth	Chief of Staff to CEO	Pune/Pimpri-Chinchwad Area	https://www.linkedin.com/jobs/view/4505910970	2026-12-23	0.46			
+linkedin	linkedin	Recrew AI	Founder's Office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4505683926	2026-12-23	0.46			
+linkedin	linkedin	SoulEra	Growth Head/Founder’s Office	Surat, Gujarat, India	https://www.linkedin.com/jobs/view/4501654927	2026-12-22	1.46			
+websearch-agent	websearch-agent	Michael Page (client)	CEO's Office | Fintech	Bengaluru, India	https://www.michaelpage.co.in/job-detail/ceos-office-fintech-bengaluru/ref/jn-082026-7079489					
+websearch-agent	websearch-agent	Velocity Services	Chief of Staff	Bengaluru, India	https://cutshort.io/job/Chief-of-Staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ					
+websearch-agent	websearch-agent	CogniTensor AI Studio	Founder in Residence	Gurugram/Delhi, India	https://jobs.techstars.com/companies/cognitensor-2/jobs/76188067-founder-in-residence-cognitensor-ai-studio					
+websearch-agent	websearch-agent	Google	Product Strategy and Operations Lead, Market Intelligence	San Francisco, CA	https://jobs.anitab.org/companies/google-24698/jobs/84325043-product-strategy-and-operations-lead-market-intelligence					
