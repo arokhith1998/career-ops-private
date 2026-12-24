@@ -1,6 +1,10 @@
-url	company	title	drop_reason
-https://www.linkedin.com/jobs/view/4495901054	Apnaaapan	Founder's Office Executive (upto20k)	DROP:below-comp-floor title states ~20k/month (~2.4 LPA annualized), far below the 35 LPA floor
-https://www.linkedin.com/jobs/view/4494273995	Matri	Founder's Office	DROP:below-comp-floor JD-stated comp band verbatim "₹3.6-5.4 LPA"; top of range 5.4 LPA is below the 35 LPA floor
-https://www.linkedin.com/jobs/view/4494287591	Matri	Founder's Office	DROP:below-comp-floor JD-stated comp band verbatim "₹3.6-5.4 LPA"; top of range 5.4 LPA is below the 35 LPA floor
-https://www.linkedin.com/jobs/view/4503335508	Neuraleap Group	Chief of Staff (Finance)	DROP:below-comp-floor company's own Indeed-listed advertised range for this exact role (Ahmedabad) is INR 24,00,000-30,00,000/yr; top of range 30 LPA is below the 35 LPA floor
-https://www.linkedin.com/jobs/view/4502983587	Cube	Founder's Office Associate	DROP:below-comp-floor company's own Wellfound-listed advertised range for this role (Bengaluru) is INR 6,00,000-10,00,000/yr; top of range 10 LPA is far below the 35 LPA floor; JD also self-states "recent graduates (Class of 2024/2025/2026)" entry-level target
+company	title	url	drop_reason
+The Cap Stack	Founder's Office	https://www.linkedin.com/jobs/view/4464782235	below-comp-floor
+Perfect Ventures	Founder's Office Associate	https://www.linkedin.com/jobs/view/4504200002	below-comp-floor
+Sweet Confectionery Private Limited	Founder's Office Associate	https://www.linkedin.com/jobs/view/4501645992	below-comp-floor
+IndulgeOut	Host Partnerships Associate- Founder's Office	https://www.linkedin.com/jobs/view/4503890616	below-comp-floor
+Dreamtime Learning	Founders Office Investors Relations and Strategic Relationship	https://www.linkedin.com/jobs/view/4503887913	below-comp-floor
+Spenza	Chief of Staff (Founder's Office)	https://wellfound.com/jobs/3084935-chief-of-staff-founder-s-office	below-comp-floor
+TorqWars	Entrepreneur in Residence (EIR)	https://cutshort.io/job/Entrepreneur-in-Residence-Mumbai-TorqWars-CZshsfRe	below-comp-floor
+GoodSpace AI	Founder office (Program manager )	https://www.linkedin.com/jobs/view/4504204106	below-comp-floor
+Remote Hunter	Performance Marketing Manager, PLG	https://www.linkedin.com/jobs/view/4504985181	hidden-employer-no-build

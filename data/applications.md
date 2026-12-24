@@ -2,6 +2,11 @@
 
 | # | Date | Company | Via | Role | Score | Status | PDF | Report | Notes |
 |---|------|---------|-----|------|-------|--------|-----|--------|-------|
+| 4012 | 2026-12-24 | Caseware | — | Product Marketing Manager | 2.4/5 | Evaluated | ❌ | [4012](../reports/4012-caseware-product-marketing-manager-2026-12-24.md) | Discover-phase score 2.4/5, band digest_only, visa TIER-3 |
+| 4013 | 2026-12-24 | Solana Labs | — | Growth Product Manager, Solana Mobile | 1.8/5 | Evaluated | ❌ | [4013](../reports/4013-solana-labs-growth-product-manager-solana-mobile-2026-12-24.md) | Discover-phase score 1.8/5, band digest_only, visa TIER-1 |
+| 4014 | 2026-12-24 | BoreDM | — | Marketing Manager | 3.2/5 | Evaluated | ❌ | [4014](../reports/4014-boredm-marketing-manager-2026-12-24.md) | Discover-phase score 3.2/5, band no_deck, visa TIER-2 |
+| 4016 | 2026-12-24 | Kotak Mahindra Bank | — | Chief of Staff (HR Transformation) | 1.9/5 | Evaluated | ❌ | [4016](../reports/4016-kotak-mahindra-bank-chief-of-staff-support-services-2026-12-24.md) | Discover-phase score 1.9/5, band digest_only, visa NOT-NEEDED |
+| 4017 | 2026-12-24 | Anoud Technologies | — | Project Management Officer (CEO's Office) | 1.8/5 | Evaluated | ❌ | [4017](../reports/4017-anoud-technologies-project-management-officer-ceo-office-2026-12-24.md) | Discover-phase score 1.8/5, band digest_only, visa NOT-NEEDED |
 | 3984 | 2026-12-24 | Michael Page (client, FinTech) | — | CEO's Office / Fintech | 3.2/5 | Evaluated | ❌ | [3984](../reports/3984-michael-page-client-fintech-ceo-s-office-fintech-2026-12-24.md) | Discover-phase score 3.2/5, band no_deck, visa NOT-NEEDED |
 | 3985 | 2026-12-24 | bluSwap (bluSwap-Finex) | — | Program Manager - Founder's Office | 2.8/5 | Evaluated | ❌ | [3985](../reports/3985-bluswap-bluswap-finex-program-manager-founder-s-office-2026-12-24.md) | Discover-phase score 2.8/5, band digest_only, visa NOT-NEEDED |
 | 3986 | 2026-12-24 | Plaid | — | Product Marketing Lead, Consumer | 3.0/5 | Evaluated | ❌ | [3986](../reports/3986-plaid-product-marketing-lead-consumer-2026-12-24.md) | Discover-phase score 3.0/5, band no_deck, visa TIER-1 |
