@@ -1,16 +1,16 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
-jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	Modal	Growth Marketing, Inference	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	queued		2026-12-19	2026-12-24	39	
-job-boards.greenhouse.io/togetherai/jobs/5332860007	TogetherAI	Product Marketing Manager, Developer GTM	https://job-boards.greenhouse.io/togetherai/jobs/5332860007	queued		2026-12-22	2026-12-24	23	
+jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	Modal	Growth Marketing, Inference	https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1	built	BUILT	2026-12-19	2026-12-24	40	
+job-boards.greenhouse.io/togetherai/jobs/5332860007	TogetherAI	Product Marketing Manager, Developer GTM	https://job-boards.greenhouse.io/togetherai/jobs/5332860007	built	BUILT	2026-12-22	2026-12-24	24	
 linkedin.com/jobs/view/4499602155	Remote	Manager, Pricing & Monetization	https://www.linkedin.com/jobs/view/4499602155	queued		2026-12-23	2026-12-24	9	
-instacart.careers/job?gh_jid=8509099	Instacart	Senior Product Manager - Agentic Commerce	https://instacart.careers/job/?gh_jid=8509099	queued		2026-12-23	2026-12-24	14	
+instacart.careers/job?gh_jid=8509099	Instacart	Senior Product Manager - Agentic Commerce	https://instacart.careers/job/?gh_jid=8509099	built	BUILT	2026-12-23	2026-12-24	15	
 jobs.ashbyhq.com/drata/2924d169-ecc5-4e83-80e4-06eb6123187a	Drata	Senior Product Manager	https://jobs.ashbyhq.com/drata/2924d169-ecc5-4e83-80e4-06eb6123187a	dropped	DROP:below-3.0	2026-12-23	2026-12-24	11	
 google.com/about/careers/applications/jobs/results/123871067281203910	Google	Product Manager, New Verticals, DeepMind	https://www.google.com/about/careers/applications/jobs/results/123871067281203910?utm_source=zapply	queued		2026-12-23	2026-12-24	9	
 linkedin.com/jobs/view/4505683926	Recrew AI	Founder's Office	https://www.linkedin.com/jobs/view/4505683926	dropped	DROP:below-comp-floor	2026-12-23	2026-12-24	8	
 workato.com/careers?gh_jid=8154474002	Workato	Staff Product Manager (AI-Powered Developer Experience)	https://www.workato.com/careers?gh_jid=8154474002#open-roles	dropped	DROP:over-cap	2026-12-23	2026-12-24	8	
-jobs.ashbyhq.com/perplexity/5ec96ca1-319a-4b85-99ce-e06629099cf9	Perplexity	Product Marketing Manager	https://jobs.ashbyhq.com/Perplexity/5ec96ca1-319a-4b85-99ce-e06629099cf9	queued		2026-12-23	2026-12-24	9	
+jobs.ashbyhq.com/perplexity/5ec96ca1-319a-4b85-99ce-e06629099cf9	Perplexity	Product Marketing Manager	https://jobs.ashbyhq.com/Perplexity/5ec96ca1-319a-4b85-99ce-e06629099cf9	built	BUILT	2026-12-23	2026-12-24	10	
 jobs.ashbyhq.com/perplexity/9e3a4516-b893-4579-9a6a-3720658e4b6d	Perplexity	Solutions Product Marketing Manager	https://jobs.ashbyhq.com/Perplexity/9e3a4516-b893-4579-9a6a-3720658e4b6d	dropped	DROP:over-6yr-cap	2026-12-23	2026-12-24	5	
 jobs.ashbyhq.com/snowflake/ba140960-361c-4357-8a8e-e4825f0d200b	Snowflake	Senior Product Manager: Extensible Compute	https://jobs.ashbyhq.com/snowflake/ba140960-361c-4357-8a8e-e4825f0d200b	dropped	DROP:below-3.0	2026-12-23	2026-12-24	5	
-jobs.ashbyhq.com/plaid/3927f4e6-f789-4cc0-8feb-8e6fb8f633c9	Plaid	Product Marketing Lead, Consumer	https://jobs.ashbyhq.com/plaid/3927f4e6-f789-4cc0-8feb-8e6fb8f633c9	queued		2026-12-24	2026-12-24	8	
+jobs.ashbyhq.com/plaid/3927f4e6-f789-4cc0-8feb-8e6fb8f633c9	Plaid	Product Marketing Lead, Consumer	https://jobs.ashbyhq.com/plaid/3927f4e6-f789-4cc0-8feb-8e6fb8f633c9	built	BUILT	2026-12-24	2026-12-24	9	
 linkedin.com/jobs/view/4505992623	Stripe	Product Marketing Manager, Payments	https://www.linkedin.com/jobs/view/4505992623	dropped	DROP:over-6yr-cap	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4504657305	NVIDIA	Product Marketing Manager - Enterprise AI	https://www.linkedin.com/jobs/view/4504657305	dropped	DROP:over-6yr-cap	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4504679268	Google	Group Product Marketing Manager, AI Developer Marketing	https://www.linkedin.com/jobs/view/4504679268	dropped	DROP:over-6yr-cap	2026-12-24	2026-12-24	4	
@@ -18,7 +18,7 @@ linkedin.com/jobs/view/4488305115	Wispr Flow	Product Marketing Lead, Consumer & 
 linkedin.com/jobs/view/4506108131	Stripe	Product Manager, Connect Growth & Monetization	https://www.linkedin.com/jobs/view/4506108131	dropped	DROP:over-6yr-cap	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4494744211	Wilson Sonsini Goodrich & Rosati	Senior Pricing Manager	https://www.linkedin.com/jobs/view/4494744211	dropped	DROP:over-6yr-cap	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4504956459	Remote Hunter	Revenue Operations Lead (Compensation)	https://www.linkedin.com/jobs/view/4504956459	dropped	SKIP:employer-hidden-no-build	2026-12-24	2026-12-24	4	
-jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4	ModelN	Sr. Product Manager	https://jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4	queued		2026-12-24	2026-12-24	8	
+jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4	ModelN	Sr. Product Manager	https://jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4	built	BUILT	2026-12-24	2026-12-24	9	
 job-boards.greenhouse.io/affirm/jobs/8236615003	Affirm	Product Marketing Lead	https://job-boards.greenhouse.io/affirm/jobs/8236615003	dropped	SKIP:visa-wall-no-sponsorship	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4504966525	bluSwap®	Program Manager- Founder's Office	https://www.linkedin.com/jobs/view/4504966525	dropped	DROP:below-3.0	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4505988814	Stripe	Product Marketing Manager, Revenue suite	https://www.linkedin.com/jobs/view/4505988814	dropped	DROP:over-6yr-cap	2026-12-24	2026-12-24	4	
@@ -522,7 +522,7 @@ linkedin.com/jobs/view/4504665842	Google	Senior Growth Marketing Manager, AI Dev
 linkedin.com/jobs/view/4462344052	Cadence	Deal Desk Finance Manager	https://www.linkedin.com/jobs/view/4462344052	dropped	DROP:over-cap	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4496680059	Anthropic	Strategy & Operations Lead, Marketplace and Tech Partnerships	https://www.linkedin.com/jobs/view/4496680059	dropped	DROP:over-cap	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4504985181	Remote Hunter	Performance Marketing Manager, PLG	https://www.linkedin.com/jobs/view/4504985181	dropped	DROP:hidden-employer-no-build	2026-12-24	2026-12-24	4	
-linkedin.com/jobs/view/4506129602	BoreDM	Marketing Manager	https://www.linkedin.com/jobs/view/4506129602	queued		2026-12-24	2026-12-24	4	
+linkedin.com/jobs/view/4506129602	BoreDM	Marketing Manager	https://www.linkedin.com/jobs/view/4506129602	built	BUILT	2026-12-24	2026-12-24	5	
 linkedin.com/jobs/view/4504203131	Kotak Mahindra Bank	Chief of Staff_SUPPORT SERVICES_0601__1064345	https://www.linkedin.com/jobs/view/4504203131	dropped	DROP:below-3.0	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4464782235	The Cap Stack	Founder's Office	https://www.linkedin.com/jobs/view/4464782235	dropped	DROP:below-comp-floor	2026-12-24	2026-12-24	4	
 linkedin.com/jobs/view/4504200002	Perfect Ventures	Founder's Office Associate	https://www.linkedin.com/jobs/view/4504200002	dropped	DROP:below-comp-floor	2026-12-24	2026-12-24	4	
