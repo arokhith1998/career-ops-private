@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Parallel Web Systems Product Marketing, Product Led Growth Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #6d28d9; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #6d28d9; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #6d28d9; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #6d28d9; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #6d28d9; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f5f3ff; border-left: 3pt solid #6d28d9; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #5b21b6; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f5f3ff; border-left: 4pt solid #6d28d9; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #5b21b6; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #6d28d9; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #6d28d9; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #6d28d9; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #6d28d9; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Parallel Web Systems Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Parallel Web Systems Product Marketing, Product Led Growth</div>
+  <h1>A developer decides in the first few minutes: the homepage line, the pricing page, the quickstart. I write those words, run the experiments behind them, and pull the data myself.</h1>
+  <div class="sub">A plan for self-serve positioning, launches that get used, and activation, conversion and expansion experiments at Parallel.</div>
+  <div class="tags">
+    <div class="tag"><strong>$2M+ first-year revenue</strong> from GTM owned for new technical products</div>
+    <div class="tag"><strong>+15% conversion</strong> from positioning written for technical buyers</div>
+    <div class="tag"><strong>+25% activation</strong> from 8+ A/B tests on a product built from zero</div>
+    <div class="tag"><strong>+18% feature adoption</strong> from SQL and GA4 cohort work on 50K+ devices</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating the repetitive analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/parallel-web-systems</div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Self-serve is won with words a developer believes and a funnel someone reads every week: <span class="accent">positioning and data held by the same person.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the self-serve motion takes</h3>
+      <div class="line">Positioning at every step from first visit to scaled usage: the website, the pricing page, docs entry points, onboarding and the moments inside the product.</div>
+      <div class="line">Launches judged on whether developers use the capability, backed by use cases, code examples and in-product prompts.</div>
+      <div class="line">Experiments on activation, conversion and expansion where the hypothesis and the copy come from one desk.</div>
+    </div>
+    <div class="col">
+      <h3>Where I have done it</h3>
+      <div class="line">At <b>Sensata</b>, I owned GTM for new sensing products sold to OEMs and distributors: positioning, pricing, channel and launch, for $2M+ in first-year revenue.</div>
+      <div class="line">On <b>SwipeHire</b>, an AI product I built from zero in Python on the OpenAI API, 8+ A/B tests and 12+ user interviews improved activation 25%.</div>
+      <div class="line">Across <b>50K+ connected devices</b>, I pulled usage data in SQL and GA4 and found the cohorts that lifted feature adoption 18%.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: messaging taken from what technical buyers say, then checked against what the usage data shows.</div></div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>Five things the role owns, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">1. Positioning and messaging across the whole self-serve path.</div></div>
+      <div class="quote"><div class="q">2. Launches that get new capabilities used.</div></div>
+      <div class="quote"><div class="q">3. Activation, conversion and expansion experiments with Growth and Product.</div></div>
+      <div class="quote"><div class="q">4. A competitive story built on data, plus pages that convert.</div></div>
+      <div class="quote"><div class="q">5. Context for Sales when self-serve usage points to an enterprise deal.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>1. Positioning, Sensata:</b> messaging that turned technical features into customer value propositions and lifted conversion 15% on priority launches; 30+ customer interviews behind it.</div></div>
+      <div class="proof"><div class="p"><b>2. Launches, Sensata:</b> a backlog of 100+ features run with engineering across 3 regions, releases accelerated 25%; launch campaigns that generated +35% qualified leads.</div></div>
+      <div class="proof"><div class="p"><b>3. Experiments, SwipeHire and Plug Power:</b> 8+ A/B tests and activation +25%; 15+ A/B tests and customer research behind a 20% conversion rate increase.</div></div>
+      <div class="proof"><div class="p"><b>4. Competitive, Sensata and SwipeHire:</b> benchmarking of 10+ competitors (+12% YoY revenue, +8% market share); competitor teardowns and 3 pricing tiers; organic search visibility +35% at Plug Power.</div></div>
+      <div class="proof"><div class="p"><b>5. Sales context, Plug Power and Sensata:</b> SEM tied to MQL quality and stage 1 opportunities; case studies and decks for 50+ reps (+30% win rate).</div></div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Write it for a technical buyer, test it, then read the usage data first-hand.</h2>
+  <div class="lede">Three results from marketing technical products. Each one started with a messaging or funnel question and ended in a number.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">+15% Conversion</div>
+      <div class="lbl">Positioning Technical Buyers Believed</div>
+      <div class="desc">Owned positioning and messaging for new sensing products at Sensata, shaped by 30+ interviews with OEMs and distributors. Conversion rose 15% on priority launches and the line reached $2M+ in first-year revenue.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+25% Activation</div>
+      <div class="lbl">Experiments on a Product Built From Zero</div>
+      <div class="desc">Built SwipeHire in Python on the OpenAI API, set up GA4, GTM, event tracking and funnel dashboards, then ran 8+ A/B tests and 12+ user interviews. Also modeled 3 subscription pricing tiers from competitor benchmarks.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+18% Feature Adoption</div>
+      <div class="lbl">Usage Data, Pulled First-Hand</div>
+      <div class="desc">Built KPI frameworks in SQL and GA4 on 50K+ connected industrial devices, identifying the high-intent cohorts and adoption signals behind the lift.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">On an AI platform at Pixis, I used Amplitude and Tableau on user behavior to catch churn signals earlier, and client churn fell 50%.</div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter of self-serve product marketing at Parallel could look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Walk the path as a developer and read the funnel</div>
+      <div class="body">Go from first visit to a working API call using only the site, the docs and the quickstart. Pull sign-up, activation and upgrade data by capability, and note every step where the words and the product disagree.</div>
+      <div class="why"><strong>Why first:</strong> the competitive story should come from which capabilities developers stay with, and that starts with the data.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Rewrite two surfaces and test them</div>
+      <div class="body">With Growth and Product, pick the two steps with the largest drop-off (the pricing page is a likely one), write the hypotheses and the copy, and run the experiments until the result is real.</div>
+      <div class="why"><strong>Why now:</strong> one test read end to end sets the bar for every activation and conversion experiment after it.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Ship a launch kit and a comparison page</div>
+      <div class="body">Take one new capability out with a use case, a code example and an in-product prompt. Publish a first comparison page from usage data, and agree with Sales on the usage signals that flag an enterprise account.</div>
+      <div class="why"><strong>Why this holds:</strong> launches get measured on usage, and Sales gets context it can act on.</div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>The role is the words, the experiments and the data, held by one person. I have done each with a number next to it.</h2>
+  <div class="body">
+    <p>The words: <strong>GTM for new technical products</strong> worth <strong>$2M+ in first-year revenue</strong>, positioning that lifted <strong>conversion 15%</strong>, and <strong>30+ customer interviews</strong> behind the messaging.</p>
+    <p>The experiments and the data: <strong>activation +25%</strong> on a product built from zero, <strong>feature adoption +18%</strong> from SQL and GA4 cohort work, and repetitive analysis automated with <strong>Claude AI agents</strong>. I would welcome 15 minutes with the hiring team to walk through the 90-day plan.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/parallel-web-systems</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">PRODUCT MARKETING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

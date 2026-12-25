@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Agave Founding Marketing Lead Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0d5c8c; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 30pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0d5c8c; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d6e8f3 100%); }
+  .cover h1 { font-size: 30pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0d5c8c; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #0d5c8c; max-width: 9.5in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0d5c8c; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #e8f1f8; border-left: 3pt solid #0d5c8c; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0d5c8c; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0d5c8c; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #e8f1f8; border-left: 4pt solid #0d5c8c; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0d5c8c; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d5c8c; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #0d5c8c; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0d5c8c; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0d5c8c; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0d5c8c; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d6e8f3 100%); }
+  .close h2 { font-size: 26pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.8in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0d5c8c; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Agave Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Agave Founding Marketing Lead</div>
+  <h1>Five products need one marketing owner who writes the page, runs the test and sits next to sales. I have done that job at small scale.</h1>
+  <div class="sub">Positioning, launches, email, search, events and enablement for a construction finance buyer, built hands-on.</div>
+  <div class="tags">
+    <div class="tag"><strong>GTM for new products</strong> at Sensata: positioning, channel and launch, <strong>$2M+</strong> first-year revenue</div>
+    <div class="tag"><strong>+35%</strong> qualified leads from email and paid launch campaigns</div>
+    <div class="tag"><strong>50+ reps</strong> equipped with decks and case studies, win rates up <strong>30%</strong></div>
+    <div class="tag"><strong>53% to 61%</strong> channel-partner margin through repricing</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating repetitive analysis at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/agave</div>
+  </div>
+  <div class="brand">AGAVE FOUNDING MARKETING LEAD</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Agave went from one product to five in under a year. <span class="accent">Every launch needs the same set of pages, emails and answers, and sales needs them this week.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What the first marketing owner walks into</h4>
+      <div class="line">Each new product adds a product page, an announcement, an email, a sales one-pager and a competitor answer. With 550+ customers and a third of new deals now including an AI product, the backlog grows with every launch.</div>
+      <div class="line">Referrals and conferences are the proven channels. Search, AI search, lifecycle email, review sites and webinars are untested for a construction finance buyer, so the job is to find the one or two that work.</div>
+      <div class="line">The buyer runs on software built decades ago. Copy has to be concrete and free of fluff, and a page live this week beats a strategy deck.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already done, hands-on</h4>
+      <div class="line">At <b>Sensata</b>, I owned positioning, messaging and launch for new sensing products sold to OEMs and distributors, and wrote the decks and case studies that 50+ reps used.</div>
+      <div class="line">At <b>Plug Power</b>, I ran paid search, SEO and email-to-lead flow on $100K/month, with the WordPress and Pardot automation cutting cost per lead 50%.</div>
+      <div class="line">At <b>Pixis</b> and <b>GenY Medium</b>, I ran the experiments myself and read them out: test, measure, kill or scale.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The role asks for positioning, launches, content, email, channel experiments and events from one person. That is the loop above, run in a technical B2B market with a small team.</div>
+  </div>
+  <div class="brand">AGAVE FOUNDING MARKETING LEAD</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Founding Marketing Lead opening asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own positioning and messaging across our full product line, and keep it coherent as we ship new products."</div></div>
+      <div class="quote"><div class="q">"Find the 1-2 repeatable lead generation channels beyond referrals and conferences. Design, run, and read out channel experiments."</div></div>
+      <div class="quote"><div class="q">"Own the customer email program end to end, including upsell campaigns segmented by what customers already own."</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Positioning at Sensata:</b> turned technical features into customer value propositions, lifting conversion 15% on priority launches.</div></div>
+      <div class="proof"><div class="p"><b>Channel tests at Plug Power:</b> 15+ A/B tests, bid and keyword strategy cutting CPA 25%, and organic search visibility up 35%.</div></div>
+      <div class="proof"><div class="p"><b>Email and lifecycle:</b> email and paid launch campaigns generated +35% qualified leads, with SQL and GA4 cohorts finding high-intent users across 50K+ connected devices.</div></div>
+      <div class="proof"><div class="p"><b>Sales enablement:</b> decks and case studies for 50+ reps, win rates up 30%. Pixis case studies kept current, sales performance up 20%.</div></div>
+    </div>
+  </div>
+  <div class="brand">AGAVE FOUNDING MARKETING LEAD</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Channel partners and a technical buyer</div>
+  <h2>Construction software is unglamorous and technical. <span class="accent">So were my last three markets, and they were sold through partners.</span></h2>
+  <div class="lede">Sensata sells industrial sensors through distributors to OEMs. I ran 30+ customer interviews, studied competitors across EMEA and the US, and wrote for engineers and channel partners, not for a generic SaaS buyer.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">30+</div>
+      <div class="lbl">Customer Interviews</div>
+      <div class="desc">OEMs and distributors, used to find pain points and sharpen the message. Insights drove product changes that raised CSAT 22%.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Channel-Partner Margin</div>
+      <div class="desc">Repriced parts sold through distribution in under 2 quarters. I know what partners need to see before they push a product.</div>
+    </div>
+    <div class="stat">
+      <div class="n">10+</div>
+      <div class="lbl">Competitors Benchmarked</div>
+      <div class="desc">Competitive benchmarking behind a +12% revenue and +8% market share result, the same muscle as Agave comparison pages and battlecards.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">Agave's AI products sit on top of rails into systems with no APIs. My job would be to make that legible to a finance buyer in two sentences, then prove it in a page, an email and a one-pager.</div>
+  <div class="brand">AGAVE FOUNDING MARKETING LEAD</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first three months as Agave's first marketing owner look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Ship the basics for every product</div>
+      <div class="body">Sit in on sales calls and read the lost and won deals. Write one positioning doc covering all five products, then ship a refreshed product page and a one-page enablement sheet for each. Start the changelog and a monthly newsletter.</div>
+      <div class="why"><strong>Why first:</strong> positioning shows up in deals within weeks, and every later channel test depends on it.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Launch the customer email program</div>
+      <div class="body">Segment the 550+ customers by products owned and ERP. Send upsell emails and set up lifecycle emails off in-app behavior. Add comparison pages for the top competitors, and set up SEO and AI-answer tracking plus funnel analytics.</div>
+      <div class="why"><strong>Why now:</strong> existing customers are the cheapest pipeline for new products, and the same segmentation habit lifted Sensata adoption 18%.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Run three channel experiments</div>
+      <div class="body">Pick three tests from search, AI search, webinars, review sites and targeted paid. Write the hypothesis and success bar upfront, read out honestly, kill what fails, and scale one. Prepare conference materials and a customer event.</div>
+      <div class="why"><strong>Why this shape:</strong> the goal is the one or two repeatable channels, with budget spent only where the data says so.</div>
+    </div>
+  </div>
+  <div class="brand">AGAVE FOUNDING MARKETING LEAD</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to own marketing from day one. I have already written, shipped and measured it myself.</h2>
+  <div class="body">
+    <p>The core proof is Sensata: <strong>GTM and launch for new products</strong> that drove <strong>$2M+ first-year revenue</strong>, <strong>+35% qualified leads</strong> from email and paid campaigns, and sales enablement for <strong>50+ reps</strong> with win rates up 30%.</p>
+    <p>Alongside it, Plug Power taught me to run search, SEO and lead-flow automation on real budgets, and at <strong>PriceKeel</strong> and <strong>Applied Materials</strong> I now build with Claude AI agents. I would like 15 minutes with the Hiring Team to talk through the first 90 days.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/agave</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">AGAVE FOUNDING MARKETING LEAD</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

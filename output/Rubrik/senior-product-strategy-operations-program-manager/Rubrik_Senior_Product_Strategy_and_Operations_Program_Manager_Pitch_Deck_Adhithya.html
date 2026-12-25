@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rubrik Senior Product Strategy and Operations Program Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #0f766e; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f0fdfa; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #115e59; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f0fdfa; border-left: 4pt solid #0f766e; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #115e59; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #0f766e; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+
+  /* interior slide sizing */
+  h2 { font-size: 23pt; margin-bottom: 15pt; }
+  .lede { font-size: 14pt; margin-bottom: 15pt; }
+  .col { padding-top: 15pt; }
+  .col h3 { font-size: 14.5pt; margin-bottom: 13pt; }
+  .line, .proof .p { font-size: 12pt; line-height: 1.46; }
+  .line, .proof { padding: 8pt 0 10pt 0; }
+  .quote { padding: 11pt 14pt; margin-bottom: 10pt; }
+  .quote .q { font-size: 12pt; }
+  .bridge { margin-top: 20pt; padding: 14pt 18pt; }
+  .bridge .t { font-size: 12.5pt; }
+  .stat-row { margin-top: 18pt; gap: 18pt; }
+  .stat { padding: 20pt 18pt 18pt 18pt; }
+  .stat .n { font-size: 25pt; margin-bottom: 7pt; }
+  .stat .lbl { font-size: 12.5pt; margin-bottom: 7pt; }
+  .stat .desc { font-size: 11.5pt; line-height: 1.45; }
+  .week { margin-top: 10pt; gap: 18pt; }
+  .card { padding: 18pt 17pt 16pt 17pt; }
+  .card .label { font-size: 10pt; margin-bottom: 7pt; }
+  .card .ttl { font-size: 14.5pt; margin-bottom: 10pt; }
+  .card .body { font-size: 11.6pt; line-height: 1.46; margin-bottom: 11pt; }
+  .card .why { font-size: 10.8pt; padding-top: 10pt; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Rubrik Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Rubrik Senior Product Strategy and Operations Program Manager</div>
+  <h1>A launch rarely slips inside one team. It slips in the gray areas between functional owners. I have run the roadmap, the readiness work and the reporting that cover those areas, and I build the tooling myself.</h1>
+  <div class="sub">A plan for owning Rubrik's highest-visibility programs through general availability, and for the processes, dashboards and AI-enabled workflows the product organization runs on.</div>
+  <div class="tags">
+    <div class="tag"><strong>100+ feature backlog</strong> run with engineering in Agile across 3 regions</div>
+    <div class="tag"><strong>Releases 25% faster</strong>, time-to-market cut 20%</div>
+    <div class="tag"><strong>$2M+ first-year revenue</strong> on new product launches</div>
+    <div class="tag"><strong>1,200-opportunity dashboard</strong> built as a program's source of truth</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating repetitive analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | <a href="https://adhi-product-ai.vercel.app/ref/rubrik" style="color:inherit;text-decoration:underline">Portfolio</a> | <a href="https://www.linkedin.com/in/adhithyarokhith/" style="color:inherit;text-decoration:underline">LinkedIn</a></div>
+  </div>
+  <div class="brand">PRODUCT STRATEGY &amp; OPERATIONS PITCH DECK</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Programs rarely miss on the plan. They miss <span class="accent">on the handoff nobody owned.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What owning the outcome takes</h3>
+      <div class="line">Knowing the work: what each program is building, why and for whom, well enough to spot a risk before anyone raises it.</div>
+      <div class="line">Need dates every affected function has agreed to, with one record of status that is correct, current and verified.</div>
+      <div class="line">Processes and tooling that people choose to use, because adoption is the measure and anything unused gets retired.</div>
+    </div>
+    <div class="col">
+      <h3>Where I have done it</h3>
+      <div class="line">At <b>Sensata</b>, I ran the sensor product roadmap and a 100+ feature backlog with engineering across 3 regions, and owned new product launches across North America and Europe.</div>
+      <div class="line">As <b>Pricing Lead at Sensata</b>, I led a margin program of 1,200 opportunities and built the Power BI dashboard that showed leadership what to prioritize.</div>
+      <div class="line">At <b>Applied Materials</b>, I automate repetitive analysis with AI agents built on Claude and run OKRs with weekly and quarterly business reviews.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: programs that shipped faster, and tooling built for the people who had to use it.</div></div>
+  <div class="brand">PRODUCT STRATEGY &amp; OPERATIONS PITCH DECK</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>Five things the role owns, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">1. Critical cross-functional programs, from planning through general availability.</div></div>
+      <div class="quote"><div class="q">2. Ambiguous direction turned into phased plans with owners and need dates.</div></div>
+      <div class="quote"><div class="q">3. Risks and blockers surfaced early, with impact and a recommended path.</div></div>
+      <div class="quote"><div class="q">4. Processes designed as a user experience, measured by adoption.</div></div>
+      <div class="quote"><div class="q">5. Tooling, automation and AI-enabled workflows such as dashboards and bots.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>1. Launch programs, Sensata:</b> owned positioning, pricing, channel and launch for new sensing products across North America and Europe, with $2M+ first-year revenue.</div></div>
+      <div class="proof"><div class="p"><b>2. From directive to program, Sensata:</b> a margin program of 1,200 opportunities against a $627M target across 3 regions, recovering $700K+ in 2 quarters.</div></div>
+      <div class="proof"><div class="p"><b>3. Early signal, Sensata:</b> a BU-wide Power BI model flagging line items for action; a dashboard that surfaced $433M for leadership to prioritize.</div></div>
+      <div class="proof"><div class="p"><b>4. Adoption, Sensata:</b> KPI frameworks on 50K+ connected devices lifted feature adoption 18%; enablement for 50+ reps improved win rates 30%.</div></div>
+      <div class="proof"><div class="p"><b>5. Automation, Applied Materials and Plug Power:</b> AI agents built on Claude for repetitive analysis; Mar-Tech stack automated for closed-loop reporting, cost per lead cut 50%.</div></div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT STRATEGY &amp; OPERATIONS PITCH DECK</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Ship faster, land the launch, then check that people use it.</h2>
+  <div class="lede">Three results from Sensata, where I defined and executed the product roadmap for sensor solutions and took new products to market.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">25% Faster Releases</div>
+      <div class="lbl">Time-to-Market Cut 20%</div>
+      <div class="desc">Managed a backlog of 100+ features with engineering across 3 regions, in Agile, alongside the product roadmap for sensor solutions in automotive and industrial segments.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$2M+ First Year</div>
+      <div class="lbl">New Products, Two Continents</div>
+      <div class="desc">Owned GTM for new sensing products across North America and Europe: positioning, pricing, channel and launch, with enablement for 50+ sales reps and win rates up 30%.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+18% Adoption</div>
+      <div class="lbl">Measured, Then Improved</div>
+      <div class="desc">Built KPI frameworks in SQL + GA4 on 50K+ connected industrial devices to find high-intent cohorts and adoption signals; 30+ customer interviews raised CSAT 22%.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 26pt;">The same habits run today at Applied Materials: one market view built with Sales, Engineering and Accounts, OKRs with weekly and quarterly reviews, and Claude AI agents on the repetitive analysis.</div>
+  <div class="brand">PRODUCT STRATEGY &amp; OPERATIONS PITCH DECK</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter in Rubrik's product organization could look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Learn the top programs well enough to spot risk unprompted</div>
+      <div class="body">Sit with each functional owner, write down what every program is building, why and for whom, and map the need dates and the handoffs that have no named owner yet. Same first move as building one market view with Sales, Engineering and Accounts at Applied Materials.</div>
+      <div class="why"><strong>Why first:</strong> risks show up in the space between two owners, and only someone who knows the work can see them.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Make one program the reference for how status is kept</div>
+      <div class="body">Give one high-visibility program a phased plan, clear owners, agreed need dates and a single verified status record, with each risk carrying its impact and a recommended path. Same discipline as the 1,200-opportunity dashboard at Sensata.</div>
+      <div class="why"><strong>Why now:</strong> one program run well is the easiest way to show other teams what good looks like.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Ship one process and one automation, then measure adoption</div>
+      <div class="body">Pick the most repeated manual step in program reporting, replace it with a dashboard or an AI-enabled workflow, gather feedback, and retire whatever it makes redundant. Same habit as the Claude AI agents I run on repetitive analysis today.</div>
+      <div class="why"><strong>Why this holds:</strong> guardrails people adopt outlast gates they route around.</div>
+    </div>
+  </div>
+  <div class="brand">PRODUCT STRATEGY &amp; OPERATIONS PITCH DECK</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>The role has two halves: carry the launch, and build what the next launch runs on. I have done both, with numbers on each.</h2>
+  <div class="body">
+    <p>The program half: <strong>a 100+ feature backlog across 3 regions</strong>, <strong>releases 25% faster</strong>, <strong>$2M+ in first-year revenue</strong> on new products, and a margin program that recovered <strong>$700K+ in 2 quarters</strong>.</p>
+    <p>The systems half: <strong>a Power BI dashboard as the source of truth</strong> for 1,200 opportunities, <strong>adoption up 18%</strong> on 50K+ connected devices, and <strong>Claude AI agents</strong> on the repetitive analysis. I would welcome 15 minutes with the hiring team to walk through the 90-day plan.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    <a href="https://adhi-product-ai.vercel.app/ref/rubrik" style="color:inherit;text-decoration:underline">Portfolio</a> | <a href="https://www.linkedin.com/in/adhithyarokhith/" style="color:inherit;text-decoration:underline">LinkedIn</a>
+  </div>
+  <div class="brand">PRODUCT STRATEGY &amp; OPERATIONS PITCH DECK</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

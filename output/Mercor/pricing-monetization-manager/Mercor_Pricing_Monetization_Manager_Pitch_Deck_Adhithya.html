@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mercor Pricing and Monetization Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .cover h1 { font-size: 21pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #0f766e; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f0fdfa; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #115e59; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f0fdfa; border-left: 4pt solid #0f766e; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #115e59; line-height: 1.44; font-weight: 600; }
+
+  .stack { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12pt; margin-top: 8pt; }
+  .layer { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0f766e; padding: 11pt 12pt 10pt 12pt; }
+  .layer .k { font-size: 8.2pt; color: #0f766e; letter-spacing: 1.3pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .layer .ttl { font-size: 11pt; font-weight: 800; color: #0f172a; line-height: 1.18; margin-bottom: 6pt; }
+  .layer .body { font-size: 8.7pt; color: #334155; line-height: 1.42; margin-bottom: 6pt; }
+  .layer .src { font-size: 8.1pt; color: #64748b; line-height: 1.4; padding-top: 6pt; border-top: 1pt dashed #cbd5e1; }
+  .layer .src strong { color: #0f766e; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #0f766e; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ccfbf1 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Mercor Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Mercor Pricing and Monetization Manager</div>
+  <h1>Mercor sits in the middle of a data marketplace: what you pay for a corpus on one side, what a lab pays for it on the other. The margin lives in the model between them, and that model is what I build.</h1>
+  <div class="sub">A margin program built from 1,200 deal-level pricing decisions at Sensata, a channel repricing that moved partner margins on the indirect side, and a deal-pricing guardrail I designed from scratch as founder of PriceKeel.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ margin recovered</strong> in 2 quarters, Sensata Bleeders and Leakers</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor and channel-partner margins in under 2 quarters</div>
+    <div class="tag"><strong>$433M in margin gaps</strong> surfaced against a $627M target</div>
+    <div class="tag"><strong>Guardrail engine built from scratch</strong>, learned from closed-won and closed-lost deals</div>
+    <div class="tag"><strong>AI agents built on Claude</strong> automating repetitive analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/mercor</div>
+  </div>
+  <div class="brand">DATA MARKETPLACE PRICING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The problem, as I read it</div>
+  <h2>Every new data type arrives without a market price. The risk is pricing each deal from scratch, <span class="accent">so two labs buying the same data pay two unrelated numbers.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What makes it hard</h3>
+      <div class="line"><b>Thin benchmarks.</b> Your posting says it outright: public benchmarks for pricing data assets are thin, so judgment has to be structured, not improvised per deal.</div>
+      <div class="line"><b>Two sides moving at once.</b> Acquisition cost, extraction, human QC, PII work and inference all sit under the sell price, and each one moves on its own.</div>
+      <div class="line"><b>Many units.</b> Per repo, per file, per video minute, per audio hour, each with quality attributes that should shift price inside the unit.</div>
+    </div>
+    <div class="col">
+      <h3>Where I've faced the same shape</h3>
+      <div class="line">At <b>Sensata</b>, I built one view of where margin leaked across 1,200 pricing opportunities, 3 regions, 4 product families and 20 product lines.</div>
+      <div class="line">On the <b>indirect side</b>, I repriced parts sold through distribution and moved distributor and channel-partner margins from 53% to 61%.</div>
+      <div class="line">At <b>PriceKeel</b>, I designed the guardrail and the audit trail that make every discount exception explainable to Finance.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The common thread: turn one-off pricing calls into a model that's consistent across deals and defensible line by line.</div></div>
+  <div class="brand">DATA MARKETPLACE PRICING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">A proposed frame</div>
+  <h2>Four layers I'd build first, so every data type gets priced the same way.</h2>
+  <div class="lede">A working sketch from the posting alone, to be pressure-tested with Sourcing, Sales, Finance and Product in the first weeks.</div>
+  <div class="stack">
+    <div class="layer">
+      <div class="k">Layer 1 | Unit</div>
+      <div class="ttl">Define the priceable unit and its quality attributes</div>
+      <div class="body">One unit per data type, plus the few attributes (domain, rarity, cleanliness) that move price within it.</div>
+      <div class="src"><strong>Built on:</strong> Sensata pricing work across 4 product families and 20 product lines.</div>
+    </div>
+    <div class="layer">
+      <div class="k">Layer 2 | Buy side</div>
+      <div class="ttl">Cost to serve and acquisition ceilings</div>
+      <div class="body">Fully loaded cost per unit (acquisition, extraction, QC, PII, inference) sets the walk-away price for each corpus.</div>
+      <div class="src"><strong>Built on:</strong> bid strategy at Plug Power, knowing when to pay up and when to pull back.</div>
+    </div>
+    <div class="layer">
+      <div class="k">Layer 3 | Sell side</div>
+      <div class="ttl">Rate cards and tiers by volume and segment</div>
+      <div class="body">Value-based list rates per unit, volume tiers for recurring data products, and guardrails for deal-level exceptions.</div>
+      <div class="src"><strong>Built on:</strong> value-based pricing at Applied Materials and the PriceKeel guardrail engine.</div>
+    </div>
+    <div class="layer">
+      <div class="k">Layer 4 | Feedback</div>
+      <div class="ttl">Win/loss and renewal loop</div>
+      <div class="body">Every closed deal feeds back into the rate card, so prices move on evidence instead of anecdote.</div>
+      <div class="src"><strong>Built on:</strong> PriceKeel guardrails learned from closed-won and closed-lost deals.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The output Finance and leadership get: a pricing and forecasting toolkit to judge a new data product before it launches.</div></div>
+  <div class="brand">DATA MARKETPLACE PRICING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof</div>
+  <h2>Models built from zero, with results that showed up in margin.</h2>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin recovered in 2 quarters</div>
+      <div class="desc">Bleeders and Leakers at Sensata: negotiations built on competitive gaps and customer willingness to pay, inside a multi-$100M Industrial BU.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Channel-partner margins</div>
+      <div class="desc">Repriced parts sold through distribution in under 2 quarters, the indirect side of the revenue mix.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin gaps surfaced</div>
+      <div class="desc">1,200 pricing opportunities against a $627M target, with win rate and average dollars per win, ranked by salesperson and product line.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">Plus +12% YoY revenue and +8% market share from price realignment benchmarked against 10+ competitors, and today, competitive value-based pricing and forecasting models at Applied Materials, with Claude AI agents handling the repetitive analysis.</div>
+  <div class="brand">DATA MARKETPLACE PRICING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on Mercor's pricing mandate could look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Month 1</div>
+      <div class="ttl">Map the real unit economics</div>
+      <div class="body">Sit with Sourcing, Sales and Finance to rebuild fully loaded cost and realized price per unit for the highest-volume data types, deal by deal.</div>
+      <div class="why"><strong>Why first:</strong> the Bleeders and Leakers build started the same way, by seeing the real gap before proposing a model.</div>
+    </div>
+    <div class="card">
+      <div class="label">Month 2</div>
+      <div class="ttl">Ship the first rate card and ceilings</div>
+      <div class="body">Publish a rate card for one or two recurring data products and acquisition cost ceilings for the matching corpora, with the margin math visible.</div>
+      <div class="why"><strong>Why now:</strong> one consistent, defensible price beats a perfect framework nobody uses yet.</div>
+    </div>
+    <div class="card">
+      <div class="label">Month 3</div>
+      <div class="ttl">Close the loop</div>
+      <div class="body">Wire win/loss and renewal data back into the rate card, and hand Finance the toolkit to judge new data products before launch.</div>
+      <div class="why"><strong>Why this holds:</strong> it's the same evidence-to-guardrail loop PriceKeel runs on every deal.</div>
+    </div>
+  </div>
+  <div class="brand">DATA MARKETPLACE PRICING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You need someone who builds pricing models from scratch and can defend every number to Finance. That's the job I've been doing.</h2>
+  <div class="body">
+    <p>The margin side: <strong>$700K+ recovered in two quarters</strong> and <strong>53% to 61% channel-partner margins</strong> at Sensata, from a model I built across 1,200 opportunities.</p>
+    <p>The defensibility side: a <strong>guardrail engine and Finance-auditable trail</strong> I designed from scratch at PriceKeel, learned from each company's own win/loss history.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/mercor</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">DATA MARKETPLACE PRICING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

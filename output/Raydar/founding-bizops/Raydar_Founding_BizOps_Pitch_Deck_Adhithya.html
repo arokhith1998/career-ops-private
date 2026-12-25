@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Founding BizOps Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.8in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dce7ff 100%); }
+  .cover h1 { font-size: 27pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.8in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eaf0ff; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0037ad; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eaf0ff; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0037ad; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dce7ff 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.9in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+
+  .loop { display: grid; grid-template-columns: repeat(5, 1fr); gap: 11pt; margin-top: 4pt; }
+  .step { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 13pt 13pt 13pt; }
+  .step .k { font-size: 12pt; font-weight: 800; color: #1a56db; margin-bottom: 6pt; }
+  .step .d { font-size: 10.5pt; color: #334155; line-height: 1.5; margin-bottom: 10pt; }
+  .step .w { font-size: 9.3pt; color: #64748b; line-height: 1.4; padding-top: 6pt; border-top: 1pt dashed #cbd5e1; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Founding BizOps</div>
+  <h1>Every customer teaches you something. Here's how I'd turn each lesson into an agent template the next customer starts from.</h1>
+  <div class="sub">A plan for the first Founding BizOps seat, built from pricing, sales operations and AI-agent work I've already done.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ margin</strong> recovered in 2 quarters as Pricing Lead at Sensata</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate repetitive analysis at Applied Materials</div>
+    <div class="tag"><strong>PriceKeel</strong> founder: CRM, CPQ, deal approvals and early-customer pilots</div>
+    <div class="tag"><strong>8-person team</strong> hired and managed at Pixis; churn cut 50%</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/raydar</div>
+  </div>
+  <div class="brand">FOUNDING BIZOPS</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The problem this deck takes on</div>
+  <h2>The first BizOps hire gets projects in six areas at once, <span class="accent">and the lessons stay in one person's head unless something captures them.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>Where one-off work stalls</h4>
+      <div class="line"><b>Each project starts from zero.</b> Recruiting, activation, pricing and customer decks all get solved well once, then solved again the next time someone asks.</div>
+      <div class="line"><b>Nobody agreed on the number.</b> Without one metric per project, a good result and a lucky one look the same on Monday morning.</div>
+      <div class="line"><b>Customers wait on the founders.</b> If a rollout depends on a founder's calendar, activation is capped by that calendar.</div>
+    </div>
+    <div class="panel">
+      <h4>Where I've solved a version of this</h4>
+      <div class="line">At <b>Applied Materials</b>, I use AI agents built on Claude to take repetitive analysis off my plate, so a request that comes up twice stops being manual.</div>
+      <div class="line">At <b>Sensata</b>, I built the Power BI dashboard that tracked 1,200 pricing opportunities against a $627M target, so leadership argued about decisions instead of data.</div>
+      <div class="line">At <b>PriceKeel</b>, I run the CRM, CPQ, forecast reviews and deal approvals myself, and run pilots with early customers.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Your posting asks for agent templates and repeatable workflows built from customer and operating learnings. That is the frame for the next four slides.</div>
+  </div>
+  <div class="brand">FOUNDING BIZOPS</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Founding BizOps seat asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own high-priority special projects across recruiting, growth, customer activation, pricing, sales operations, and customer decks."</div></div>
+      <div class="quote"><div class="q">"Build AI agents on the platform for both customers and internal teams."</div></div>
+      <div class="quote"><div class="q">"Turn customer and operating learnings into reusable agent templates and repeatable workflows."</div></div>
+      <div class="quote"><div class="q">"Define and track company metrics that help the team make better decisions."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Special projects:</b> promoted to Pricing Lead in 10 months; $700K+ margin recovered, distributor margins raised 53% to 61%; hired and managed an 8-person team at Pixis.</div></div>
+      <div class="proof"><div class="p"><b>Agents:</b> Claude AI agents on repeat analysis at Applied Materials; SwipeHire, an AI job-matching platform built zero to one for 50+ early users.</div></div>
+      <div class="proof"><div class="p"><b>Workflows:</b> automated the WordPress and Pardot lead flow (cost per lead -50%) and built an explainable discount guardrail engine at PriceKeel.</div></div>
+      <div class="proof"><div class="p"><b>Metrics:</b> SQL and GA4 KPI frameworks lifted feature adoption 18%; 8+ A/B tests lifted SwipeHire activation 25%.</div></div>
+    </div>
+  </div>
+  <div class="brand">FOUNDING BIZOPS</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proposal</div>
+  <h2>One customer project, <span class="accent">run as five steps that end in a reusable agent template.</span></h2>
+  <div class="lede">Pick whichever project is live: an onboarding, a pricing request or a customer deck. The steps stay the same.</div>
+  <div class="loop">
+    <div class="step"><div class="k">1 | Name the number</div><div class="d">Agree with the COO on the one metric that says the project worked, before work starts.</div><div class="w">Done before: Sensata KPI frameworks</div></div>
+    <div class="step"><div class="k">2 | Do it once by hand</div><div class="d">Run the project end to end myself, and write down every step and decision as it happens.</div><div class="w">Done before: PriceKeel CRM and CPQ setup</div></div>
+    <div class="step"><div class="k">3 | Write the template</div><div class="d">Turn the repeated steps into an agent on the platform, with the judgment calls left to a person.</div><div class="w">Done before: Claude agents at Applied Materials</div></div>
+    <div class="step"><div class="k">4 | Test on a customer</div><div class="d">Hand the template to the next customer's onboarding and watch where they get stuck.</div><div class="w">Done before: SwipeHire, 12+ user interviews</div></div>
+    <div class="step"><div class="k">5 | Report the result</div><div class="d">Show the metric from step one, what changed in the template, and what to automate next.</div><div class="w">Done before: +25% activation, +18% adoption</div></div>
+  </div>
+  <div class="bridge">
+    <div class="t">The founders get a project closed and a template that makes the next one faster. The customer gets an agent doing real work sooner.</div>
+  </div>
+  <div class="brand">FOUNDING BIZOPS</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on the Founding BizOps seat looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">List the projects and the numbers</div>
+      <div class="body">Sit with the COO and founders, list every open project across recruiting, growth, activation, pricing, sales operations and customer decks, and agree on one metric for each.</div>
+      <div class="why"><strong>Why first:</strong> the same habit as the Bleeders &amp; Leakers dashboard, where one set of KPIs ran the whole program.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Close one project, template the repeat</div>
+      <div class="body">Take the project with the clearest owner, finish it by hand, and write the first agent template from the steps that repeated.</div>
+      <div class="why"><strong>Why now:</strong> the way Claude agents already take repeated analysis off my plate at Applied Materials.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Put it in front of a customer</div>
+      <div class="body">Use the template on the next customer onboarding, measure activation against the week-one number, and bring the founders what to fix and what to automate next.</div>
+      <div class="why"><strong>Why this fast:</strong> SwipeHire went from PRD to 50+ early users with activation tracked from day one.</div>
+    </div>
+  </div>
+  <div class="brand">FOUNDING BIZOPS</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You're hiring someone to own company problems from first look to finished work. That's the work I've been doing.</h2>
+  <div class="body">
+    <p>The core proof: <strong>$700K+ margin recovered</strong> as Pricing Lead, a <strong>PriceKeel</strong> founder who runs CRM, CPQ and early-customer pilots, and an <strong>8-person team</strong> hired and managed at Pixis.</p>
+    <p>Add a builder's habit: <strong>Claude AI agents</strong> already running parts of my own analysis, and an AI product taken from zero to one. I would be glad to spend 15 minutes on which project I'd close first.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Portfolio: <strong>adhithyabhaskar.vercel.app/ref/raydar</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">FOUNDING BIZOPS</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

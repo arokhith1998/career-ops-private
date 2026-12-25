@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Different Founding Growth Marketer Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.8in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dce7ff 100%); }
+  .cover h1 { font-size: 27pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.8in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eaf0ff; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0037ad; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eaf0ff; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0037ad; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dce7ff 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.9in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+
+  .loop { display: grid; grid-template-columns: repeat(5, 1fr); gap: 11pt; margin-top: 4pt; }
+  .step { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 13pt 13pt 13pt; }
+  .step .k { font-size: 12pt; font-weight: 800; color: #1a56db; margin-bottom: 6pt; }
+  .step .d { font-size: 10.5pt; color: #334155; line-height: 1.5; margin-bottom: 10pt; }
+  .step .w { font-size: 9.3pt; color: #64748b; line-height: 1.4; padding-top: 6pt; border-top: 1pt dashed #cbd5e1; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Different Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Different Founding Growth Marketer</div>
+  <h1>A pipeline engine you can read in one number: cost per meeting. Here's how I'd build it, and use Different to run it.</h1>
+  <div class="sub">A first-90-days plan built from paid budgets, funnels and AI agents I've already run.</div>
+  <div class="tags">
+    <div class="tag"><strong>$100K/month</strong> in B2B paid budgets owned at Plug Power</div>
+    <div class="tag"><strong>-50% cost per lead</strong> after automating the lead flow into the CRM</div>
+    <div class="tag"><strong>+35% qualified leads</strong> from email and paid launch campaigns at Sensata</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate my repeated analysis at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-growth-ai.vercel.app/ref/different</div>
+  </div>
+  <div class="brand">DIFFERENT FOUNDING GROWTH</div>
+  <div class="num">01</div>
+</div>
+<div class="slide">
+  <div class="eyebrow">The problem this deck takes on</div>
+  <h2>A first growth hire at a company that sells a campaign system has to prove it twice: <span class="accent">to buyers, and in the numbers.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>Where first pipeline engines stall</h4>
+      <div class="line"><b>Channels get judged on clicks.</b> Paid social, search, email, communities and webinars each do a different job, and without cost per meeting by channel the budget drifts to whatever looks busy.</div>
+      <div class="line"><b>The touches don't connect.</b> An ad, a post, a site visit and a meeting request are one buyer path. If each is built separately, buyers stall between them and nobody sees where.</div>
+      <div class="line"><b>The handoff leaks.</b> Meetings that reach an AE a day late, from accounts Sales never picked, count in a report and not in revenue.</div>
+    </div>
+    <div class="panel">
+      <h4>Where I've solved a version of this</h4>
+      <div class="line">At <b>Plug Power</b>, I owned $100K/month and tied SEM to MQL quality and stage 1 opportunities through a closed-loop stack. Cost per lead fell 50%, CPA fell 25%.</div>
+      <div class="line">At <b>Sensata</b>, email and paid launch campaigns plus enablement for 50+ reps kept the handoff fast. Qualified leads rose 35% and win rates rose 30%.</div>
+      <div class="line">At <b>Pixis</b>, an AI marketing platform, I found the stage where a fashion brand's buyers stalled and reached 3x ROAS in a month.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Your posting asks for someone who sees the funnel as stages with conversion between them. That is the frame for the next four slides.</div>
+  </div>
+  <div class="brand">DIFFERENT FOUNDING GROWTH</div>
+  <div class="num">02</div>
+</div>
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Founding Growth Marketer role asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own the meetings and pipeline marketing creates, and report on them every week."</div></div>
+      <div class="quote"><div class="q">"Decide what runs where across paid social, search, email, communities, webinars and events."</div></div>
+      <div class="quote"><div class="q">"Run small bets every week, cut what doesn't work and put budget behind what does."</div></div>
+      <div class="quote"><div class="q">"Build target account lists with our AEs and keep every handoff fast."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Pipeline, reported:</b> SEM tied to MQL quality and stage 1 opportunities across 50+ inbound campaigns; budget plans approved by the leadership team.</div></div>
+      <div class="proof"><div class="p"><b>Channel strategy:</b> LinkedIn, Google, Microsoft and Meta run on bid, audience and creative tests; CPA -25%, wasted spend -15%.</div></div>
+      <div class="proof"><div class="p"><b>Weekly experiments:</b> 15+ A/B tests at Plug Power and 8+ at SwipeHire (activation +25%), cutting what failed and funding what worked.</div></div>
+      <div class="proof"><div class="p"><b>Sales partnership:</b> MQL/SQL handoff and lead scoring in Salesforce, HubSpot and Pardot; decks and case studies for 50+ reps, win rates +30%.</div></div>
+    </div>
+  </div>
+  <div class="brand">DIFFERENT FOUNDING GROWTH</div>
+  <div class="num">03</div>
+</div>
+<div class="slide">
+  <div class="eyebrow">The proposal</div>
+  <h2>A five-stage buyer path, <span class="accent">with one conversion number owned per stage.</span></h2>
+  <div class="lede">Each stage gets a channel job, a metric and a weekly experiment, so the report shows where buyers stall and what was done about it.</div>
+  <div class="loop">
+    <div class="step"><div class="k">1 | Reach</div><div class="d">Paid social and search aimed at a tight account list built with the AEs, not a broad audience.</div><div class="w">Done before: audience layers by title, seniority and industry</div></div>
+    <div class="step"><div class="k">2 | Engage</div><div class="d">Posts, communities and webinars that give the buyer a reason to visit the site a second time.</div><div class="w">Done before: +35% qualified leads at Sensata</div></div>
+    <div class="step"><div class="k">3 | Retarget</div><div class="d">Retargeting and email nurture by stage, with the stall point of each path named and fixed.</div><div class="w">Done before: 3x ROAS from full-funnel restructuring</div></div>
+    <div class="step"><div class="k">4 | Meet</div><div class="d">A fast route from intent to a meeting with the team, routed to the right AE the same day.</div><div class="w">Done before: MQL/SQL handoff and lead scoring</div></div>
+    <div class="step"><div class="k">5 | Learn</div><div class="d">Cost per meeting and conversion by stage every week; losing bets get cut, winners get budget.</div><div class="w">Done before: 15+ A/B tests, CPA -25%</div></div>
+  </div>
+  <div class="bridge">
+    <div class="t">Because the whole path runs inside Different, every stall point is also a product note: what the system should have done for the next customer.</div>
+  </div>
+  <div class="brand">DIFFERENT FOUNDING GROWTH</div>
+  <div class="num">04</div>
+</div>
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on the Different growth seat looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Set the baseline</div>
+      <div class="body">Pull current meetings, pipeline and cost per meeting by channel, agree the target account list with the AEs, and publish the first weekly pipeline report.</div>
+      <div class="why"><strong>Why first:</strong> the same closed-loop habit behind tying SEM to stage 1 opportunities at Plug Power.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Launch two channels and three bets</div>
+      <div class="body">Pick the two channels with the best cost-to-reach for this buyer, connect ad, post, site and meeting request into one path, and start three small experiments.</div>
+      <div class="why"><strong>Why now:</strong> weekly tests are how Plug Power CPA fell 25% and cost per lead fell 50%.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Cut, fund and feed back</div>
+      <div class="body">Cut what missed, move budget to what worked, automate every step done twice with AI agents, and send the first batch of product notes from running campaigns in Different.</div>
+      <div class="why"><strong>Why this fast:</strong> the way I already use Claude AI agents on repeated analysis at Applied Materials.</div>
+    </div>
+  </div>
+  <div class="brand">DIFFERENT FOUNDING GROWTH</div>
+  <div class="num">05</div>
+</div>
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You're hiring a builder who is measured on meetings. That's the number I've built my work around.</h2>
+  <div class="body">
+    <p>The core proof: <strong>$100K/month in paid budgets</strong> tied to pipeline quality, <strong>cost per lead cut 50%</strong>, and <strong>+35% qualified leads</strong> from launch campaigns that Sales could turn into deals.</p>
+    <p>Add a builder's habit: an AI product taken from zero to one, and <strong>Claude AI agents</strong> already running parts of my own analysis. I would be glad to spend 15 minutes on which channels should carry your first meetings.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Portfolio: <strong>adhi-growth-ai.vercel.app/ref/different</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">DIFFERENT FOUNDING GROWTH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

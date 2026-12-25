@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rox Product Marketing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.8in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dce7ff 100%); }
+  .cover h1 { font-size: 27pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9.8in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eaf0ff; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #0037ad; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eaf0ff; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #0037ad; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dce7ff 100%); }
+  .close h2 { font-size: 25pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.9in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+
+  .loop { display: grid; grid-template-columns: repeat(5, 1fr); gap: 11pt; margin-top: 4pt; }
+  .step { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 13pt 13pt 13pt; }
+  .step .k { font-size: 12pt; font-weight: 800; color: #1a56db; margin-bottom: 6pt; }
+  .step .d { font-size: 10.5pt; color: #334155; line-height: 1.5; margin-bottom: 10pt; }
+  .step .w { font-size: 9.3pt; color: #64748b; line-height: 1.4; padding-top: 6pt; border-top: 1pt dashed #cbd5e1; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Rox Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Rox Product Marketing Manager</div>
+  <h1>Revenue agents get adopted when sellers can see them do real work. Here's how I'd launch each new Rox capability around that proof.</h1>
+  <div class="sub">A launch-to-adoption system built from work I've already shipped: launches, enablement, customer research and AI agents.</div>
+  <div class="tags">
+    <div class="tag"><strong>$2M+ first-year revenue</strong> from a launch I owned end to end at Sensata</div>
+    <div class="tag"><strong>+30% win rates</strong> after enablement I built for 50+ reps</div>
+    <div class="tag"><strong>30+ customer interviews</strong> before a line of messaging was written</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate my own repetitive analysis at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/rox</div>
+  </div>
+  <div class="brand">ROX PRODUCT MARKETING</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The problem this deck takes on</div>
+  <h2>A feature launch asks buyers to try something. <span class="accent">An agent launch asks them to hand over the work.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>Why agent launches are harder</h4>
+      <div class="line"><b>Trust comes before adoption.</b> A seller won't let an agent manage part of the customer lifecycle until they've watched it do something they'd have done themselves, and done it right.</div>
+      <div class="line"><b>The story has to survive a fast product.</b> When capabilities ship quickly, the website, the demo, the deck and the talk track drift apart unless someone owns keeping them in sync.</div>
+      <div class="line"><b>Two audiences, one truth.</b> Business buyers want the outcome; technical evaluators want to know how the integrations and context actually connect. Both versions have to be accurate.</div>
+    </div>
+    <div class="panel">
+      <h4>Where I've solved a version of this</h4>
+      <div class="line">At <b>Sensata</b>, I launched new sensing products to OEM and distributor engineers, a buyer that rejects vague claims. 30+ interviews shaped the messaging; conversion on priority launches rose 15%.</div>
+      <div class="line">The <b>enablement</b> I built for 50+ reps turned that story into decks and case studies they used in live deals. Win rates went up 30%.</div>
+      <div class="line">At <b>Applied Materials</b>, I run AI agents built on Claude on my own repetitive analysis, so I know first-hand what it takes to trust an agent's output.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The posting puts it plainly: find concrete examples that show the product doing meaningful work. That's the center of the system on the next slides.</div>
+  </div>
+  <div class="brand">ROX PRODUCT MARKETING</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the Product Marketing Manager role asks for, and where the proof sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own product launches from understanding to adoption. Define the audience, customer problem, positioning, and desired action."</div></div>
+      <div class="quote"><div class="q">"Help Sales win. Build pitch materials, competitive guidance, use cases, and talk tracks that sellers can use in real conversations."</div></div>
+      <div class="quote"><div class="q">"Bring market insight back to the product. Turn customer conversations, competitive research, and analyst feedback into clear recommendations."</div></div>
+      <div class="quote"><div class="q">"Hands-on use of AI tools to research, create, and improve your work, with careful judgment about the quality of their output."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Launch, understanding to adoption:</b> owned GTM for new sensing products across North America and Europe (positioning, pricing, channel, launch), $2M+ in first-year revenue and +35% qualified leads.</div></div>
+      <div class="proof"><div class="p"><b>Sales enablement that gets used:</b> pitch decks and case studies for 50+ reps, plus competitor analysis across EMEA and the US; win rates up 30%.</div></div>
+      <div class="proof"><div class="p"><b>Insight back to product:</b> 30+ OEM and distributor interviews fed a 100+ feature backlog I ran with Engineering; the enhancements raised CSAT 22%.</div></div>
+      <div class="proof"><div class="p"><b>AI as a daily tool:</b> Claude AI agents automate repetitive market and forecasting analysis at Applied Materials; SwipeHire, an AI product I built on the OpenAI API, reached 50+ early users.</div></div>
+    </div>
+  </div>
+  <div class="brand">ROX PRODUCT MARKETING</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proposal</div>
+  <h2>A five-step launch loop for every new capability, <span class="accent">built around one piece of proof.</span></h2>
+  <div class="lede">Each launch starts by finding one real example of the agent doing meaningful work for a customer, then carries that same example through the message, the demo, the field kit and the follow-up.</div>
+  <div class="loop">
+    <div class="step"><div class="k">1 | Understand</div><div class="d">Sit with Engineering on the capability, then talk to the sellers who'd use it. Write down the one job it takes off their plate.</div><div class="w">Done before: 30+ interviews ahead of the Sensata launch</div></div>
+    <div class="step"><div class="k">2 | Position</div><div class="d">One audience, one problem, one desired action. A business version and a technical version that say the same true thing.</div><div class="w">Done before: messaging that lifted conversion 15%</div></div>
+    <div class="step"><div class="k">3 | Show</div><div class="d">Build the demo around that real example, then reuse it in the video script, the web page and the launch post.</div><div class="w">Done before: SwipeHire positioning and 8+ landing-page tests</div></div>
+    <div class="step"><div class="k">4 | Enable</div><div class="d">Pitch slide, talk track, objection notes and a competitive line, tested with a few sellers before it ships to everyone.</div><div class="w">Done before: enablement for 50+ reps, win rates +30%</div></div>
+    <div class="step"><div class="k">5 | Measure</div><div class="d">Track adoption and what sellers hear in calls, then feed it back into messaging and the product roadmap.</div><div class="w">Done before: interview insight that raised CSAT 22%</div></div>
+  </div>
+  <div class="bridge">
+    <div class="t">The loop is repeatable on purpose. The posting asks for ways of working where quality and speed both go up as Rox scales, and a shared template per launch is how that happens.</div>
+  </div>
+  <div class="brand">ROX PRODUCT MARKETING</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month on the Rox Product Marketing team looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Use the product until it's obvious</div>
+      <div class="body">Run Rox on real accounts, sit in on sales calls and customer success check-ins, and list the moments where the agent clearly saves a seller time.</div>
+      <div class="why"><strong>Why first:</strong> the same field-first habit behind the 30+ interviews that shaped the Sensata launch.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Ship one proof-led asset</div>
+      <div class="body">Pick one capability, find one customer example of it doing meaningful work, and turn it into a short demo plus a talk track sellers can use the same week.</div>
+      <div class="why"><strong>Why now:</strong> enablement built from real examples is what moved Sensata win rates 30%.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Stand up the launch template</div>
+      <div class="body">Turn the five-step loop into a shared launch doc and content checklist, with AI handling first drafts and research and a human checking every claim before it goes out.</div>
+      <div class="why"><strong>Why this fast:</strong> the same way I already use Claude AI agents for repetitive analysis at Applied Materials.</div>
+    </div>
+  </div>
+  <div class="brand">ROX PRODUCT MARKETING</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You're hiring someone to make a complex product clear enough that sellers act on it. That's the work I've been shipping.</h2>
+  <div class="body">
+    <p>The core proof: a launch I owned end to end that did <strong>$2M+ in its first year</strong>, messaging grounded in <strong>30+ customer interviews</strong>, and enablement for <strong>50+ reps that lifted win rates 30%</strong>.</p>
+    <p>Add to that a builder's habit: an AI product taken from zero to one, and <strong>Claude AI agents</strong> already running parts of my own analysis. That's the mix the posting describes as a generalist who shapes the strategy and makes the work.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Portfolio: <strong>adhi-product-ai.vercel.app/ref/rox</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">ROX PRODUCT MARKETING</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

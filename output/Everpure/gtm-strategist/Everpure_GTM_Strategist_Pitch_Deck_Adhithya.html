@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Everpure GTM Strategist Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #6d28d9; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #6d28d9; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #6d28d9; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #6d28d9; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #6d28d9; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f5f3ff; border-left: 3pt solid #6d28d9; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #5b21b6; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f5f3ff; border-left: 4pt solid #6d28d9; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #5b21b6; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #6d28d9; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #6d28d9; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #6d28d9; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #6d28d9; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Everpure Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Everpure GTM Strategist</div>
+  <h1>Everpure already has the telemetry and the Salesforce data. The work is closing the loop from that data to a segment, a field play and a quarterly decision. I have run each link of that loop, with numbers attached.</h1>
+  <div class="sub">A plan for quantitative ICPs, funnel-friction diagnosis, field and partner playbooks, and closed-loop GTM governance on the Everpure Platform and Portworx.</div>
+  <div class="tags">
+    <div class="tag"><strong>50K+ connected devices</strong> turned into high-intent cohorts with SQL + GA4, +18% feature adoption</div>
+    <div class="tag"><strong>$627M pipeline, 1,200 opportunities</strong> in one funnel dashboard: win rate, avg $/win, stage distribution</div>
+    <div class="tag"><strong>+30% win rate</strong> from enablement built for 50+ reps</div>
+    <div class="tag"><strong>53% to 61%</strong> distributor and channel-partner margins in under 2 quarters</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating the repetitive analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/everpure</div>
+  </div>
+  <div class="brand">GTM STRATEGY PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>GTM strategy fails quietly: the segmentation is right, the dashboard is right, and <span class="accent">the field still sells the way it did last quarter.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What closing the loop takes</h3>
+      <div class="line">ICPs by segment and geography that come from customer telemetry and account history, so targeting can be tested against pipeline.</div>
+      <div class="line">A funnel read from qualification through expansion that names the stage, the segment and the owner where deals slow down.</div>
+      <div class="line">Plays simple enough for direct sellers and partners to run, with adoption and revenue tracked, and a quarterly review where the data changes the plan.</div>
+    </div>
+    <div class="col">
+      <h3>Where I have done it</h3>
+      <div class="line">At <b>Sensata</b>, I built KPI frameworks in SQL + GA4 on 50K+ connected devices and found the cohorts worth targeting first.</div>
+      <div class="line">As <b>Pricing Lead</b>, I built the funnel dashboard for 1,200 opportunities against a $627M target and led the program that recovered $700K+ in margin in 2 quarters.</div>
+      <div class="line">In <b>product marketing</b>, I equipped 50+ reps with enablement that improved win rates 30%, and owned a launch worth $2M+ in first-year revenue.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: analysis that ended in a field action someone ran, and a review cadence that checked whether it worked.</div></div>
+  <div class="brand">GTM STRATEGY PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>Five things the role owns, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">1. Quantitative ICP and segmentation strategy, grounded in customer telemetry.</div></div>
+      <div class="quote"><div class="q">2. Diagnosing and resolving sales-cycle friction across the funnel.</div></div>
+      <div class="quote"><div class="q">3. Finding the enterprise markets with the clearest path to leadership.</div></div>
+      <div class="quote"><div class="q">4. GTM playbooks for field and partner teams, with adoption tracked.</div></div>
+      <div class="quote"><div class="q">5. Closed-loop governance between field data and quarterly planning.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>1. ICP from telemetry, Sensata:</b> SQL + GA4 cohort frameworks on 50K+ connected devices, +18% feature adoption; customer and competitor analysis across EMEA and the US.</div></div>
+      <div class="proof"><div class="p"><b>2. Funnel friction, Sensata:</b> pipeline funnel, win rate, avg $/win and stage distribution for 1,200 opportunities; $433M surfaced by salesperson and product line.</div></div>
+      <div class="proof"><div class="p"><b>3. Market selection, Applied Materials and Safran:</b> market sizing with Sales, Engineering and Accounts; 170 facilities narrowed to a SAM of 28.</div></div>
+      <div class="proof"><div class="p"><b>4. Playbooks, Sensata and Pixis:</b> enablement for 50+ reps (+30% win rate); vertical playbooks behind a 50% churn cut; channel margins 53% to 61%.</div></div>
+      <div class="proof"><div class="p"><b>5. Governance, Plug Power and Sensata:</b> closed-loop reporting on Salesforce tied to stage 1 opportunities; OKRs with weekly and quarterly reviews.</div></div>
+    </div>
+  </div>
+  <div class="brand">GTM STRATEGY PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Segment from behavior, find where deals stall, then put a play in the field and measure it.</h2>
+  <div class="lede">Three results from the same motion at Sensata. Each began as a data question and ended as something Sales did differently.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">50K+ Devices</div>
+      <div class="lbl">Telemetry Turned Into Target Cohorts</div>
+      <div class="desc">Built KPI frameworks in SQL + GA4 on connected industrial devices, identified high-intent cohorts and adoption signals, and lifted feature adoption 18%.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M Surfaced</div>
+      <div class="lbl">Funnel Friction, Named by Owner</div>
+      <div class="desc">One Power BI view of 1,200 opportunities against a $627M target across 3 regions, 4 product families and 20 product lines. The program that followed recovered $700K+ in margin in 2 quarters.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+30% Win Rate</div>
+      <div class="lbl">A Play the Field Actually Ran</div>
+      <div class="desc">Enablement decks and case studies for 50+ reps, built from competitive and customer analysis, alongside a launch that drove $2M+ in first-year revenue.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The partner side moved too: repricing parts sold through distribution raised distributor and channel-partner margins from 53% to 61% in under 2 quarters.</div>
+  <div class="brand">GTM STRATEGY PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter in Everpure's GTM strategy seat could look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Baseline the ICP from Salesforce and telemetry</div>
+      <div class="body">Pull won, lost and expansion history by segment and geography, join it to customer telemetry, and draft a first quantitative ICP for one core segment. Same starting move as the cohort work on 50K+ connected devices.</div>
+      <div class="why"><strong>Why first:</strong> every later play and review depends on agreeing who the best-fit customer is.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Find one stalled stage and pilot one field motion</div>
+      <div class="body">Read stage conversion and cycle time from qualification through expansion, pick the bottleneck with the most pipeline behind it, and pilot a repeatable motion with Sales Strategy and Sales Ops. Same read as the 1,200-opportunity funnel dashboard.</div>
+      <div class="why"><strong>Why now:</strong> one measured pilot earns more field trust than a full framework.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Ship the playbook and the scorecard together</div>
+      <div class="body">Turn the pilot into a field and partner playbook with Product Marketing, define adoption and revenue KPIs, and bring the first scorecard into quarterly planning. Same cadence as the OKRs and quarterly reviews I run today.</div>
+      <div class="why"><strong>Why this holds:</strong> a playbook with a scorecard gets refined; one without gets forgotten.</div>
+    </div>
+  </div>
+  <div class="brand">GTM STRATEGY PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>The role connects insight to field action. I have built the insight, shipped the field action, and run the review that checks one against the other.</h2>
+  <div class="body">
+    <p>The analytical half: <strong>cohorts from 50K+ connected devices</strong>, a <strong>$627M pipeline funnel</strong> that surfaced $433M for leadership, and market sizing models across multiple product groups at Applied Materials today.</p>
+    <p>The execution half: <strong>+30% win rate across 50+ reps</strong>, <strong>$2M+ first-year revenue</strong> on a launch across North America and Europe, and <strong>channel margins from 53% to 61%</strong>. I would welcome 15 minutes with the hiring team to walk through the 90-day plan.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/everpure</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">GTM STRATEGY PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

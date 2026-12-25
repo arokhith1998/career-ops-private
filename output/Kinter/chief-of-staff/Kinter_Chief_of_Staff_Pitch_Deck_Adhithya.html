@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kinter Chief of Staff Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 32pt; font-weight: 800; color: #0f172a; line-height: 1.08; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 24pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eef3fc; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #123a91; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 26pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.5in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="slide cover">
+<div class="prep">Prepared for the Kinter Hiring Team</div><div class="eyebrow">Pitch Deck | Kinter Chief of Staff</div><h1>The projects without an owner are usually the ones worth the most. I pick them up, put a number on them, and get them working.</h1><div class="sub">GTM projects, finance-facing operations, and AI agents built on Claude.</div><div class="tags"><div class="tag"><strong>PriceKeel</strong> founder, selling to RevOps, Sales leadership and Finance</div><div class="tag"><strong>$700K+</strong> in margin recovered in 2 quarters by the program I led at Sensata</div><div class="tag"><strong>53% to 61%</strong> distributor and channel-partner margins</div><div class="tag"><strong>30%</strong> better win rates from decks and case studies built for 50+ reps</div><div class="tag"><strong>8-person team</strong> hired and managed at Pixis</div></div><div class="who"><div class="nm">Adhithya Rokhith Bhaskar</div><div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | <a href="https://adhithyabhaskar.vercel.app/ref/kinter" style="color:inherit;text-decoration:underline">Portfolio</a> | <a href="https://www.linkedin.com/in/adhithyarokhith/" style="color:inherit;text-decoration:underline">LinkedIn</a></div></div>
+<div class="brand">KINTER CHIEF OF STAFF</div><div class="num">01</div></div>
+<div class="slide">
+<div class="eyebrow">Why this deck exists</div><h2>Kinter sells to CFOs. <span class="accent">So do I: PriceKeel records pricing decisions with evidence Finance can audit.</span></h2><div class="split"><div class="panel"><h4>What this seat has to move</h4><div class="line">Outbound has to become repeatable, so pipeline does not depend on who happens to be having a good month.</div><div class="line">Private equity firms can open many finance teams at once, but only if someone looks after the channel week to week.</div><div class="line">Customer stories and delivery sit between teams, which is where projects tend to lose their owner.</div></div><div class="panel"><h4>What I have run, hands on</h4><div class="line">At <b>PriceKeel</b>, I run the CRM, forecast and pipeline reviews, pilots with early customers and the first fundraise.</div><div class="line">At <b>Sensata</b>, I led a margin program across 3 regions and partnered with senior executives on revenue models and multimillion-dollar quotes.</div><div class="line">At <b>Applied Materials</b>, I automate repetitive analysis with AI agents built on Claude, and run OKRs with weekly and quarterly reviews.</div></div></div><div class="bridge"><div class="t">Define the problem, set the measure, get it working, hand it over. That is the work I want to do at Kinter with the COO.</div></div>
+<div class="brand">KINTER CHIEF OF STAFF</div><div class="num">02</div></div>
+<div class="slide">
+<div class="eyebrow">The role, mapped</div><h2>What the Chief of Staff posting asks for, and where the proof sits.</h2><div class="grid2"><div class="col"><h3>What the role covers</h3><div class="quote"><div class="q">"Drive our biggest GTM projects with the COO, from scaling outbound to opening new partner channels."</div></div><div class="quote"><div class="q">"You can build a model, question its assumptions, and explain what it means for the business."</div></div><div class="quote"><div class="q">"You already use AI tools and agents in your own work"</div></div><div class="quote"><div class="q">"Customer stories and content: interview customers and write case studies and articles."</div></div></div><div class="col"><h3>My Proof</h3><div class="proof"><div class="p"><b>Channels:</b> raised distributor and channel-partner margins from 53% to 61% in under 2 quarters at Sensata; automated the lead flow at Plug Power, cutting cost per lead 50%.</div></div><div class="proof"><div class="p"><b>Models:</b> forecasting and market sizing models across multiple product groups at Applied Materials, and AP26 revenue models with Sensata executives.</div></div><div class="proof"><div class="p"><b>AI in the work:</b> agents built on Claude automate repetitive analysis in my current role; built SwipeHire on the OpenAI API.</div></div><div class="proof"><div class="p"><b>Customer proof:</b> ran 30+ customer interviews, and built decks and case studies for 50+ reps, improving win rates 30%.</div></div></div></div>
+<div class="brand">KINTER CHIEF OF STAFF</div><div class="num">03</div></div>
+<div class="slide">
+<div class="eyebrow">The Sensata proof, in depth</div><h2>One margin program across 3 regions, <span class="accent">with a dashboard that showed leadership where to act.</span></h2><div class="lede">I led the Bleeders and Leakers program at Sensata, with negotiations built on competitive gaps and customer willingness to pay, and built its Power BI dashboard with pipeline funnel, regional scorecards, win rate and stage distribution.</div><div class="stat-row"><div class="stat"><div class="n">$627M</div><div class="lbl">Target Tracked</div><div class="desc">1,200 opportunities across 3 regions, 4 product families and 20 product lines, all in one dashboard.</div></div><div class="stat"><div class="n">$433M</div><div class="lbl">Margin Gaps Surfaced</div><div class="desc">Flagged for leadership to prioritize by salesperson and product line.</div></div><div class="stat"><div class="n">$700K+</div><div class="lbl">Recovered in 2 Quarters</div><div class="desc">Recovered through negotiations built on competitive gaps and customer willingness to pay.</div></div></div><div class="lede" style="margin-top: 18pt;">The common thread: find the gap, build the view that shows it, then act on it. That is how I would approach Kinter's GTM projects.</div>
+<div class="brand">KINTER CHIEF OF STAFF</div><div class="num">04</div></div>
+<div class="slide">
+<div class="eyebrow">Three projects from the posting</div><h2>Outbound, private equity referrals, and customer stories: how I would start each one.</h2><div class="week"><div class="card"><div class="label">Outbound</div><div class="ttl">Make one play repeatable before scaling it</div><div class="body">Sit with the BDR team, map where replies turn into meetings, pick one finance-leader segment and one message, and write down the version that works.</div><div class="why"><strong>Related work:</strong> automated the WordPress and Pardot lead flow at Plug Power, cutting cost per lead 50%, and tied campaigns to MQL quality.</div></div><div class="card"><div class="label">Private equity</div><div class="ttl">Treat PE firms as a channel with its own numbers</div><div class="body">List the firms whose portfolios fit, give each an owner and a reason to refer, and track introductions, meetings and pipeline the same way as outbound.</div><div class="why"><strong>Related work:</strong> raised distributor and channel-partner margins from 53% to 61% in under 2 quarters at Sensata.</div></div><div class="card"><div class="label">Customer stories</div><div class="ttl">Turn delivery results into proof the team can use</div><div class="body">Interview finance teams after onboarding, agree on the number that matters to their CFO, and publish it in a form Sales can send the same day.</div><div class="why"><strong>Related work:</strong> ran 30+ customer interviews and built case studies for 50+ reps, improving win rates 30%.</div></div></div>
+<div class="brand">KINTER CHIEF OF STAFF</div><div class="num">05</div></div>
+<div class="slide close">
+<div class="eyebrow">Close</div><h2>You want someone who picks up what has no owner and hands it back working.</h2><div class="body"><p>I led the Sensata program that recovered <strong>$700K+ in two quarters</strong>, and at PriceKeel I sell to Finance and keep a pricing decision trail that <strong>Finance can audit</strong>.</p><p>At Applied Materials I automate repetitive analysis with AI agents built on Claude. I would welcome 15 minutes to talk through which GTM project you would hand over first.</p></div><div class="contact"><strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br><a href="https://adhithyabhaskar.vercel.app/ref/kinter" style="color:inherit;text-decoration:underline">Portfolio</a> | <a href="https://www.linkedin.com/in/adhithyarokhith/" style="color:inherit;text-decoration:underline">LinkedIn</a></div>
+<div class="brand">KINTER CHIEF OF STAFF</div><div class="num">06</div></div>
+</body>
+</html>

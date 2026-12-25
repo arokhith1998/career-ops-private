@@ -144,5 +144,8 @@
 <!-- H-1B Scan 2026-04-13 — UNKNOWN (verify sponsorship before applying), Fit >= 3 -->
 - [ ] https://jobs.lever.co/teamsnap/7e620832-2931-4be9-8ca1-654446a77f1f | TeamSnap | Senior Demand Generation Marketing Manager
 
+- [ ] https://www.amazon.jobs/en/jobs/10627637/enablement-manager-revenue-operations | Amazon.com Services LLC | Enablement Manager, Revenue Operations | San Francisco, California, USA | posted: 2026-12-14
+- [ ] https://www.amazon.jobs/en/jobs/10630899/senior-product-manager-technical-afx | Amazon Web Services, Inc. | Senior Product Manager - Technical, AFX | Santa Clara, California, USA | posted: 2026-12-18
+
 ## Procesadas
 <!-- Evaluated URLs move here -->

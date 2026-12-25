@@ -1,16 +1,18 @@
-Subject: Pricing & Monetization Lead - Adhithya Bhaskar
+Subject: Pricing for OpenArt: plans, credits and the paywall
 
 Hi {Hiring Manager, Pricing & Monetization},
 
-I do not normally reach out before applying, but owning the pricing page, checkout, and upgrade flow with Design and Engineering, not just recommending price points from a slide, is not how most monetization reqs are scoped.
+I don't normally reach out, but owning the pricing page, checkout and upgrade flow with Design and Engineering, not just recommending price points from a slide, is not how most monetization reqs are scoped. I applied for the Pricing & Monetization Lead role.
 
-- At PriceKeel I designed the pricing-decision guardrail engine that ties discount flexibility to a deal's own closed-won and closed-lost history, the value-to-cost logic your posting asks for across individual, business, and enterprise plans.
-- At Sensata I built the FY2026 Bleeders and Leakers dashboard, ranking 1,200 pricing opportunities against a $627M target and surfacing $433M in margin gaps leadership acted on.
-- 30+ structured interviews with OEMs and distributors shaped the pricing behind a $2M+ product launch, the same research-before-number sequence your plans need.
+Built a 6-slide pitch deck so the proof fits on one read.
 
-Built a 6-slide pitch deck mapping this directly to OpenArt's plan. Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/openart-ai
+- At PriceKeel, built the guardrail engine tying discount flexibility to a deal's own closed-won and closed-lost history.
+- At Sensata, surfaced $433M in margin gaps across 1,200 pricing opportunities and recovered $700K+ in 2 quarters.
+- Modeled 3 subscription pricing tiers for SwipeHire and ran 8+ A/B tests.
 
-If you have 15 minutes in the next week or two, I would like to walk through how this maps to what you are building.
+Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/openart-ai
+
+Could we do 15 minutes on how plans and credits are priced today? No worries if this sits with someone else.
 
 Thank you,
 

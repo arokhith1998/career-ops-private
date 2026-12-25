@@ -1,14 +1,17 @@
-Subject: Account scoring, whitespace and the territory governance call
+Subject: Territory design and CRM governance, built from the ground up
 
-Hi {Director, Revenue Operations},
+Hi {Hiring Manager, Revenue Operations},
 
-I don't normally reach out before applying, but the line about partnering with Data Science on account scoring, then owning the governance call once the model is live, is the seat I want, so I'm writing ahead.
+I don't normally reach out, but a territory model owned end to end, with CRM data integrity and escalations in the same seat, is the work I already do at Sensata and at my own startup. I applied for the Revenue Strategy & Operations Manager role.
 
-At Sensata I built the Bleeders and Leakers Power BI dashboard on SQL I wrote myself: 1,200 pricing opportunities against a $627M target across 3 regions and 20 product lines, surfacing $433M in margin gaps for leadership to prioritize by rep and product line, the same account-prioritization logic a territory model needs. At PriceKeel, the company I founded, I built the discount guardrail engine and the audit trail Finance checks before anything ships, so data governance under a live model is a problem I already own. At Applied Materials I run Claude-based AI agents to automate recurring forecasting work, which maps onto this role's AI-enablement half.
+- At Sensata, built a Power BI whitespace model of 1,200 opportunities against a $627M target across 3 regions and 20 product lines, surfacing $433M in margin gaps.
+- Set up and run PriceKeel's CRM, CPQ, forecast and pipeline reviews, and deal approvals.
+- Cut recurring analysis time at Applied Materials by building Claude AI agents for the forecasting and market sizing models.
+- Presented revenue models to senior executives and ran weekly and quarterly business reviews.
 
 Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/rippling
 
-Open to 15 minutes if the timing works, and no worries if this sits with someone else on your team.
+Could we do 15 minutes on how the territory and planning cycle runs today? No worries if this sits with someone else.
 
 Thank you,
 

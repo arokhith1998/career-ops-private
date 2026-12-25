@@ -106,6 +106,14 @@ tracks:
           - "gtm manager"
           - "gtm strategy"
           - "growth marketing"
+          # ADDED 2026-12-23 (candidate): founding growth seats at early-stage
+          # startups. "Founding Growth Marketer" does not contain "growth
+          # marketing", so it was dropping as no-target-role-match.
+          - "growth marketer"
+          - "founding growth"
+          - "founding marketer"
+          - "founding gtm"
+          - "founding demand gen"
           - "performance marketing"
           - "demand generation"
           - "lifecycle marketing"
@@ -135,6 +143,8 @@ tracks:
           - "founder's office"
           - "founder’s office"
           - "founders office"
+          - "founders' office"
+          - "founder office"
           - "ceo's office"
           - "ceo’s office"
           - "office of the ceo"

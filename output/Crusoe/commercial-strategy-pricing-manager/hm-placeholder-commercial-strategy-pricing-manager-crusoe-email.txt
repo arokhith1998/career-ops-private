@@ -1,18 +1,19 @@
-Subject: Usage-based pricing and CPQ ownership in the same seat
+Subject: Usage-based GPU pricing and CPQ in one seat
 
 Hi {Hiring Manager, Commercial Strategy & Pricing},
 
-I do not normally email before applying, but this req pairs deal desk ownership with hands-on CPQ administration in one seat, close to the split I already run between my own startup and my day job.
+I don't normally reach out, but a req that pairs usage-based GPU deal pricing with hands-on CPQ ownership is close to the split I already run between my own startup and my day job. I applied for the Commercial Strategy & Pricing Manager role.
 
-Built a 6-slide pitch deck mapping that work to this brief.
+Built a 6-slide pitch deck so the proof fits on one read.
 
-At PriceKeel I built the CRM, CPQ, deal-approval workflow and discount-guardrail engine from scratch, the same from-the-ground-up build this role asks for at a growth-stage company.
-At Sensata I built a Power BI model ranking 1,200 pricing opportunities against a $627M target, recovering $700K+ in two quarters and lifting distributor margins from 53% to 61%.
-At Applied Materials I set value-based pricing for a fast-moving market and forecast its inflection points, automating the recurring analysis with Claude AI agents.
+- Built PriceKeel's CRM, CPQ, deal-approval workflow and discount guardrail engine from scratch, with an audit trail Finance can sign off on.
+- At Sensata, ranked 1,200 pricing opportunities against a $627M target in Power BI and recovered $700K+ in 2 quarters.
+- Raised distributor margins from 53% to 61% by repricing parts sold through distribution.
+- At Applied Materials, set value-based pricing for a fast-growing market, with the recurring analysis run by Claude AI agents.
 
 Here's the portfolio: https://adhi-pricing-ai.vercel.app/ref/crusoe
 
-Worth 15 minutes on how the deal desk and CPQ work is scoped right now, no worries if this lands with someone else.
+Could we do 15 minutes on how deal desk and CPQ work is scoped today? No worries if this sits with someone else.
 
 Thank you,
 

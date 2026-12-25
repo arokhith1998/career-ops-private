@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Linear Deal Desk Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #6d28d9; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #6d28d9; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #6d28d9; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #6d28d9; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #6d28d9; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #f5f3ff; border-left: 3pt solid #6d28d9; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #5b21b6; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #f5f3ff; border-left: 4pt solid #6d28d9; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #5b21b6; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #6d28d9; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #6d28d9; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #6d28d9; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #6d28d9; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #ede9fe 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #6d28d9; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Linear Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Linear Deal Desk</div>
+  <h1>A deal desk works when an Account Executive knows, before asking, what they can approve on their own. I build that logic for a living, and I have recovered the margin that leaks when it is missing.</h1>
+  <div class="sub">A plan for the quote-to-order-form path, the approval and discount matrix, and order-to-cash controls as usage-based deals arrive.</div>
+  <div class="tags">
+    <div class="tag"><strong>$700K+ margin</strong> recovered in 2 quarters from erosion and price leakage</div>
+    <div class="tag"><strong>Discount guardrail engine</strong> designed at PriceKeel, with an audit trail Finance can audit</div>
+    <div class="tag"><strong>CRM, CPQ and deal approvals</strong> set up and run from scratch</div>
+    <div class="tag"><strong>Multimillion-dollar customer quotes</strong> priced with senior executives</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating the repetitive analysis</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/linear</div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Deals rarely slow down at the price. They slow down <span class="accent">at the question nobody answered in advance.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What a working deal desk takes</h3>
+      <div class="line">An approval and discount matrix an Account Executive can read in a minute: what is self-serve, what needs sign-off, and from whom.</div>
+      <div class="line">One clean path from verbal yes to signed and billed, with quotes and terms right the first time so Finance and Legal are not fixing them later.</div>
+      <div class="line">Controls that live inside the workflow, so deals are recorded correctly and the business stays audit ready without slowing anyone down.</div>
+    </div>
+    <div class="col">
+      <h3>Where I have done it</h3>
+      <div class="line">At <b>PriceKeel</b>, I designed a guardrail engine that reads a live discount exception and recommends an explainable limit from closed-won and closed-lost deals.</div>
+      <div class="line">As <b>Pricing Lead at Sensata</b>, I led the Bleeders &amp; Leakers program that recovered $700K+ in margin in 2 quarters and priced multimillion-dollar quotes.</div>
+      <div class="line">At <b>Applied Materials</b>, I automate repetitive analysis with AI agents built on Claude and price for a fast-growing market.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: pricing decisions made faster because the rules were written down, and safer because every exception left evidence.</div></div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>Five things the role owns, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">1. The quote-to-order-form workflow, from verbal yes to signed and billed.</div></div>
+      <div class="quote"><div class="q">2. The deal approval and discount matrix.</div></div>
+      <div class="quote"><div class="q">3. Order-to-cash with Finance and Legal, free of revenue leakage.</div></div>
+      <div class="quote"><div class="q">4. Usage-based and consumption deals as AI billing rolls out.</div></div>
+      <div class="quote"><div class="q">5. Less manual work, better documentation, audit-ready records.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>1. Quotes and systems, PriceKeel and Sensata:</b> set up and run CRM and CPQ, pipeline reviews and deal approvals; priced multimillion-dollar customer quotes with senior executives.</div></div>
+      <div class="proof"><div class="p"><b>2. Approval logic, PriceKeel:</b> an explainable discount guardrail learned from each company's own closed-won and closed-lost deals.</div></div>
+      <div class="proof"><div class="p"><b>3. Leakage, Sensata:</b> $700K+ in margin recovered in 2 quarters; distributor and channel-partner margins raised from 53% to 61%.</div></div>
+      <div class="proof"><div class="p"><b>4. Pricing a moving market, Applied Materials:</b> competitive, value-based pricing for a fast-growing market, with inflection points forecast so pricing keeps pace with demand.</div></div>
+      <div class="proof"><div class="p"><b>5. Automation and audit, Applied Materials and PriceKeel:</b> AI agents built on Claude for repetitive analysis; an audit trail with evidence Finance can audit.</div></div>
+    </div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Find the leak, fix the price, and leave a record of why.</h2>
+  <div class="lede">Three results from the Sensata Industrial BU, a multi-$100M business where I led global pricing strategy and carried P&amp;L and revenue targets.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$700K+ Recovered</div>
+      <div class="lbl">Margin Back in 2 Quarters</div>
+      <div class="desc">Led the Bleeders &amp; Leakers program against margin erosion and price leakage, with negotiations built on competitive position and customer willingness to pay.</div>
+    </div>
+    <div class="stat">
+      <div class="n">1,200 Opportunities</div>
+      <div class="lbl">One View of Where to Look First</div>
+      <div class="desc">Built the Power BI dashboard against a $627M target across 3 regions, 4 product families and 20 product lines, with win rate, avg $/win and stage distribution. It surfaced $433M for leadership to prioritize.</div>
+    </div>
+    <div class="stat">
+      <div class="n">53% to 61%</div>
+      <div class="lbl">Channel Margins, Repriced</div>
+      <div class="desc">Raised distributor and channel-partner margins in under 2 quarters by repricing parts sold through distribution.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">PriceKeel is the same lesson turned into software: a discount exception should arrive with a recommended limit, the reason for it, and a record of who decided.</div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on Linear's deal desk could look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Walk every step from verbal yes to signed and billed</div>
+      <div class="body">Sit with Account Executives, Finance and Legal, follow recent deals end to end, and log each place a quote was reworked or a question waited on a person. Same first move as the 1,200-opportunity review at Sensata.</div>
+      <div class="why"><strong>Why first:</strong> the slow, manual and leaky spots show up in real deals, not in a process diagram.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Ship version one of the approval and discount matrix</div>
+      <div class="body">Draft the bands with Sales, Finance and Legal: what is self-serve, what needs sign-off, and the evidence each exception should carry. Same logic I designed into the PriceKeel guardrail engine.</div>
+      <div class="why"><strong>Why now:</strong> a simple matrix people use beats a complete one they route around.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Prepare usage-based quotes and remove one manual step</div>
+      <div class="body">Define how a consumption deal is quoted and handed to billing, document it, and automate the most repeated manual check. Same habit as the Claude AI agents I run on repetitive analysis today.</div>
+      <div class="why"><strong>Why this holds:</strong> documented, automated steps are what keep deals recorded correctly at audit time.</div>
+    </div>
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>The role balances deal speed against control. I have worked both sides: recovering margin inside a P&amp;L, and building the guardrail that keeps it from leaking.</h2>
+  <div class="body">
+    <p>The control half: <strong>$700K+ in margin recovered in 2 quarters</strong>, <strong>channel margins from 53% to 61%</strong>, and an audit trail at PriceKeel that records each pricing decision with evidence Finance can audit.</p>
+    <p>The speed half: <strong>CRM, CPQ and deal approvals built from scratch</strong>, <strong>multimillion-dollar quotes</strong> priced with senior executives, and <strong>Claude AI agents</strong> taking the repetitive analysis off the table. I would welcome 15 minutes with the hiring team to walk through the 90-day plan.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/linear</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">DEAL DESK PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>

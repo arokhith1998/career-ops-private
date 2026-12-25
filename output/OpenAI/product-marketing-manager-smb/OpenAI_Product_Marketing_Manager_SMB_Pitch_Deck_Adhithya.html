@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OpenAI Product Marketing Manager, SMB Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  :root { --page-margin: 0in; }
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 24pt; font-weight: 800; color: #0f172a; line-height: 1.16; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d9f2ee 100%); }
+  .cover h1 { font-size: 20.5pt; max-width: 11.4in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; max-width: 11.3in; }
+  .cover .tags { margin-top: 15pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 15pt; padding-top: 10pt; border-top: 1.5pt solid #0f766e; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #eef8f6; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.3pt; color: #115e59; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .line { font-size: 9.2pt; color: #334155; line-height: 1.44; padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .line b { color: #0f172a; font-weight: 700; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.2pt; color: #334155; line-height: 1.44; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+  .bridge { margin-top: 13pt; background: #eef8f6; border-left: 4pt solid #0f766e; padding: 10pt 15pt; }
+  .bridge .t { font-size: 10pt; color: #115e59; line-height: 1.44; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #0f766e; line-height: 1.08; margin-bottom: 4pt; letter-spacing: -0.5pt; }
+  .stat .lbl { font-size: 9.3pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.6pt; color: #64748b; line-height: 1.4; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.3pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.8pt; color: #334155; line-height: 1.42; margin-bottom: 7pt; }
+  .card .why { font-size: 8.3pt; color: #64748b; line-height: 1.42; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #d9f2ee 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.7in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.3pt; color: #334155; line-height: 1.52; max-width: 10.7in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 15pt; font-size: 9.6pt; color: #475569; line-height: 1.58; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+  .slide:not(.cover):not(.close) > .grid2, .slide:not(.cover):not(.close) > .stat-row, .slide:not(.cover):not(.close) > .week { zoom: 1.25; }
+  .bridge { zoom: 1.15; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the OpenAI Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | OpenAI Product Marketing Manager, SMB</div>
+  <h1>A small business adopts software when it recognizes its own workday in it. I find that story in customer interviews, launch on it, and then measure whether people use the product.</h1>
+  <div class="sub">A plan for SMB customer insight, positioning by workflow, launch and partner-integration GTM, and adoption measurement for ChatGPT Business.</div>
+  <div class="tags">
+    <div class="tag"><strong>$2M+ first-year revenue</strong> from new products with GTM owned end to end</div>
+    <div class="tag"><strong>30+ customer interviews</strong> behind product changes that raised CSAT 22%</div>
+    <div class="tag"><strong>+18% feature adoption</strong> from KPI frameworks in SQL and GA4</div>
+    <div class="tag"><strong>+15% conversion</strong> on priority launches from positioning and messaging</div>
+    <div class="tag"><strong>SwipeHire</strong> built zero-to-one on the OpenAI API</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-product-ai.vercel.app/ref/openai</div>
+  </div>
+  <div class="brand">SMB PRODUCT MARKETING PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>For a small business, the hard question is rarely what AI can do. <span class="accent">It is which job to hand it first.</span></h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What SMB product marketing takes</h3>
+      <div class="line">Segments drawn around workflows and buying behavior, so an owner sees their own work in the first line of the story.</div>
+      <div class="line">Launches planned past launch day: a narrative, a workflow demo, a one-pager, FAQs, and a clear next step toward regular use.</div>
+      <div class="line">One set of success metrics shared with Product Growth, Partnerships and Data Science, read often enough to change the plan.</div>
+    </div>
+    <div class="col">
+      <h3>Where I have done it</h3>
+      <div class="line">At <b>Sensata</b>, I owned GTM for new sensing products across North America and Europe: $2M+ first-year revenue.</div>
+      <div class="line">At <b>Pixis</b>, an AI platform, I managed an 8-person team across 8 clients and cut churn 50% with account strategy and vertical playbooks.</div>
+      <div class="line">With <b>SwipeHire</b>, I took an AI product on the OpenAI API from PRD to 50+ early users and improved activation 25%.</div>
+    </div>
+  </div>
+  <div class="bridge"><div class="t">The through-line: start from the customer's own words, turn a technical capability into a reason to act, and judge the launch on adoption.</div></div>
+  <div class="brand">SMB PRODUCT MARKETING PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>Five things the role owns, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">1. SMB segments, needs, buying behavior and workflows.</div></div>
+      <div class="quote"><div class="q">2. Positioning and messaging for a product area.</div></div>
+      <div class="quote"><div class="q">3. Go-to-market plans for new products and partner integrations.</div></div>
+      <div class="quote"><div class="q">4. Customer needs brought into roadmap decisions.</div></div>
+      <div class="quote"><div class="q">5. Success metrics, launch and adoption performance.</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>1. Research, Sensata and Plug Power:</b> 30+ interviews with OEMs and distributors; customer research that drove a 20% increase in conversion rate.</div></div>
+      <div class="proof"><div class="p"><b>2. Positioning, Sensata:</b> technical features turned into customer value propositions, +15% conversion on priority launches; competitor analysis across EMEA and the US.</div></div>
+      <div class="proof"><div class="p"><b>3. GTM, Sensata:</b> positioning, pricing, channel and launch owned for new products, $2M+ first-year revenue; launch campaigns that generated +35% qualified leads.</div></div>
+      <div class="proof"><div class="p"><b>4. Roadmap, Sensata:</b> a 100+ feature backlog managed with engineering across 3 regions; interview insights behind enhancements that raised CSAT 22%.</div></div>
+      <div class="proof"><div class="p"><b>5. Measurement, Sensata and SwipeHire:</b> adoption signals on 50K+ connected devices, +18% feature adoption; 8+ A/B tests and 12+ user interviews, +25% activation.</div></div>
+    </div>
+  </div>
+  <div class="brand">SMB PRODUCT MARKETING PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Listen first, launch on what you heard, then follow the usage.</h2>
+  <div class="lede">Three results from product marketing at Sensata, where the product was technical and the buyer wanted to know what it would do for them.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">30+ Interviews</div>
+      <div class="lbl">Positioning in the Customer's Words</div>
+      <div class="desc">Interviewed OEMs and distributors to find pain points. Most of the positioning came from language they used unprompted, and the insights drove product enhancements that raised CSAT 22%.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$2M+ First Year</div>
+      <div class="lbl">New Products, Owned Through Launch</div>
+      <div class="desc">Owned positioning, pricing, channel and launch for new sensing products across North America and Europe. Messaging lifted conversion 15% on priority launches.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+18% Adoption</div>
+      <div class="lbl">Usage Data Put to Work</div>
+      <div class="desc">Built KPI frameworks in SQL and GA4 on 50K+ connected industrial devices, identifying high-intent cohorts and adoption signals that lifted feature adoption.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The enablement carried it further: decks and case studies for 50+ reps improved win rates 30%.</div>
+  <div class="brand">SMB PRODUCT MARKETING PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on one SMB product area could look like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Learn which job owners hand over first</div>
+      <div class="body">Interview SMB owners and teams across a few industries, read product usage with Data Science, and sort segments by workflow and buying behavior. Same starting move as the 30+ interviews I ran at Sensata.</div>
+      <div class="why"><strong>Why first:</strong> positioning written before the interviews tends to describe the product, not the customer.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Write the narrative and launch on one workflow</div>
+      <div class="body">Draft positioning for the product area, test it with customers, and ship one launch kit: narrative, workflow demo, one-pager and FAQs. Raise safety, policy and trust questions with the right teams while the plan can still change.</div>
+      <div class="why"><strong>Why now:</strong> one workflow told well gives every industry version a pattern to follow.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Read adoption and make it repeatable</div>
+      <div class="body">Report launch and adoption against metrics agreed with Product Growth, Partnerships and Data Science, bring the findings to the roadmap discussion, and turn the kit into a template for the next launch or partner integration.</div>
+      <div class="why"><strong>Why this holds:</strong> a launch that leaves a template behind makes the next one faster for the whole team.</div>
+    </div>
+  </div>
+  <div class="brand">SMB PRODUCT MARKETING PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>The role joins customer insight, positioning, launch and adoption in one seat. I have owned each of those with a number next to it.</h2>
+  <div class="body">
+    <p>The story half: <strong>30+ customer interviews</strong>, positioning that lifted <strong>conversion 15%</strong>, and new products that brought in <strong>$2M+ in first-year revenue</strong>.</p>
+    <p>The adoption half: <strong>+18% feature adoption</strong> at Sensata, a <strong>50% churn cut</strong> on an AI platform at Pixis, and <strong>+25% activation</strong> on a product I built with the OpenAI API. I would welcome 15 minutes with the hiring team to walk through the 90-day plan.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-product-ai.vercel.app/ref/openai</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">SMB PRODUCT MARKETING PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
