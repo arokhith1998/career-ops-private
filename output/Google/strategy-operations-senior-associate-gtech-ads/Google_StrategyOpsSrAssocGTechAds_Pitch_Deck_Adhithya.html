@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Google Strategy and Operations Senior Associate, gTech Ads Programs Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 25pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.8in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 19pt; max-width: 11.6in; }
+  .cover .sub { font-size: 13pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 10pt; border-top: 1.5pt solid #1a56db; max-width: 9.8in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #e8eefb; border-left: 3pt solid #1a56db; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.1pt; color: #16399c; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9pt; color: #334155; line-height: 1.42; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.4pt; color: #334155; line-height: 1.46; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #e8eefb; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #16399c; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 22pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 22pt; max-width: 10.9in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.9in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the gTech Ads Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Google Strategy and Operations Senior Associate, gTech Ads Programs</div>
+  <h1>Every region selling into gTech Ads solves seller access to Google's services its own way. I design the one playbook that makes it consistent, pilot it against real accounts, then govern it, the loop this team runs every quarter.</h1>
+  <div class="sub">Go-to-market playbooks, program pilots, and the data model that proves they worked, from someone who already builds all three.</div>
+  <div class="tags">
+    <div class="tag"><strong>10+ competitors</strong> benchmarked into one price-realignment playbook sellers ran themselves at Sensata, driving +8% market share</div>
+    <div class="tag"><strong>1,200 opportunities</strong> modeled in one Power BI system against a $627M target, surfacing $433M in margin gaps for leadership</div>
+    <div class="tag"><strong>5-consultant</strong> pilot engagement for Safran: 170 facilities scoped to a tested market-entry plan</div>
+    <div class="tag"><strong>8-client, $15K-$90K/month</strong> advertising portfolio run on retail media and consultative account management</div>
+    <div class="tag"><strong>Claude AI agents</strong> automating the recurring analysis behind every one of these programs</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhithyabhaskar.vercel.app/ref/google</div>
+  </div>
+  <div class="brand">GTECH ADS PROGRAMS PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>A playbook that only works in one region is not a playbook. <span class="accent">It is a workaround waiting to be rebuilt somewhere else.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What breaks without one consistent motion</h4>
+      <div class="line">Each region's sellers reach gTech services through whatever process a local team improvised, so a large account's experience changes the moment it crosses a border.</div>
+      <div class="line">A pilot that never runs against real Large Customer Sales priorities ships as a document nobody adopts, not a program anyone actually works.</div>
+      <div class="line">Improving seller accessibility only sticks when one person owns the playbook, the pilot and the governance that keeps it current, not three separate handoffs.</div>
+    </div>
+    <div class="panel">
+      <h4>What I already run</h4>
+      <div class="line">At <b>Sensata</b>, I turned a benchmarking exercise across 10+ competitors into a price-realignment playbook sellers ran themselves, not a slide they filed away.</div>
+      <div class="line">At <b>Safran</b>, I led the pilot that took 170 unscoped facilities to a tested market-entry plan across 4 verticals, the same design-then-test loop a program pilot needs.</div>
+      <div class="line">Both mean I have already carried a go-to-market motion from design to something a seller or client-facing team adopts, not just a recommendation on a slide.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">Designing a globally consistent go-to-market motion, testing it as a pilot, then governing the services that drive adoption, describes this exact loop.</div>
+  </div>
+  <div class="brand">GTECH ADS PROGRAMS PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The req, mapped</div>
+  <h2>What the gTech Ads Programs posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">Develop globally consistent go-to-market motions, playbooks, and delivery frameworks.</div></div>
+      <div class="quote"><div class="q">Improve seller accessibility and simplify how sellers access gTech services.</div></div>
+      <div class="quote"><div class="q">Design and test program pilots for gTech Ads go-to-market strategies.</div></div>
+      <div class="quote"><div class="q">Help curate and govern the services that drive product adoption and customer growth.</div></div>
+    </div>
+    <div class="col">
+      <h3>My Proof</h3>
+      <div class="proof"><div class="p"><b>Globally consistent playbooks:</b> built the price-realignment playbook Sensata sellers ran themselves across regions, not a one-off analysis handed down from the center.</div></div>
+      <div class="proof"><div class="p"><b>Simplifying access:</b> Pixis account strategy cut client churn 50% by giving an 8-client portfolio one consistent service model instead of eight ad hoc ones.</div></div>
+      <div class="proof"><div class="p"><b>Design and test pilots:</b> led the Safran pilot that scoped 170 facilities to a tested market-entry plan across 4 verticals.</div></div>
+      <div class="proof"><div class="p"><b>Governing adoption:</b> Bleeders and Leakers did not stop at analysis; it became the governance cadence that kept $433M in margin opportunities current for leadership every quarter.</div></div>
+    </div>
+  </div>
+  <div class="brand">GTECH ADS PROGRAMS PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Sensata: turn a scattered pricing problem into <span class="accent">one playbook sellers run and leadership governs every quarter.</span></h2>
+  <div class="lede">Bleeders and Leakers started as a pricing audit. It became the recurring program gTech Ads Programs is built to run: design once, pilot against real accounts, then govern it as a cadence.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">1,200</div>
+      <div class="lbl">Opportunities Modeled</div>
+      <div class="desc">One Power BI system replaced scattered regional pricing calls with a single playbook across 3 regions and 20 product lines.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin Gaps Surfaced</div>
+      <div class="desc">Turned raw data into a prioritized list leadership could act on by salesperson and product line, not a static report.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Recovered in 2 Quarters</div>
+      <div class="desc">The pilot worked because it ran as a program with a cadence attached, not a one-time fix.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">That same design-pilot-govern loop runs at Safran, where a pro-bono engagement scoped 170 facilities to a tested plan, and at Applied Materials, where market-sizing models get re-run every quarter as the business changes.</div>
+  <div class="brand">GTECH ADS PROGRAMS PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 30 days</div>
+  <h2>What the first month inside gTech Ads Programs looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Week 1</div>
+      <div class="ttl">Map how sellers reach gTech services today</div>
+      <div class="body">Sit with gTech Ads Enablement and Delivery teams and a handful of Large Customer Sales regions to see where the current seller-access process holds up and where each region improvised its own fix.</div>
+      <div class="why"><strong>Why first:</strong> the same discovery step that had me reconcile Sales, Engineering and Accounts input before building one market view at Applied Materials.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 2-3</div>
+      <div class="ttl">Design and test one go-to-market pilot</div>
+      <div class="body">Pick one region or account segment, build the playbook, and run it as a pilot against real Large Customer Sales priorities, the same design-then-test discipline that turned a pricing audit into a playbook Sensata's sellers ran themselves.</div>
+      <div class="why"><strong>Why now:</strong> a pilot earns a global rollout by proving itself against one real account first.</div>
+    </div>
+    <div class="card">
+      <div class="label">Week 4</div>
+      <div class="ttl">Propose the governance cadence</div>
+      <div class="body">Propose the review that keeps the playbook current as services and priorities shift, mirroring the weekly and quarterly business reviews already running at Applied Materials and Sensata.</div>
+      <div class="why"><strong>Why this fast:</strong> a playbook without a cadence to recheck it decays the moment the business moves.</div>
+    </div>
+  </div>
+  <div class="brand">GTECH ADS PROGRAMS PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>You are hiring someone to design a go-to-market motion, pilot it against real accounts, and govern it as a program. I already run that loop.</h2>
+  <div class="body">
+    <p>The clearest proof is Sensata: a scattered pricing problem became <strong>one playbook</strong> sellers ran themselves, with <strong>$433M in margin gaps</strong> surfaced for leadership and <strong>$700K+</strong> recovered in two quarters.</p>
+    <p>The pilot-design half sits at Safran, where the <strong>5 consultants</strong> I led took <strong>170 facilities</strong> to a tested, leadership-ready plan. Designing the motion, piloting it, and governing the result are not three separate jobs to learn on this team.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhithyabhaskar.vercel.app/ref/google</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">GTECH ADS PROGRAMS PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
