@@ -1,37 +1,21 @@
-# Pump.co -- Product Marketing Manager
+# Product Marketing Manager - Pump.co
 
 **Company:** Pump.co
+**Legal entity:** Pump.co
+**Title:** Product Marketing Manager
 **URL:** https://www.linkedin.com/jobs/view/4481287327
-**Posted:** "8 hours ago" (fetched 2026-10-20)
-**Location:** San Francisco, CA (5 days/week onsite required)
-**Comp band:** Not stated numerically ("Competitive compensation + equity").
+**Location(s):** San Francisco, CA (onsite 5 days/week)
+**Posted Date:** ~19 hours before capture, 114 applicants
+**Salary/Comp (if stated):** not stated
+**Track:** us | **Visa gate:** required
+**Source:** linkedin.com (guest view), extracted via WebFetch 2026-12-24
+**Liveness:** Active, Apply button, no closed/expired notice.
 
-## Full JD text
+## Work authorization / sponsorship / citizenship / clearance / degree / grad-year sentences (verbatim)
+(none found in the extracted text)
 
-As Product Marketing Manager at Pump, you'll be the bridge between product, marketing, and sales. You'll own how Pump is positioned and how every launch lands with customers.
+## JD Text (extracted 2026-12-24)
 
-What You'll Do:
-- Own Pump's positioning and messaging across AWS, GCP, Azure, and AI/LLM cost savings.
-- Plan and run product launches: messaging, sales enablement, launch-day campaigns.
-- Turn technical features into clear customer benefits for engineering and finance buyers.
-- Build sales collateral: pitch decks, one-pagers, battlecards, ROI calculators, case studies.
-- Run customer and competitive research; share findings company-wide.
-- Partner with content, SEO/AEO, and paid to keep messaging consistent across channels.
+Pump.co PMM. Owns positioning/messaging across AWS/GCP/Azure and AI/LLM cost savings; plans/runs product launches; translates technical features for engineering/finance buyers; builds sales collateral (decks, one-pagers, battlecards, ROI calculators, case studies); conducts customer/competitive research; works with content/SEO/paid teams.
 
-What We're Looking For:
-- 3-5 years of product marketing experience, ideally in B2B SaaS or developer tools.
-- Strong writer who can make technical products simple without dumbing them down.
-- Experience running launches and enabling a sales team.
-- Strong project management and data skills; familiar with tools like HubSpot and Google Analytics.
-- Ability to thrive in a fast-paced, constantly evolving environment.
-- Available to work 5 days a week onsite in the San Francisco office.
-
-Bonus Points: experience in cloud infrastructure, observability, FinOps, or AI infrastructure; experience marketing usage-based or consumption-priced products.
-
-Benefits: competitive compensation + equity; comprehensive healthcare/dental; 401(k); 13 accrued PTO days plus company shutdown Dec 24-Jan 1; free lunch & dinner at the office; annual company-paid retreats; developmental bonuses for professional development tied to cloud and related fields.
-
-## Work authorization / sponsorship / citizenship / clearance / degree-field / grad-year language (verbatim)
-
-- No explicit degree requirement stated.
-- No sentence about work authorization, sponsorship, visa, citizenship, or clearance anywhere in the posting. Silence on sponsorship.
-- No graduation-year language.
+Qualifications: 3-5 years PMM experience, ideally B2B SaaS or developer tools; strong writing; launch/sales-enablement experience; project management and data skills (HubSpot, GA); works onsite 5 days/week in SF office. Bonus: cloud infra, observability, FinOps, or AI infra experience.
