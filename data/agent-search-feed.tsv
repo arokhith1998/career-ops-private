@@ -1,14 +1,13 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff				chief_of_staff
-websearch-agent	websearch-agent	BeatO	Chief of Staff	Delhi, India	https://apply.workable.com/xponentiate/jobs/view/A20372F19B.md				chief_of_staff
-websearch-agent	websearch-agent	Enterpret	Founder's Office - Chief of Staff to the CEO	India	https://wellfound.com/jobs/4493418-founder-s-office-chief-of-staff-to-the-ceo				founders_office
-websearch-agent	websearch-agent	Qureos	Head of Growth	Remote, India	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth				head_of_growth
-websearch-agent	websearch-agent	TorqWars	Entrepreneur in Residence (EIR)	Mumbai, India	https://cutshort.io/job/Entrepreneur-in-Residence-Mumbai-TorqWars-CZshsfRe				entrepreneur_in_residence
-websearch-agent	websearch-agent	RedString	Founder's Office	Hyderabad, India	https://cutshort.io/job/Founder-s-Office-Hyderabad-RedString-mW828mbh				founders_office
-websearch-agent	websearch-agent	CT Nova	Founder's Office - Product	Bengaluru, India	https://cutshort.io/job/Founder-s-Office-Product-Bengaluru-Bangalore-CT-Nova-WNPXgNae				founders_office
-websearch-agent	websearch-agent	Enerjazz	Chief of Staff	Delhi NCR, India	https://www.workatastartup.com/jobs/83448				chief_of_staff
-websearch-agent	websearch-agent	Spenza	Chief of Staff (Founder's Office)	Mumbai, India	https://wellfound.com/jobs/3084935-chief-of-staff-founder-s-office				chief_of_staff
-websearch-agent	websearch-agent	ElevenLabs	Chief of Staff - India	India	https://www.workingnomads.com/jobs/chief-of-staff-india-elevenlabs				chief_of_staff
-websearch-agent	websearch-agent	unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe/apply				product
-websearch-agent	websearch-agent	Rattle	Growth Marketing Manager	San Francisco, CA	https://www.builtinsf.com/job/growth-marketing-manager/8700064				marketing
-websearch-agent	websearch-agent	Metaview	Growth Marketing Manager	San Francisco, CA	https://www.builtinsf.com/job/growth-marketing-manager/8252555				marketing
+websearch-agent	websearch-agent	Elevation Capital (portfolio co.)	Chief of Staff	Bengaluru, Karnataka, India	https://apply.workable.com/elevation-capital-3/jobs/view/EE64345893.md	1798196839	0.00			Strategy/Ops
+websearch-agent	websearch-agent	Merito (client)	Head of Growth for India	Bengaluru / Mumbai / Navi Mumbai, India	https://cutshort.io/job/Head-of-Growth-for-India-Bengaluru-Bangalore-Navi-Mumbai-Merito-5XTGgWSL	1798196839	0.00			Growth
+websearch-agent	websearch-agent	Karya	Entrepreneur in Residence	Bengaluru, Karnataka, India	https://job-boards.greenhouse.io/karya/jobs/5193321008	1798196839	0.00			Strategy/Ops
+websearch-agent	websearch-agent	Weekday (client)	Chief of Staff, Office of CEO	Hyderabad, Telangana, India	https://apply.workable.com/weekday-1/jobs/view/134D9F6B8F.md	1798196839	0.00			Strategy/Ops
+websearch-agent	websearch-agent	Firecrawl	Revenue Operations Lead	San Francisco, CA	https://wellfound.com/jobs/5269518-revenue-operations-lead	1798196839	0.00			RevOps
+websearch-agent	websearch-agent	Greenhouse	Product Marketing Manager, Product Launches	Remote, United States	https://job-boards.greenhouse.io/greenhouse/jobs/7010910	1798196839	0.00			Marketing
+websearch-agent	websearch-agent	Greenhouse	Senior Product Marketing Manager, B2C	United States	https://job-boards.greenhouse.io/greenhouse/jobs/7315810	1798196839	0.00			Marketing
+websearch-agent	websearch-agent	Vercel	Pricing Strategy	Remote, United States	https://vercel.com/careers/pricing-strategy-us-5356941004	1798196839	0.00			Pricing
+websearch-agent	websearch-agent	RudderStack	Revenue Operations & GTM Systems Lead	Remote, United States	https://ats.rippling.com/rudderstack-careers/jobs/409632b3-0626-4fc4-a33d-584d2bbdc29b	1798196839	0.00			RevOps
+websearch-agent	websearch-agent	unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe/apply	1798196839	0.00			Product
+websearch-agent	websearch-agent	Gamma	Growth Marketing Manager	San Francisco, CA	https://jobs.accel.com/companies/gamma-3/jobs/85030708-growth-marketing-manager	1798196839	0.00			Marketing
+websearch-agent	websearch-agent	Hightouch	Product Marketing Manager, Competitive Intelligence	United States	https://www.workingnomads.com/jobs/product-marketing-manager-competitive-intelligence-hightouch-1878103	1798196839	0.00			Marketing
