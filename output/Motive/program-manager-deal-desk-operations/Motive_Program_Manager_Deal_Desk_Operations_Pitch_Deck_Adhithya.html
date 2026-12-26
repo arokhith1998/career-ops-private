@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Motive Program Manager, Deal Desk Operations Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #1a56db; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 32pt; font-weight: 800; color: #0f172a; line-height: 1.08; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 21pt; font-weight: 800; color: #0f172a; line-height: 1.1; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #1a56db; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.5in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .cover h1 { font-size: 25pt; max-width: 11.4in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 18pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #1a56db; font-weight: 700; }
+  .cover .who { margin-top: 18pt; padding-top: 11pt; border-top: 1.5pt solid #1a56db; max-width: 9in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #1a56db; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #1a56db; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #eef3fc; border-left: 4pt solid #1a56db; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #123a91; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 24pt; font-weight: 800; color: #1a56db; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #1a56db; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #1a56db; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #1a56db; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #dbe7fb 100%); }
+  .close h2 { font-size: 26pt; max-width: 10.5in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.5in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #1a56db; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Motive Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Motive Program Manager, Deal Desk Operations</div>
+  <h1>A deal desk earns trust one approval at a time. I have built the dashboard that tracks the exceptions and the tool that governs them.</h1>
+  <div class="sub">Margin recovery that moved $700K+ in two quarters, a channel-pricing lift from 53% to 61%, and the guardrail engine I now build and run as founder.</div>
+  <div class="tags">
+    <div class="tag"><strong>$627M</strong> pricing-opportunity target tracked live in a Power BI dashboard I built at Sensata</div>
+    <div class="tag"><strong>$433M</strong> in margin gaps surfaced for leadership to prioritize by salesperson and product line</div>
+    <div class="tag"><strong>53% to 61%</strong> channel-partner margin lift from repricing a distribution book in under 2 quarters</div>
+    <div class="tag"><strong>PriceKeel</strong> is the guardrail engine and audit trail I build and run today as founder</div>
+    <div class="tag"><strong>Claude AI agents</strong> automate my recurring pricing analysis today, at Applied Materials</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-pricing-ai.vercel.app/ref/motive</div>
+  </div>
+  <div class="brand">MOTIVE DEAL DESK OPERATIONS</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>Programmatic pricing across partnerships, franchises and networks fails the same way every time: <span class="accent">one-off exceptions nobody is adding up.</span></h2>
+  <div class="split">
+    <div class="panel">
+      <h4>Where a deal desk program actually breaks</h4>
+      <div class="line">A partner, franchise or network exception gets approved on its own merits, and by itself it looks fine; the problem only shows up once a hundred of them accumulate into a margin number nobody was tracking.</div>
+      <div class="line">An approval matrix written for Finance reads like a wall to a rep trying to close this week, so the matrix gets routed around instead of followed, and the exceptions stop being exceptions.</div>
+      <div class="line">A new launch needs CPQ and SKU readiness before day one, and readiness gaps surface as support tickets and price-override requests instead of a clean go-live.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run, hands on</h4>
+      <div class="line">At <b>Sensata</b>, I built the Bleeders and Leakers dashboard that tracked 1,200 pricing opportunities against a $627M target and surfaced $433M in margin gaps, then recovered $700K+ by acting on it.</div>
+      <div class="line">I shaped multimillion-dollar customer quotes directly inside Sensata's deal desk, so I have written approval logic that a rep actually followed, not just one Finance signed off on.</div>
+      <div class="line">As founder of <b>PriceKeel</b>, I build the guardrail engine and audit trail that keep an exception explainable instead of ad hoc, and I run its own CRM, CPQ and deal approvals end to end.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">A programmatic pricing program and a deal-desk approval matrix are really one problem: make the rule easy enough for a rep to follow and explainable enough for Finance to trust. I have built both halves.</div>
+  </div>
+  <div class="brand">MOTIVE DEAL DESK OPERATIONS</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">What this seat covers</div>
+  <h2>The role spans pricing frameworks and launch readiness on purpose. Here is where my proof sits against each half.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>Pricing frameworks and the approval matrix</h3>
+      <div class="proof"><div class="p"><b>Discount governance at scale:</b> built PriceKeel's guardrail engine, which recommends an explainable discount boundary learned from each company's own closed-won and closed-lost deals.</div></div>
+      <div class="proof"><div class="p"><b>Finance-ready audit trail:</b> designed the record that gives Finance evidence behind every pricing exception, the same approval-matrix discipline this role updates and runs.</div></div>
+      <div class="proof"><div class="p"><b>Channel and partner pricing:</b> raised distributor margins from 53% to 61% by repricing an entire book sold through partners, the closest analog to franchise and network pricing.</div></div>
+    </div>
+    <div class="col">
+      <h3>Launch readiness and the pricing tool</h3>
+      <div class="proof"><div class="p"><b>CPQ and deal-desk ownership:</b> run PriceKeel's own CRM and CPQ, deal approvals and forecast reviews, and spent a year inside Sensata's deal desk on live customer quotes.</div></div>
+      <div class="proof"><div class="p"><b>BI dashboards leadership acts on:</b> the Bleeders and Leakers Power BI dashboard tracked 1,200 opportunities with win-rate and stage views built for a Sales and Finance audience, not just an analyst one.</div></div>
+      <div class="proof"><div class="p"><b>AI agents on the pricing workflow:</b> automate recurring pricing analysis with agents built on Claude at Applied Materials, the same instinct behind co-owning a pricing tool's AI roadmap.</div></div>
+    </div>
+  </div>
+  <div class="brand">MOTIVE DEAL DESK OPERATIONS</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The Sensata proof, in depth</div>
+  <h2>One dashboard, one margin-recovery program, <span class="accent">one executive readout leadership acted on.</span></h2>
+  <div class="lede">The Bleeders and Leakers Power BI dashboard tracked 1,200 pricing opportunities against a $627M target across 3 regions, 4 product families and 20 product lines, with a pipeline funnel, regional scorecards, win rate, average deal size and stage distribution built in. It ran as the live view the Industrial BU's pricing program worked from every cycle, not a one-time report, which is the same cadence a deal-desk program status update needs.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">$627M</div>
+      <div class="lbl">Target Tracked Live</div>
+      <div class="desc">1,200 pricing opportunities across 3 regions, 4 product families and 20 product lines, with pipeline funnel and win-rate views.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$433M</div>
+      <div class="lbl">Margin Gaps Surfaced</div>
+      <div class="desc">Flagged for leadership to prioritize by salesperson and product line, the same leakage signal a programmatic pricing program needs surfaced.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$700K+</div>
+      <div class="lbl">Margin Recovered in 2 Quarters</div>
+      <div class="desc">The payoff of acting on the dashboard's own findings, including the 53% to 61% channel-partner margin lift that followed.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">The same loop applies to a Deal Desk Operations seat here: build the view that shows where an exception drifts from the guardrail, surface it on a cadence Sales and Finance both read, then close the loop by updating the matrix.</div>
+  <div class="brand">MOTIVE DEAL DESK OPERATIONS</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">How I would ramp into this seat</div>
+  <h2>A realistic first year for a Deal Desk Operations program manager, built from how I actually ramped at Sensata and PriceKeel.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">First 90 Days</div>
+      <div class="ttl">Map the approval matrix against how reps actually work around it</div>
+      <div class="body">Sit with Sales, Finance and GTM AI Ops to find where the current partner, franchise and network pricing rules get followed versus routed around, and where CPQ and SKU readiness slows a launch down.</div>
+      <div class="why"><strong>Why this is realistic:</strong> it is the same opening move behind the Sensata dashboard, align on where the real exceptions live before building the view.</div>
+    </div>
+    <div class="card">
+      <div class="label">Months 4 to 6</div>
+      <div class="ttl">Ship the first guardrail update and enablement pass</div>
+      <div class="body">Update the approval matrix on the highest-leakage pricing path, ship the enablement materials and training that go with it, and track sales adoption with a before/after read on exception volume.</div>
+      <div class="why"><strong>Why now:</strong> the same research-then-ship sequence that set the Sensata margin-recovery program's first win.</div>
+    </div>
+    <div class="card">
+      <div class="label">Months 7 to 12</div>
+      <div class="ttl">Co-own the pricing tool's AI roadmap, not just one rule</div>
+      <div class="body">Prioritize the two or three workflow bottlenecks where an AI agent genuinely earns its token cost, run the UAT, and leave a dashboard Finance and Sales both trust running on its own cadence.</div>
+      <div class="why"><strong>Why this sticks:</strong> it is PriceKeel's guardrail engine in miniature, built once, trusted repeatedly.</div>
+    </div>
+  </div>
+  <div class="brand">MOTIVE DEAL DESK OPERATIONS</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>Motive's deal desk needs pricing rules that survive contact with a rep and a margin view Finance can act on. I have shipped both.</h2>
+  <div class="body">
+    <p>The core proof is two sided: <strong>$700K+ recovered</strong> in two quarters from a $627M margin-recovery dashboard I built myself, and a <strong>53% to 61%</strong> channel-partner margin lift from repricing an entire distribution book.</p>
+    <p>What connects them is PriceKeel: the guardrail engine and audit trail I now build and run as founder, built from having sat inside a deal desk shaping the quotes those rules were supposed to govern.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-pricing-ai.vercel.app/ref/motive</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">MOTIVE DEAL DESK OPERATIONS</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
