@@ -1,24 +1,40 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-board:ashby	board:ashby	Harvey	Product Marketing Manager, Core	San Francisco	https://jobs.ashbyhq.com/harvey/08bf31a9-9e6d-4fa0-b552-a55e68915a71	2026-07-09	169.5			
-board:greenhouse	board:greenhouse	Brex	Senior Product Marketing Manager	San Francisco, California, United States	https://www.brex.com/careers/8999765002?gh_jid=8999765002	2026-12-24	1.5			
-linkedin	linkedin	JJ Cans	CEO's Office Executive	Preet Vihar, Delhi, India	https://www.linkedin.com/jobs/view/4503806684	2026-12-25	0.46			
-linkedin	linkedin	K12 Techno Services Pvt. Ltd.	Chief of Staff	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4506172185	2026-12-24	1.46			
-linkedin	linkedin	Monsoonfish Inc. UX & UI Design agency	Founders Office	Pune Division, Maharashtra, India	https://www.linkedin.com/jobs/view/4504219421	2026-12-24	1.46			
-linkedin	linkedin	Snapmint	Director - Founder's Office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4506173297	2026-12-24	1.46			
-linkedin	linkedin	Serval	Product Marketing Manager- Customer Advocacy	San Francisco, CA	https://www.linkedin.com/jobs/view/4488652871	2026-12-24	1.46			
-linkedin	linkedin	GMI Cloud	Senior Product Marketing Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4506193301	2026-12-24	1.46			
-linkedin	linkedin	Decagon	Senior Industry Marketing Manager - Healthcare, Financial Services	San Francisco, CA	https://www.linkedin.com/jobs/view/4506311560	2026-12-24	1.46			
-linkedin	linkedin	Brex	Senior Product Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4506318413	2026-12-24	1.46			
-linkedin	linkedin	Zus Health	Senior Marketing Manager	United States	https://www.linkedin.com/jobs/view/4496935369	2026-12-24	1.46			
-linkedin	linkedin	Troutman Pepper Locke LLP	Senior Pricing Analyst	San Francisco, CA	https://www.linkedin.com/jobs/view/4506169353	2026-12-24	1.46			
-linkedin	linkedin	Google	Strategy and Operations Senior Associate, gTech Ads Programs	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4504990747	2026-12-24	1.46			
-linkedin	linkedin	Jerry	Senior Product Manager, Retention (5M to 50M users)	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4504232367	2026-12-24	1.46			
-linkedin	linkedin	Uber	Senior Product Manager - Account Security	San Francisco, CA	https://www.linkedin.com/jobs/view/4489683746	2026-12-24	1.46			
-linkedin	linkedin	Okta	Staff Product Manager - Okta Identity Governance	San Francisco, CA	https://www.linkedin.com/jobs/view/4478640297	2026-12-24	1.46			
-linkedin	linkedin	Rivian and Volkswagen Group Technologies	Sr. Product Manager, Mapping	Palo Alto, CA	https://www.linkedin.com/jobs/view/4496979599	2026-12-24	1.46			
-linkedin	linkedin	Mudflap	Senior Product Manager, Growth & Experience	Palo Alto, CA	https://www.linkedin.com/jobs/view/4387616767	2026-12-24	1.46			
-linkedin	linkedin	Supermicro	Sr. Product Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4446388898	2026-12-25	0.46			
-linkedin	linkedin	Typeface	Staff Product Manager	Palo Alto, CA	https://www.linkedin.com/jobs/view/4397294387	2026-12-24	1.46			
-linkedin	linkedin	Waymo	Senior Product Manager, Fleet Resilience	Mountain View, CA	https://www.linkedin.com/jobs/view/4488636501	2026-12-24	1.46			
-websearch-agent	websearch-agent	Merito (client)	Head of Growth for India	Bengaluru / Mumbai / Navi Mumbai, India	https://cutshort.io/job/Head-of-Growth-for-India-Bengaluru-Bangalore-Navi-Mumbai-Merito-5XTGgWSL	1798196839	0.00			Growth
-websearch-agent	websearch-agent	Hightouch	Product Marketing Manager, Competitive Intelligence	United States	https://www.workingnomads.com/jobs/product-marketing-manager-competitive-intelligence-hightouch-1878103	1798196839	0.00			Marketing
+board:greenhouse	board:greenhouse	ScaleAI	Product Marketing Lead, Enterprise	San Francisco, CA; New York, NY	https://job-boards.greenhouse.io/scaleai/jobs/4748328005	2026-11-19	37.3			
+board:ashby	board:ashby	Perplexity	Field Marketing Manager	San Francisco	https://jobs.ashbyhq.com/Perplexity/d7e05546-4d42-4f1a-8ccd-c95d2519f5f6	2026-09-02	115.3			
+board:ashby	board:ashby	Perplexity	Product Manager, Mobile Apps	San Francisco	https://jobs.ashbyhq.com/Perplexity/3c9c051f-e6ca-4a70-9abf-1f640e154ee1	2026-09-02	115.3			
+board:ashby	board:ashby	Perplexity	Product Manager, Core Experience	San Francisco	https://jobs.ashbyhq.com/Perplexity/6f3c5131-2efa-400c-8248-44203a4dbfbb	2026-09-02	115.3			
+board:greenhouse	board:greenhouse	MongoDB	Staff Product Manager - Internal AI	Palo Alto	https://www.mongodb.com/careers/job/?gh_jid=7781724	2026-12-22	4.3			
+board:ashby	board:ashby	Harvey	Staff Product Manager	San Francisco	https://jobs.ashbyhq.com/harvey/8d092528-2554-42e4-a68b-67307b48e6aa	2025-10-08	444.3			
+board:ashby	board:ashby	Harvey	Senior Product Manager, Embedded Experiences	San Francisco	https://jobs.ashbyhq.com/harvey/bc94becd-102e-49a1-abdc-5ce42076a68d	2026-10-28	59.3			
+board:greenhouse	board:greenhouse	Mercury	Senior Product Marketing Manager - Lending	San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States	https://job-boards.greenhouse.io/mercury/jobs/6253703004	2026-11-09	47.3			
+board:greenhouse	board:greenhouse	Coinbase	Business Operations, Senior Associate	Remote - USA	https://www.coinbase.com/careers/positions/7980600?gh_jid=7980600	2026-12-04	22.3			
+board:greenhouse	board:greenhouse	Coinbase	Product Manager II, FP&A	Remote - USA	https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557	2026-12-04	22.3			
+board:greenhouse	board:greenhouse	Coinbase	Senior Product Manager, Risk	Remote - USA	https://www.coinbase.com/careers/positions/8348406?gh_jid=8348406	2026-12-14	12.3			
+board:greenhouse	board:greenhouse	Nextdoor	Product Marketing Lead	San Francisco, CA	https://about.nextdoor.com/careers-list/?gh_jid=8259945	2026-12-10	16.3			
+linkedin	linkedin	Intuit	Staff Product Marketing Manager, Emerging Mid-Market	Mountain View, CA	https://www.linkedin.com/jobs/view/4490096411	2026-12-25	1.26			
+linkedin	linkedin	Meta	Product Marketing Lead, Social and AI, Facebook	San Francisco, CA	https://www.linkedin.com/jobs/view/4479415026	2026-12-25	1.26			
+linkedin	linkedin	Slalom	Data & AI Go-to-Market Leader (Northern California)	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4483899826	2026-12-26	0.26			
+linkedin	linkedin	Slalom	Data & AI Go-to-Market Leader (Northern California)	San Francisco, CA	https://www.linkedin.com/jobs/view/4484117149	2026-12-26	0.26			
+linkedin	linkedin	Palo Alto Networks	Senior Regional Marketing Manager, NAM Center of Excellence	Santa Clara, CA	https://www.linkedin.com/jobs/view/4462546791	2026-12-25	1.26			
+linkedin	linkedin	MKS Inc.	Sr. Manager, Strategic Marketing	United States	https://www.linkedin.com/jobs/view/4495784028	2026-12-25	1.26			
+linkedin	linkedin	Proofpoint	Staff Product Marketing Manager - Data Security	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4482422619	2026-12-25	1.26			
+linkedin	linkedin	Sandisk	Program Manager, Sales Operations & Analytics	Milpitas, CA	https://www.linkedin.com/jobs/view/4498273060	2026-12-25	1.26			
+linkedin	linkedin	IBM	Senior Technical Product Marketing Manager (TMM)- Confluent	San Jose, CA	https://www.linkedin.com/jobs/view/4480054340	2026-12-25	1.26			
+linkedin	linkedin	Google	Strategy and Operations Lead, Devices and Services	Mountain View, CA	https://www.linkedin.com/jobs/view/4497515411	2026-12-25	1.26			
+linkedin	linkedin	NetBrain Technologies Inc.	Senior Pricing and Market Strategist	United States	https://www.linkedin.com/jobs/view/4490557411	2026-12-25	1.26			
+linkedin	linkedin	Intuit	Staff Performance Marketing Manager	Mountain View, CA	https://www.linkedin.com/jobs/view/4498225216	2026-12-25	1.26			
+linkedin	linkedin	Intuit	Staff Performance Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498213537	2026-12-25	1.26			
+linkedin	linkedin	NVIDIA	Senior Marketing Manager, GeForce NOW Cloud Gaming	Santa Clara, CA	https://www.linkedin.com/jobs/view/4497503285	2026-12-25	1.26			
+linkedin	linkedin	NVIDIA	Marketing Manager, GeForce Global Campaigns	Santa Clara, CA	https://www.linkedin.com/jobs/view/4497399405	2026-12-25	1.26			
+linkedin	linkedin	ClassDojo	Community & School Leader Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4498294041	2026-12-25	1.26			
+linkedin	linkedin	Topstep	Senior Lifecycle & CRM Marketing Manager (GTM)	United States	https://www.linkedin.com/jobs/view/4490530938	2026-12-25	1.26			
+linkedin	linkedin	Haystack	Marketing Manager	United States	https://www.linkedin.com/jobs/view/4505258752	2026-12-25	1.26			
+linkedin	linkedin	IMA | Institute of Management Accountants	Marketing Manager	United States	https://www.linkedin.com/jobs/view/4495734817	2026-12-25	1.26			
+linkedin	linkedin	Abridge	Deal Desk Manager	United States	https://www.linkedin.com/jobs/view/4498253347	2026-12-25	1.26			
+linkedin	linkedin	Cloudflare	GTM Data Specialist, Consumption & Revenue Operations	United States	https://www.linkedin.com/jobs/view/4479467178	2026-12-25	1.26			
+linkedin	linkedin	Motive	Program Manager, Deal Desk Operations	United States	https://www.linkedin.com/jobs/view/4466959637	2026-12-25	1.26			
+linkedin	linkedin	Origin	Chief Of Staff	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4506352701	2026-12-25	1.26			
+linkedin	linkedin	VOYE HOMES	Personal Assistant to Founder's Office	Kochi, Kerala, India	https://www.linkedin.com/jobs/view/4504294101	2026-12-26	0.26			
+manual	manual	Confidential healthcare data platform (via Swooped)	Chief of Staff - Commercial Strategy	United States (Remote)	https://www.linkedin.com/jobs/view/4471697917	1			commercial strategy = pricing/packaging/revenue	
+websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, Haryana, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff	1798265601	0.00			Strategy/Ops
+websearch-agent	websearch-agent	GrowthBook	Demand Generation Manager	Remote, United States	https://jobs.khoslaventures.com/companies/growth-book/jobs/82690601-demand-generation-manager	1798265601	0.00			Marketing
