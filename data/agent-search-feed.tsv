@@ -1,15 +1,12 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-websearch-agent	websearch-agent	Michael Page (client, AI/GTM)	Chief of Staff (GTM)	Bengaluru, Karnataka, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, Haryana, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	Michael Page (client, HR Tech)	Chief of Staff to the Co-Founder	Hyderabad, Telangana, India	https://www.michaelpage.co.in/job-detail/chief-staff-co-founder-hyderabad-hr-tech/ref/jn-112026-7144583	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	Qureos	Head of Growth	Remote, India	https://jobs.hub71.com/companies/qureos-2/jobs/72432558-head-of-growth	1798265601	0.00			Growth
-websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru, Karnataka, India	https://careers.kula.ai/zamp-ai/14858/	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	Ness Digital Engineering	Head - Strategic Initiatives (CEO's Office)	Bengaluru, Karnataka, India	https://jobs.jobvite.com/ness/job/oqBWzfwg	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	TartanHQ	Chief of Staff	Gurugram, Haryana, India	https://cutshort.io/job/Chief-of-Staff-Gurugram-TartanHQ-M3Spm68i	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	Velocity	Chief of Staff	Bengaluru, Karnataka, India	https://cutshort.io/job/Chief-of-Staff-Bengaluru-Bangalore-Velocity-in-m9C7GFMQ	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	StarApps Studio	Chief of Staff	Pune, Maharashtra, India	https://cutshort.io/job/Chief-of-Staff-Pune-StarApps-Studio-f1DqiONL	1798265601	0.00			Strategy/Ops
-websearch-agent	websearch-agent	Windfall	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply	1798265601	0.00			Marketing
-websearch-agent	websearch-agent	Finch	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35	1798265601	0.00			Marketing
-websearch-agent	websearch-agent	Firecrawl	Revenue Operations Lead	San Francisco, CA	https://wellfound.com/jobs/5269518-revenue-operations-lead	1798265601	0.00			RevOps
-websearch-agent	websearch-agent	unitQ	Product Manager	San Francisco, CA	https://jobs.lever.co/unitq/bc82b1a6-1695-4987-adbd-e0cdf44fbfbe/apply	1798265601	0.00			Product
-websearch-agent	websearch-agent	GrowthBook	Demand Generation Manager	Remote, United States	https://jobs.khoslaventures.com/companies/growth-book/jobs/82690601-demand-generation-manager	1798265601	0.00			Marketing
+websearch-agent	websearch-agent	Confidential (via Michael Page)	Chief of Staff (GTM, AI)	Bangalore, India	https://www.michaelpage.co.in/job-detail/chief-staff-gtm-ai-bangalore-5-day-wfo/ref/jn-072026-7072727
+websearch-agent	websearch-agent	Enterpret	Founder's Office / Chief of Staff to the CEO	Bengaluru, India	https://wellfound.com/jobs/4493418-founder-s-office-chief-of-staff-to-the-ceo
+websearch-agent	websearch-agent	Clinikally	Chief of Staff	Gurugram, India	https://www.ycombinator.com/companies/clinikally/jobs/bq21ts8-chief-of-staff
+websearch-agent	websearch-agent	Zamp	Founder's Office, Strategy & Operations	Bengaluru / Gurugram, India	https://careers.kula.ai/zamp-ai/14858/
+websearch-agent	websearch-agent	Merito (client)	Head of Growth for India	Bengaluru / Navi Mumbai, India	https://cutshort.io/job/Head-of-Growth-for-India-Bengaluru-Bangalore-Navi-Mumbai-Merito-5XTGgWSL
+websearch-agent	websearch-agent	Finch	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/finch/5085ce27-f2e7-4863-b16c-e3b36ae8ae35
+websearch-agent	websearch-agent	Windfall Data	Product Marketing Manager	San Francisco, CA	https://jobs.lever.co/windfalldata/d64fdf52-6821-4dd1-b3dd-745ffd018eed/apply
+websearch-agent	websearch-agent	D2L	Strategic Partnership Manager	San Francisco, CA	https://jobs.lever.co/d2l/bd1b446e-80d1-4743-9be6-d771078990a6
+websearch-agent	websearch-agent	Wilson Sonsini Goodrich & Rosati	Pricing Manager	San Francisco, CA	https://www.builtinsf.com/job/pricing-manager/9448889
+websearch-agent	websearch-agent	New Relic	Pricing Manager	San Francisco, CA	https://www.builtinsf.com/job/pricing-manager/9076308
+websearch-agent	websearch-agent	LaunchDarkly	Pricing and Packaging Insights Lead	San Francisco Bay Area, CA	https://weworkremotely.com/listings/launchdarkly-pricing-and-packaging-insights-lead
