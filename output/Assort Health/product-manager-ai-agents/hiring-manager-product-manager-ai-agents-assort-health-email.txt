@@ -1,0 +1,21 @@
+Subject: Scoping the next 0-to-1 agent workstream
+
+Hi {Hiring Manager, AI Agents Team},
+
+"Leading the charge on new product workstreams 0-to-1" next to a dataset of 345 million patient interactions is a rare pairing, most teams have the mandate or the data, not both, so I'm writing directly instead of sitting in a queue of 200+ applicants.
+
+What I'd bring to that workstream:
+- Built SwipeHire, Python and the OpenAI API, PRD through MVP to 50+ onboarded users, the same concept-to-launch motion this role scales into agents.
+- Put a Claude API reasoning layer on a rule-based NSE trading scanner, so the agent judges context the hard-coded rules miss, close to what Agent Memory needs with a patient's language and tone.
+- Sat across the table from 30+ OEM and distributor buyers at Sensata, turned what they said into backlog items engineering built, and into the executive narrative that funded the roadmap at $2M+ in year-one revenue.
+
+Here's the portfolio: https://adhi-product-ai.vercel.app/ref/assort-health
+
+Open to 15 minutes to talk through which workstream needs scoping first?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

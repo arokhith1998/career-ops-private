@@ -1,0 +1,18 @@
+Subject: 0-to-1 agent work, before the queue
+
+Hi {CEO, Assort Health},
+
+Your team went from one voice agent scheduling appointments to 345 million patient interactions and a $120M Series C in under two years, and the posting says the next product sits right next to you, 0-to-1. That pairing, founder-close scoping and production AI agents, is why I'm writing instead of waiting behind 200+ applicants.
+
+Quick proof: I shipped SwipeHire solo, Python and the OpenAI API, PRD to 50+ users, and put a Claude reasoning layer on a rule-based trading bot so it judges context the rules alone miss. At Sensata I turned 30+ buyer interviews into a funded $2M+ launch, the same customer-to-roadmap loop the posting describes for agentic campaigns and Agent Memory.
+
+Here's the portfolio: https://adhi-product-ai.vercel.app/ref/assort-health
+
+Open to 15 minutes on which workstream needs scoping first?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

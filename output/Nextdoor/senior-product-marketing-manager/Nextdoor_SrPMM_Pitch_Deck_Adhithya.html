@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nextdoor Senior Product Marketing Manager Pitch Deck - Adhithya Rokhith Bhaskar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-variant-ligatures: none; }
+  @page { size: 13.333in 7.5in; margin: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1c1917; background: #f8fafc; font-size: 11pt; line-height: 1.45; -webkit-font-smoothing: antialiased; font-variant-ligatures: none; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.5in 0.7in 0.45in 0.7in; page-break-after: always; position: relative; overflow: hidden; background: #f8fafc; }
+  .slide:last-child { page-break-after: avoid; }
+  .num { position: absolute; bottom: 0.32in; right: 0.5in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 1.5pt; font-weight: 600; }
+  .brand { position: absolute; bottom: 0.32in; left: 0.7in; font-size: 8.5pt; color: #94a3b8; letter-spacing: 0.5pt; font-weight: 600; }
+  .eyebrow { font-size: 8.5pt; color: #0f766e; letter-spacing: 2pt; font-weight: 700; text-transform: uppercase; margin-bottom: 9pt; }
+  h1 { font-size: 27pt; font-weight: 800; color: #0f172a; line-height: 1.14; letter-spacing: -0.5pt; margin-bottom: 8pt; }
+  h2 { font-size: 20pt; font-weight: 800; color: #0f172a; line-height: 1.12; letter-spacing: -0.3pt; margin-bottom: 11pt; }
+  h2 .accent { color: #0f766e; }
+  .lede { font-size: 12pt; color: #475569; max-width: 10.7in; margin-bottom: 11pt; font-weight: 400; }
+
+  .cover { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #e6fffa 100%); }
+  .cover h1 { font-size: 23pt; max-width: 11.3in; }
+  .cover .sub { font-size: 14pt; color: #475569; margin-top: 4pt; font-style: italic; font-weight: 400; }
+  .cover .tags { margin-top: 16pt; display: flex; gap: 7pt; flex-wrap: wrap; max-width: 11.4in; }
+  .tag { background: #fff; border: 1pt solid #cbd5e1; color: #334155; padding: 5pt 11pt; border-radius: 3pt; font-size: 9.3pt; font-weight: 500; }
+  .tag strong { color: #0f766e; font-weight: 700; }
+  .cover .who { margin-top: 16pt; padding-top: 11pt; border-top: 1.5pt solid #0f766e; max-width: 9.6in; }
+  .cover .who .nm { font-size: 11pt; color: #0f172a; font-weight: 700; }
+  .cover .who .ct { font-size: 9.3pt; color: #475569; margin-top: 3pt; }
+  .cover .prep { position: absolute; top: 0.5in; right: 0.7in; font-size: 9pt; color: #94a3b8; font-style: italic; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22pt; margin-top: 4pt; }
+  .col { padding: 12pt 0 0 0; border-top: 2.5pt solid #0f766e; }
+  .col h3 { font-size: 12pt; font-weight: 800; color: #0f172a; margin-bottom: 10pt; letter-spacing: -0.2pt; }
+  .quote { background: #ecfdf5; border-left: 3pt solid #0f766e; padding: 6pt 10pt; margin-bottom: 8pt; }
+  .quote .q { font-size: 9.5pt; color: #065f46; font-style: italic; line-height: 1.4; font-weight: 600; }
+  .proof { padding: 5pt 0 8pt 0; border-bottom: 1pt solid #e2e8f0; }
+  .proof .p { font-size: 9.3pt; color: #334155; line-height: 1.46; }
+  .proof .p b { color: #0f172a; font-weight: 700; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 8pt; }
+  .panel { background: #fff; border: 1pt solid #e2e8f0; border-top: 4pt solid #0f766e; padding: 14pt 16pt 12pt 16pt; }
+  .panel h4 { font-size: 11pt; font-weight: 800; color: #0f172a; margin-bottom: 8pt; }
+  .panel .line { font-size: 9.5pt; color: #334155; line-height: 1.48; margin-bottom: 7pt; }
+  .panel .line b { color: #0f172a; }
+  .bridge { margin-top: 14pt; background: #ecfdf5; border-left: 4pt solid #0f766e; padding: 11pt 16pt; }
+  .bridge .t { font-size: 10.5pt; color: #065f46; line-height: 1.46; font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16pt; margin-top: 12pt; }
+  .stat { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .stat .n { font-size: 19pt; font-weight: 800; color: #0f766e; line-height: 1.0; margin-bottom: 4pt; letter-spacing: -1pt; }
+  .stat .lbl { font-size: 9.5pt; font-weight: 700; color: #0f172a; margin-bottom: 4pt; }
+  .stat .desc { font-size: 8.7pt; color: #64748b; line-height: 1.42; }
+
+  .week { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15pt; margin-top: 6pt; }
+  .card { background: #fff; border: 1pt solid #e2e8f0; border-left: 4pt solid #0f766e; padding: 13pt 13pt 11pt 13pt; }
+  .card .label { font-size: 8.3pt; color: #0f766e; letter-spacing: 1.4pt; font-weight: 700; text-transform: uppercase; margin-bottom: 4pt; }
+  .card .ttl { font-size: 11.5pt; font-weight: 800; color: #0f172a; line-height: 1.16; margin-bottom: 7pt; }
+  .card .body { font-size: 8.9pt; color: #334155; line-height: 1.44; margin-bottom: 7pt; }
+  .card .why { font-size: 8.4pt; color: #64748b; line-height: 1.44; padding-top: 7pt; border-top: 1pt dashed #cbd5e1; }
+  .card .why strong { color: #0f766e; font-weight: 700; }
+
+  .close { display: flex; flex-direction: column; justify-content: center; padding-left: 0.9in; padding-right: 0.9in; background: linear-gradient(135deg, #f8fafc 0%, #e6fffa 100%); }
+  .close h2 { font-size: 23pt; max-width: 10.6in; margin-bottom: 13pt; }
+  .close .body { font-size: 10.5pt; color: #334155; line-height: 1.55; max-width: 10.6in; }
+  .close .body p { margin-bottom: 8pt; }
+  .close .body strong { color: #0f766e; font-weight: 700; }
+  .close .contact { margin-top: 16pt; font-size: 9.8pt; color: #475569; line-height: 1.6; }
+  .close .contact strong { color: #0f172a; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="slide cover">
+  <div class="prep">Prepared for the Nextdoor Hiring Team</div>
+  <div class="eyebrow">Pitch Deck | Nextdoor Senior Product Marketing Manager</div>
+  <h1>Nextdoor's ads business is growing faster than any single story can keep up with it. I have spent five years turning what a platform can do into a story Sales can repeat on day one, across three different industries.</h1>
+  <div class="sub">A 90-day plan for owning positioning, packaging and sales enablement on an ads platform that changes shape every quarter.</div>
+  <div class="tags">
+    <div class="tag"><strong>AI agents built on Claude</strong> automating real enterprise analysis at Applied Materials, today</div>
+    <div class="tag"><strong>8-client self-serve ad portfolio</strong> ($15K-$90K/month each) run end to end at Pixis</div>
+    <div class="tag"><strong>$2M+ first-year revenue</strong> on an end-to-end GTM launch at Sensata</div>
+    <div class="tag"><strong>+30% win rate</strong> from sales enablement built for 50+ reps</div>
+  </div>
+  <div class="who">
+    <div class="nm">Adhithya Rokhith Bhaskar</div>
+    <div class="ct">San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974 | adhi-growth-ai.vercel.app/ref/nextdoor</div>
+  </div>
+  <div class="brand">NEXTDOOR ADS GTM PITCH</div>
+  <div class="num">01</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">Why this deck exists</div>
+  <h2>An ads platform growing this fast has a <span class="accent">trust problem before it has a feature problem</span>: advertisers and reps both need a story that keeps pace with the roadmap.</h2>
+  <div class="split">
+    <div class="panel">
+      <h4>What that actually requires</h4>
+      <div class="line">A positioning system that can be rebuilt every time a new ad product area ships, not rewritten from a blank page on each launch.</div>
+      <div class="line">A voice-of-customer loop that feeds product decisions before launch, not a survey deck read after the fact.</div>
+      <div class="line">Sales enablement and a launch timeline that keep Product and Sales in sync, so reps can sell new capability on day one of GA.</div>
+    </div>
+    <div class="panel">
+      <h4>What I have already run</h4>
+      <div class="line">At <b>Pixis</b>, I ran self-serve ad accounts for 8 clients at once across Google, Meta, Amazon Ads and Criteo, so ramping across ad product areas without slowing down is daily practice, not a new skill.</div>
+      <div class="line">At <b>Sensata</b>, I ran 30+ structured customer interviews before writing a word of messaging, then used that discipline to reposition a launch 15% higher in conversion.</div>
+      <div class="line">At <b>Applied Materials</b> today, I automate my own recurring analysis with AI agents built on Claude, the daily AI-fluency habit this role is built around.</div>
+    </div>
+  </div>
+  <div class="bridge">
+    <div class="t">The through-line: every positioning story I have shipped had to win over a buyer who had not decided to trust the category yet. That is the actual job here.</div>
+  </div>
+  <div class="brand">NEXTDOOR ADS GTM PITCH</div>
+  <div class="num">02</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The mandate, mapped</div>
+  <h2>What the posting asks for, and where the proof already sits.</h2>
+  <div class="grid2">
+    <div class="col">
+      <h3>What the role covers</h3>
+      <div class="quote"><div class="q">"Own the positioning, messaging and packaging of our ad products... ensure our advertising products are understood, valued and differentiated."</div></div>
+      <div class="quote"><div class="q">"Track the competitive landscape and own how Nextdoor ads are positioned against key advertising platform competitors."</div></div>
+      <div class="quote"><div class="q">"Create advertiser-facing content and sales enablement materials... help train teams on product releases and in-market messaging."</div></div>
+    </div>
+    <div class="col">
+      <h3>My proof</h3>
+      <div class="proof"><div class="p"><b>Pixis, self-serve platform fluency:</b> ran campaign creation, targeting, bidding and measurement for an 8-client portfolio across Google, Meta, Amazon Ads and Criteo, the same lifecycle this seat has to market.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, positioning tested on the market:</b> 30+ OEM and distributor interviews shaped messaging that lifted conversion 15% on priority launches.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, competitive tracking:</b> mapped competitor pricing and packaging across EMEA and the US to surface real revenue opportunities, not just a slide of logos.</div></div>
+      <div class="proof"><div class="p"><b>Sensata, sales enablement:</b> built the decks and case studies that took 50+ reps to a 30% higher win rate on a brand-new product line.</div></div>
+    </div>
+  </div>
+  <div class="brand">NEXTDOOR ADS GTM PITCH</div>
+  <div class="num">03</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">The proof, in depth</div>
+  <h2>Get close to the customer first, write the story, then <span class="accent">prove Sales can carry it without me.</span></h2>
+  <div class="lede">Same pattern across three companies: understand the buyer, build the positioning that names what it replaces, then hand Sales a story they can repeat on their own.</div>
+  <div class="stat-row">
+    <div class="stat">
+      <div class="n">8 Clients, One Portfolio</div>
+      <div class="lbl">Self-Serve Platform Execution, Pixis</div>
+      <div class="desc">Ran campaign creation, targeting, bidding and measurement across Google, Meta, Amazon Ads and Criteo for 8 clients at once, each on its own $15K-$90K monthly budget.</div>
+    </div>
+    <div class="stat">
+      <div class="n">$2M+ Revenue</div>
+      <div class="lbl">End-to-End GTM Launch, Sensata</div>
+      <div class="desc">Positioning, pricing, channel and launch execution for a new product line, first-year revenue proof the story converted.</div>
+    </div>
+    <div class="stat">
+      <div class="n">+30% Win Rate</div>
+      <div class="lbl">Sales Enablement, Sensata</div>
+      <div class="desc">Decks, case studies and FAQs built for 50+ reps so a new-product story survives a live sales call, not just a slide review.</div>
+    </div>
+  </div>
+  <div class="lede" style="margin-top: 18pt;">None of these launches had an established category to lean on. Each one had to earn trust from a buyer who had not decided the thing was credible yet, the same ground Nextdoor's ads business stands on with every new product area.</div>
+  <div class="brand">NEXTDOOR ADS GTM PITCH</div>
+  <div class="num">04</div>
+</div>
+
+<div class="slide">
+  <div class="eyebrow">First 90 days</div>
+  <h2>What the first quarter on Nextdoor's ads positioning and sales enablement looks like.</h2>
+  <div class="week">
+    <div class="card">
+      <div class="label">Days 1-30</div>
+      <div class="ttl">Become the expert on one ad product area</div>
+      <div class="body">Run the same structured-interview discipline behind the 30+ OEM and distributor conversations at Sensata, this time against Nextdoor's self-serve and sales-assisted advertisers, to find where current positioning and packaging actually land before the next launch, not after.</div>
+      <div class="why"><strong>Why first:</strong> the same first move behind every reposition I have shipped, understand the buyer before writing the story for them.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 31-60</div>
+      <div class="ttl">Rebuild positioning against the competitive landscape</div>
+      <div class="body">Map how Nextdoor ads are priced, packaged and positioned against the platforms advertisers already compare it to, then rewrite the narrative to name what makes Nextdoor's local reach different, not just list features.</div>
+      <div class="why"><strong>Why now:</strong> the same competitive-benchmarking work that drove a 12% revenue lift at Sensata, aimed here at the ads platform landscape.</div>
+    </div>
+    <div class="card">
+      <div class="label">Days 61-90</div>
+      <div class="ttl">Ship sales enablement reps can run without me</div>
+      <div class="body">Build the decks, case studies and FAQs that took 50+ reps to a 30% higher win rate at Sensata, scoped to the next ad product launch, then automate the recurring competitive read with an AI agent so the enablement stays current between launches.</div>
+      <div class="why"><strong>Why this fast:</strong> the same Claude AI-agent automation habit running my own reporting at Applied Materials today, applied here to keeping the field current.</div>
+    </div>
+  </div>
+  <div class="brand">NEXTDOOR ADS GTM PITCH</div>
+  <div class="num">05</div>
+</div>
+
+<div class="slide close">
+  <div class="eyebrow">Close</div>
+  <h2>Nextdoor is hiring someone to keep an ads story honest while the platform grows underneath it. I have already run that pattern across three industries, and I use AI daily to keep the story current, not just to write it faster.</h2>
+  <div class="body">
+    <p>The AI-fluency half: <strong>AI agents built on Claude</strong> doing real, recurring enterprise work at Applied Materials today, not a slide about where AI agents are headed.</p>
+    <p>The platform half: self-serve campaign execution across an <strong>8-client, $15K-$90K-per-month</strong> ad portfolio at Pixis, an end-to-end GTM launch worth <strong>$2M+ first-year revenue</strong> at Sensata, and sales enablement that moved win rates <strong>+30%</strong> for 50+ reps.</p>
+  </div>
+  <div class="contact">
+    <strong>Adhithya Rokhith Bhaskar</strong> | San Francisco Bay Area, CA | arokhith@gmail.com | +1-929-563-9974<br>
+    Resume and portfolio: <strong>adhi-growth-ai.vercel.app/ref/nextdoor</strong> | LinkedIn: linkedin.com/in/adhithyarokhith
+  </div>
+  <div class="brand">NEXTDOOR ADS GTM PITCH</div>
+  <div class="num">06</div>
+</div>
+
+</body>
+</html>
