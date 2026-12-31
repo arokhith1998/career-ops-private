@@ -1,0 +1,60 @@
+# Staff Product Manager, Controller Software - Skydio
+
+**Company:** Skydio
+**Legal Entity:** Skydio, Inc.
+**URL:** https://www.linkedin.com/jobs/view/4500072367
+**Req/Posting ID:** Not stated on the LinkedIn posting
+**Location(s):** San Mateo, CA ("based onsite five days per week at Skydio's San Mateo headquarters")
+**Posted:** "18 hours ago" (relative, captured 2026-12-31)
+**Comp band:** "The annual base salary range for this position is $230,000 - $280,000."
+**Track:** us | **Visa gate:** required
+**Source:** linkedin.com/jobs-guest/jobs/api/jobPosting/4500072367 (curl, UA-spoofed), extracted 2026-12-31
+
+## Work authorization / sponsorship / citizenship / clearance / degree / grad-year language (verbatim)
+- "This position requires access to information subject to U.S. export control regulations (ITAR/EAR). Under these regulations, access may be limited to U.S. persons, which includes U.S. citizens, lawful permanent residents, refugees, and asylees." (HARD WALL per nightly-rules.md section 2 - ITAR/export control; flag for Agent 3/visa gate)
+- "For positions located in the United States of America, Skydio, Inc. uses E-Verify to confirm employment eligibility." (E-Verify enrolled)
+- No required degree field or graduation year stated.
+- Experience requirement (verbatim): "7+ years in product management, including shipping a mobile app or user-facing software for connected hardware from start to finish"
+
+## Full JD Text
+
+Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors to first responders, soldiers in battlefield scenarios, and beyond.
+
+About The Role
+Skydio builds autonomous drones used at scale across public safety, energy, transportation, and every branch of the military. Our handheld controller is how operators fly our drones in the field, often in high-stakes moments. As the Staff Product Manager for Controller Software, you will own the end-to-end controller experience, including the flight applications operators use and the shared software platform beneath them, across all four of our Commands, the business units that serve our core markets: Drone as First Responder (DFR), Asset Inspection, Physical Security, and National Security (ISR).
+You will set the product direction for the controller and drive it across design, engineering, and leadership to deliver a best-in-class pilot experience. Each Command has its own product leader who brings the needs of their market. You decide how the controller delivers on these needs, what belongs in the shared platform, and how to move from today's in-market applications to our new controller architecture, starting with ISR Command. It's a chance to shape the software every Skydio operator touches, at the moment we're rebuilding it.
+We're looking for strong mobile product and UX judgment, plus the technical depth to make tradeoffs across the full controller stack, from Android and device services to drone communications and wireless connectivity.
+
+Location
+This position is based onsite five days per week at Skydio's San Mateo headquarters.
+
+What You Will Be Responsible For In This Role
+- Own the vision and roadmap for controller flight applications and the shared software platform.
+- Partner with each Command's product leader to understand their market's needs. Turn those needs into controller workflows, and decide what belongs in the shared platform versus a Command-specific experience.
+- Build a pilot experience operators can count on across the full mission, from setup and launch through flight and recovery, making complex autonomy simple for operators under pressure.
+- Make the technical calls with engineering across the stack (Android, device services, drone communications, wireless) and with autonomy, vehicle, and integration teams. Connect latency, reliability, and performance to what the operator experiences.
+- Lead the move to our next-generation controller architecture, starting with ISR Command, while continuing to improve in-market products and protect the workflows customers rely on.
+- Spend time with operators in the field, test prototypes, and join flight tests. Turn what you see into product decisions.
+- Define release scope, acceptance criteria, and success metrics, and validate complete workflows with QA and flight test before shipping.
+
+What Would Make You a Strong Fit
+- 7+ years in product management, including shipping a mobile app or user-facing software for connected hardware from start to finish: you defined it, built the experience, and measured its success with customers.
+- Strong product and UX judgment. You turn complex tasks into simple interactions and care about the details that make an app responsive and dependable in the field.
+- Deep technical fluency in mobile software, ideally Android or a similar platform. You can get into the details with engineers on the OS, architecture, connectivity, and performance, and make sound product tradeoffs.
+- Experience building a shared platform for multiple products or customer segments, and moving an in-market product to a new architecture without disrupting existing customer workflows.
+- Curiosity about customers and a willingness to travel to their sites. You look past feature requests to what operators need to accomplish.
+- You use AI tools to prototype and test ideas quickly, and you communicate clearly in writing and in person with design, engineering, and leadership.
+- Experience with handheld controllers, robotics, real-time video, wireless systems, or public safety and defense users is a plus.
+- This position requires access to information subject to U.S. export control regulations (ITAR/EAR). Under these regulations, access may be limited to U.S. persons, which includes U.S. citizens, lawful permanent residents, refugees, and asylees.
+
+Compensation: At Skydio, our compensation packages for regular, full-time employees include competitive base salaries, equity in the form of stock options, and comprehensive benefits packages. Compensation will vary based on factors, including skill level, proficiencies, transferable knowledge, and experience. Relocation assistance may also be provided for eligible roles. The annual base salary range for this position is $230,000 - $280,000. Regular, full-time employees are eligible to enroll in the Company's group health insurance plans and receive paid vacation time, sick leave, holiday pay, and a 401K savings plan.
+Compensation for certain positions may vary based on the position's location.
+At Skydio we believe that diversity drives innovation. We have created a multidisciplinary environment that embraces the power of diverse perspectives to create elegant solutions for complex problems. We are committed to growing our network of people, programs, and resources to nurture an inclusive culture.
+Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or other characteristics protected by federal, state or local anti-discrimination laws.
+For positions located in the United States of America, Skydio, Inc. uses E-Verify to confirm employment eligibility. To learn more about E-Verify, including your rights and responsibilities, please visit https://www.e-verify.gov/
+
+## Liveness
+Live. Posted "18 hours ago" at capture time, full JD text present, no closure tells.
+
+## Note
+ITAR/export-control restriction to U.S. persons is an explicit hard wall per nightly-rules.md section 2 ("ITAR / TS/SCI / public trust" -> skip). 7+ years and "Staff" level also exceed US-track ceilings. Flagging both for Agent 3/visa gate; not filtered here per task scope.
