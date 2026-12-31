@@ -1,0 +1,18 @@
+Subject: Unframe Revenue Operations Manager: GTM architecture that already carries P&L weight
+
+Hi {Hiring Manager, Revenue Operations},
+
+I don't usually write in before applying, but a seat that wants an "operator with an engineer's instincts," building the Salesforce data model and the agents that run on it, is rare enough that I had to. Closing $100M+ in TCV within 12 months only raises the bar on that architecture.
+
+At Sensata I owned that kind of system end to end: the Bleeders and Leakers Power BI dashboard tracked 1,200 opportunities against a $627M target, surfacing $433M in margin gaps while I carried P&L targets directly. At Applied Materials I build AI agents on Claude that automate forecasting work. At PriceKeel, the company I founded, I run the CRM and CPQ myself and designed a guardrail engine reading live deal data, the discipline your post wants applied to pipeline stages and attribution.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/unframe
+
+If you own this req, I'd value 15 minutes on where the agent layer goes next. If not, a pointer would help.
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998

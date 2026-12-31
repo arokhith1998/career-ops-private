@@ -1,17 +1,17 @@
 job_key	company	title	url	stage	verdict	first_seen	last_seen	times_seen	note
-linkedin.com/jobs/view/4500025559	Intuit	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4500025559	queued		2026-12-09	2026-12-31	7	
+linkedin.com/jobs/view/4500025559	Intuit	Senior Product Marketing Manager	https://www.linkedin.com/jobs/view/4500025559	built	BUILT	2026-12-09	2026-12-31	8	
 linkedin.com/jobs/view/4499337655	Google	Product Manager I, Education AI Platform and Classroom Integrations	https://www.linkedin.com/jobs/view/4499337655	dropped	DROP:below-3.0	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4490951137	Together AI	Senior Digital Marketing Manager	https://www.linkedin.com/jobs/view/4490951137	dropped	DROP:duplicate-already-tracked	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4507578082	GMI Cloud	Senior Manager Sales Operations	https://www.linkedin.com/jobs/view/4507578082	dropped	DROP:over-cap	2026-12-31	2026-12-31	4	
-linkedin.com/jobs/view/4506581682	Agave	Demand Generation Lead	https://www.linkedin.com/jobs/view/4506581682	queued		2026-12-31	2026-12-31	4	
-linkedin.com/jobs/view/4507375091	Harper	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4507375091	queued		2026-12-31	2026-12-31	4	
-linkedin.com/jobs/view/4507511790	Unframe	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4507511790	queued		2026-12-31	2026-12-31	4	
+linkedin.com/jobs/view/4506581682	Agave	Demand Generation Lead	https://www.linkedin.com/jobs/view/4506581682	built	BUILT	2026-12-31	2026-12-31	5	
+linkedin.com/jobs/view/4507375091	Harper	Revenue Operations Lead	https://www.linkedin.com/jobs/view/4507375091	built	BUILT	2026-12-31	2026-12-31	5	
+linkedin.com/jobs/view/4507511790	Unframe	Revenue Operations Manager	https://www.linkedin.com/jobs/view/4507511790	built	BUILT	2026-12-31	2026-12-31	5	
 linkedin.com/jobs/view/4483786229	Verkada	Senior Product Manager, Intercom Calling	https://www.linkedin.com/jobs/view/4483786229	dropped	DROP:below-3.0	2026-12-31	2026-12-31	4	
-linkedin.com/jobs/view/4499098686	Lam Research	Product Manager 5	https://www.linkedin.com/jobs/view/4499098686	queued		2026-12-31	2026-12-31	4	
+linkedin.com/jobs/view/4499098686	Lam Research	Product Manager 5	https://www.linkedin.com/jobs/view/4499098686	built	BUILT	2026-12-31	2026-12-31	5	
 linkedin.com/jobs/view/4450115190	Walmart	(USA) Distinguished, Product Manager	https://www.linkedin.com/jobs/view/4450115190	dropped	DROP:over-cap	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4500072367	Skydio	Staff Product Manager, Controller Software	https://www.linkedin.com/jobs/view/4500072367	dropped	DROP:over-cap	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4499059303	Anthropic	Product Manager, Safeguards (Account Integrity & Abuse)	https://www.linkedin.com/jobs/view/4499059303	dropped	DROP:below-3.0	2026-12-31	2026-12-31	4	
-linkedin.com/jobs/view/4499324089	Expedia Group	Senior Product Manager, Communications Intelligence	https://www.linkedin.com/jobs/view/4499324089	queued		2026-12-31	2026-12-31	4	
+linkedin.com/jobs/view/4499324089	Expedia Group	Senior Product Manager, Communications Intelligence	https://www.linkedin.com/jobs/view/4499324089	built	BUILT	2026-12-31	2026-12-31	5	
 linkedin.com/jobs/view/4499300448	Genentech	Customer Marketing Manager, Organized Customer	https://www.linkedin.com/jobs/view/4499300448	dropped	DROP:below-3.0	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4507544007	Gusto	Product Marketing Lead, Employee Benefits	https://www.linkedin.com/jobs/view/4507544007	dropped	DROP:below-3.0	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4506504502	Archer	Public Sector Marketing Manager	https://www.linkedin.com/jobs/view/4506504502	jd_extracted		2026-12-31	2026-12-31	3	
@@ -490,7 +490,7 @@ linkedin.com/jobs/view/4505730527	Senseible	Founders Office - Associate	https://
 linkedin.com/jobs/view/4506590968	IncorpX	Founder's Office Associate	https://www.linkedin.com/jobs/view/4506590968	dropped	DROP:below-comp-floor-fresher-associate-est-3to6-LPA-vs-InCorp-Advisory-comparable	2026-12-31	2026-12-31	4	
 linkedin.com/jobs/view/4506522566	Caladium Systems	Chief of Staff	https://www.linkedin.com/jobs/view/4506522566	jd_extracted		2026-12-31	2026-12-31	3	
 linkedin.com/jobs/view/4507365379	Mynd Integrated Solutions Pvt. Ltd.	Chief of Staff to the Co-Founder and Group CEO	https://www.linkedin.com/jobs/view/4507365379	jd_extracted		2026-12-31	2026-12-31	3	
-linkedin.com/jobs/view/4500004402	O'Melveny & Myers LLP	Pricing Manager	https://www.linkedin.com/jobs/view/4500004402	queued		2026-12-31	2026-12-31	4	
+linkedin.com/jobs/view/4500004402	O'Melveny & Myers LLP	Pricing Manager	https://www.linkedin.com/jobs/view/4500004402	built	BUILT	2026-12-31	2026-12-31	5	
 linkedin.com/jobs/view/4506533305	Caladium Systems	Executive Operations Partner – Founder’s Office	https://www.linkedin.com/jobs/view/4506533305	dropped	DROP:below-3.0	2026-12-31	2026-12-31	4	
 jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89	Hex	Product Manager, Agent Governance	https://jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89	dropped	DROP:over-6-years-experience-7-stated	2026-12-31	2026-12-31	4	
 tencent.wd1.myworkdayjobs.com/tencent_careers/job/us-california-los-angeles/tencent-cloud-sales-trainee_r108474	Tencent	Tencent Cloud Sales Trainee	https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Tencent-Cloud-Sales-Trainee_R108474?utm_source=zapply	dropped	DROP:no-target-role-match	2026-12-31	2026-12-31	1	
