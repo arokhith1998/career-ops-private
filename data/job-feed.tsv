@@ -1,33 +1,17 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-board:ashby	board:ashby	Perplexity	Deal Desk Lead	San Francisco	https://jobs.ashbyhq.com/Perplexity/be6ffac6-5d72-4768-9f88-d1231a710ec9	2026-11-11	50.3			
-board:greenhouse	board:greenhouse	Vercel	Product Manager, Networking + CDN	Hybrid - San Francisco	https://job-boards.greenhouse.io/vercel/jobs/6209044004	2026-12-09	22.3			
-board:greenhouse	board:greenhouse	Fivetran	Product Manager, Integrations	Oakland, California, United States	https://www.fivetran.com/careers/job?gh_jid=7559181003	2026-12-23	8.3			
-board:greenhouse	board:greenhouse	Glean	Product Manager, Core Experience	Mountain View, CA; San Francisco, CA	https://job-boards.greenhouse.io/gleanwork/jobs/4702147005	2026-12-21	10.3			
-board:greenhouse	board:greenhouse	Affirm	Group Product Marketing Manager	Remote US	https://job-boards.greenhouse.io/affirm/jobs/8004995003	2026-12-23	8.3			
-board:ashby	board:ashby	Plaid	Staff Product Manager - Data Supply Expansion	San Francisco HQ	https://jobs.ashbyhq.com/plaid/d085d50f-c375-4977-84c7-a387023ae42c	2026-09-28	94.3			
-board:greenhouse	board:greenhouse	SoFi	Senior Product Manager	CA - San Francisco; NY - New York City; WA- Seattle	https://sofi.com/careers/job/8008387003?gh_jid=8008387003	2026-09-30	92.3			
-linkedin	linkedin	Harper	Revenue Operations Lead	San Francisco, CA	https://www.linkedin.com/jobs/view/4507375091	2026-12-30	1.26			
-linkedin	linkedin	Unframe	Revenue Operations Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4507511790	2026-12-30	1.26			
-linkedin	linkedin	Notion	Central Sales Strategy & Operations Lead	San Francisco, CA	https://www.linkedin.com/jobs/view/4499066255	2026-12-30	1.26			
-linkedin	linkedin	GMI Cloud	Senior Manager Sales Operations	Mountain View, CA	https://www.linkedin.com/jobs/view/4507578082	2026-12-31	0.26			
-linkedin	linkedin	Verkada	Senior Product Manager, Intercom Calling	San Mateo, CA	https://www.linkedin.com/jobs/view/4483786229	2026-12-30	1.26			
-linkedin	linkedin	Lam Research	Product Manager 5	Fremont, CA	https://www.linkedin.com/jobs/view/4499098686	2026-12-30	1.26			
-linkedin	linkedin	Walmart	(USA) Distinguished, Product Manager	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4450115190	2026-12-30	1.26			
-linkedin	linkedin	Skydio	Staff Product Manager, Controller Software	San Mateo, CA	https://www.linkedin.com/jobs/view/4500072367	2026-12-30	1.26			
-linkedin	linkedin	Anthropic	Product Manager, Safeguards (Account Integrity & Abuse)	San Francisco, CA	https://www.linkedin.com/jobs/view/4499059303	2026-12-30	1.26			
-linkedin	linkedin	Google	Product Manager I, Education AI Platform and Classroom Integrations	Mountain View, CA	https://www.linkedin.com/jobs/view/4499337655	2026-12-30	1.26			
-linkedin	linkedin	Expedia Group	Senior Product Manager, Communications Intelligence	San Jose, CA	https://www.linkedin.com/jobs/view/4499324089	2026-12-30	1.26			
-linkedin	linkedin	Genentech	Customer Marketing Manager, Organized Customer	South San Francisco, CA	https://www.linkedin.com/jobs/view/4499300448	2026-12-30	1.26			
-linkedin	linkedin	Intuit	Senior Product Marketing Manager	Oakland, CA	https://www.linkedin.com/jobs/view/4500025559	2026-12-30	1.26			
-linkedin	linkedin	Gusto	Product Marketing Lead, Employee Benefits	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4507544007	2026-12-30	1.26			
-linkedin	linkedin	Agave	Demand Generation Lead	San Francisco, CA	https://www.linkedin.com/jobs/view/4506581682	2026-12-31	0.26			
-linkedin	linkedin	Archer	Public Sector Marketing Manager	United States	https://www.linkedin.com/jobs/view/4506504502	2026-12-30	1.26			
-linkedin	linkedin	Together AI	Senior Digital Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4490951137	2026-12-30	1.26			
-linkedin	linkedin	Instacart	Senior Manager, Integrated Growth Marketing: GTM Lead	United States	https://www.linkedin.com/jobs/view/4499308048	2026-12-30	1.26			
-linkedin	linkedin	Shamrock Trading Corporation	Marketing Manager	United States	https://www.linkedin.com/jobs/view/4497986805	2026-12-30	1.26			
-websearch-agent		Kinter	Chief of Staff (GTM)	San Francisco, CA	https://jobs.lever.co/kinter/b4fc671e-29bc-461b-a4cf-756c248c015d					chief_of_staff
-websearch-agent		Unnati	Head of Growth	Bangalore, Karnataka, India	https://cutshort.io/job/Head-of-Growth-Bangalore-Unnati-LbKtG2W9					head_of_growth
-websearch-agent		Qrata (client)	Head of Growth	NCR: Delhi / Gurgaon / Noida, India	https://cutshort.io/job/Head-of-Growth-NCR-Delhi-Gurgaon-Noida-Qrata-SxriF6TP					head_of_growth
-websearch-agent		TartanHQ	Chief of Staff	Gurugram, Haryana, India	https://cutshort.io/job/Chief-of-Staff-Gurugram-TartanHQ-M3Spm68i					chief_of_staff
-websearch-agent		Asha Health	Chief of Staff / Founder's Office	India	https://cutshort.io/job/Chief-of-Staff-Founder-s-Office-Asha-Health-CUDa9nFz					chief_of_staff
-websearch-agent		Qrata (client)	Chief of Staff	Delhi / Gurugram / Noida / Ghaziabad / Faridabad, India	https://cutshort.io/job/Chief-of-Staff-Delhi-Gurugram-Noida-Ghaziabad-Faridabad-Qrata-05hWXq0e					chief_of_staff
+board:ashby	board:ashby	Hex	Product Manager, Agent Governance	San Francisco	https://jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89	2026-12-03	28.5			
+linkedin	linkedin	Caladium Systems	Chief of Staff	Chennai, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4506522566	2026-12-30	1.46			
+linkedin	linkedin	pyse.capital	Chief of Staff	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4505724427	2026-12-31	0.46			
+linkedin	linkedin	Mynd Integrated Solutions Pvt. Ltd.	Chief of Staff to the Co-Founder and Group CEO	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4507365379	2026-12-30	1.46			
+linkedin	linkedin	Pocket FM	Senior Manager - Founder's Office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4505726858	2026-12-31	0.46			
+linkedin	linkedin	H.K.Designs	CEO Office – Growth & Market Expansion	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4506701252	2026-12-31	0.46			
+linkedin	linkedin	Caladium Systems	Executive Operations Partner – Founder’s Office	Chennai, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4506533305	2026-12-30	1.46			
+linkedin	linkedin	Senseible	Founders Office - Associate	India	https://www.linkedin.com/jobs/view/4505730527	2026-12-31	0.46			
+linkedin	linkedin	IncorpX	Founder's Office Associate	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4506590968	2026-12-31	0.46			
+linkedin	linkedin	NXP Semiconductors	R-10066572 Datacenter MPU Product Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4491190180	2026-12-31	0.46			
+linkedin	linkedin	Oracle	Lead Product Manager , Growth and Strategy - Oracle AI Lakehouse	San Francisco, CA	https://www.linkedin.com/jobs/view/4482217513	2026-12-31	0.46			
+linkedin	linkedin	NetApp	Senior Product Manager - Virtualization	San Jose, CA	https://www.linkedin.com/jobs/view/4482530603	2026-12-31	0.46			
+linkedin	linkedin	O'Melveny & Myers LLP	Pricing Manager	United States	https://www.linkedin.com/jobs/view/4500004402	2026-12-30	1.46			
+websearch-agent	websearch-agent	LearnTube.ai	Chief of Staff	Mumbai, Maharashtra, India	https://cutshort.io/job/Chief-of-Staff-Mumbai-LearnTube-ai-SxecglT0				chief_of_staff	
+websearch-agent	websearch-agent	LearnTube.ai	Founder's Office, Growth (AI-first)	Mumbai, Maharashtra, India	https://wellfound.com/jobs/4751405-founder-s-office-growth-ai-first				founders_office	
+websearch-agent	websearch-agent	Greptile	Product Manager	San Francisco, CA	https://jobs.drivecapital.com/companies/greptile-2/jobs/91042112-product-manager				product	
