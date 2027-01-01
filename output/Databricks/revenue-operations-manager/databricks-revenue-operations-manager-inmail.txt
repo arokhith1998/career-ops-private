@@ -1,0 +1,18 @@
+Subject: Audit-ready reconciliation, built before the role asked for it
+
+Hi {Recruiter or Hiring Manager, Revenue Operations},
+
+Your posting asks for someone who can own SOX controls and audit readiness on a usage-based contract model where the reconciliation has to hold up to an outside auditor. I already build that habit into my own systems: at PriceKeel I designed the audit trail behind the CRM, CPQ and deal approvals I run, so every pricing decision carries evidence Finance can check instead of a story reconstructed later.
+
+The reconciliation itself is not new work either. At Sensata I built the FY2026 Bleeders and Leakers Power BI dashboard, reconciling 1,200 pricing opportunities against a $627M target across 3 regions and surfacing $433M in margin gaps, plus a separate repricing effort that lifted distributor margins from 53% to 61%.
+
+Here's the portfolio: https://adhithyabhaskar.vercel.app/ref/databricks
+
+Worth 15 minutes to see if the usage-team scope matches what I'm picturing?
+
+Thank you,
+
+Adhithya Rokhith Bhaskar
+arokhith@gmail.com
+LinkedIn: https://www.linkedin.com/in/adhithyarokhith/
+GitHub: https://github.com/arokhith1998
