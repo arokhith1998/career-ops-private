@@ -1,17 +1,34 @@
 source	sources	company	title	location	url	posted_ts	age_days	sponsorship_hint	salary	category
-board:ashby	board:ashby	Hex	Product Manager, Agent Governance	San Francisco	https://jobs.ashbyhq.com/hex/0b305b41-f094-4a97-9bbd-7e793227de89	2026-12-03	28.5			
-linkedin	linkedin	Caladium Systems	Chief of Staff	Chennai, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4506522566	2026-12-30	1.46			
-linkedin	linkedin	pyse.capital	Chief of Staff	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4505724427	2026-12-31	0.46			
-linkedin	linkedin	Mynd Integrated Solutions Pvt. Ltd.	Chief of Staff to the Co-Founder and Group CEO	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4507365379	2026-12-30	1.46			
-linkedin	linkedin	Pocket FM	Senior Manager - Founder's Office	Bengaluru, Karnataka, India	https://www.linkedin.com/jobs/view/4505726858	2026-12-31	0.46			
-linkedin	linkedin	H.K.Designs	CEO Office – Growth & Market Expansion	Mumbai, Maharashtra, India	https://www.linkedin.com/jobs/view/4506701252	2026-12-31	0.46			
-linkedin	linkedin	Caladium Systems	Executive Operations Partner – Founder’s Office	Chennai, Tamil Nadu, India	https://www.linkedin.com/jobs/view/4506533305	2026-12-30	1.46			
-linkedin	linkedin	Senseible	Founders Office - Associate	India	https://www.linkedin.com/jobs/view/4505730527	2026-12-31	0.46			
-linkedin	linkedin	IncorpX	Founder's Office Associate	Gurugram, Haryana, India	https://www.linkedin.com/jobs/view/4506590968	2026-12-31	0.46			
-linkedin	linkedin	NXP Semiconductors	R-10066572 Datacenter MPU Product Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4491190180	2026-12-31	0.46			
-linkedin	linkedin	Oracle	Lead Product Manager , Growth and Strategy - Oracle AI Lakehouse	San Francisco, CA	https://www.linkedin.com/jobs/view/4482217513	2026-12-31	0.46			
-linkedin	linkedin	NetApp	Senior Product Manager - Virtualization	San Jose, CA	https://www.linkedin.com/jobs/view/4482530603	2026-12-31	0.46			
-linkedin	linkedin	O'Melveny & Myers LLP	Pricing Manager	United States	https://www.linkedin.com/jobs/view/4500004402	2026-12-30	1.46			
-websearch-agent	websearch-agent	LearnTube.ai	Chief of Staff	Mumbai, Maharashtra, India	https://cutshort.io/job/Chief-of-Staff-Mumbai-LearnTube-ai-SxecglT0				chief_of_staff	
-websearch-agent	websearch-agent	LearnTube.ai	Founder's Office, Growth (AI-first)	Mumbai, Maharashtra, India	https://wellfound.com/jobs/4751405-founder-s-office-growth-ai-first				founders_office	
-websearch-agent	websearch-agent	Greptile	Product Manager	San Francisco, CA	https://jobs.drivecapital.com/companies/greptile-2/jobs/91042112-product-manager				product	
+simplify	simplify	TikTok	Product Manager - AI Agents & Creator Matchmaking	San Jose, CA	https://lifeattiktok.com/search/7725198652123138309	1798746829	0.63			Product
+board:greenhouse	board:greenhouse	Databricks	Revenue Operations Manager	Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington	https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002	2027-01-01	0.5			
+linkedin	linkedin	Walmart	(USA) Staff, Product Manager - Fulfillment	Sunnyvale, CA	https://www.linkedin.com/jobs/view/4498324735	2026-12-31	1.46			
+linkedin	linkedin	Shipt	Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4458576695	2026-12-31	1.46			
+linkedin	linkedin	Annapurna Labs	Sr. Tech Product Manager - AI/ML Inference, Annapurna Labs	Cupertino, CA	https://www.linkedin.com/jobs/view/4498156491	2026-12-31	1.46			
+linkedin	linkedin	AKASA	Sr. Product Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4492549693	2026-12-31	1.46			
+linkedin	linkedin	BCG X	Senior AI Product Manager, United States - BCG X	San Francisco, CA	https://www.linkedin.com/jobs/view/4500178606	2027-01-01	0.46			
+linkedin	linkedin	Jerry	Product Manager II, Core Product	Palo Alto, CA	https://www.linkedin.com/jobs/view/4505768308	2026-12-31	1.46			
+linkedin	linkedin	Meta	Product Manager	Menlo Park, CA	https://www.linkedin.com/jobs/view/4198807083	2026-12-31	1.46			
+linkedin	linkedin	Google	Product Manager, YouTube AI Search	San Bruno, CA	https://www.linkedin.com/jobs/view/4498733108	2026-12-31	1.46			
+linkedin	linkedin	Ironclad	Senior Product Marketing Manager, Platform AI	San Francisco, CA	https://www.linkedin.com/jobs/view/4491781573	2026-12-31	1.46			
+linkedin	linkedin	KLA	KLAS Product Marketing Manager	Milpitas, CA	https://www.linkedin.com/jobs/view/4498332258	2026-12-31	1.46			
+linkedin	linkedin	Trinity Life Sciences	Engagement Manager, Value, Access, Pricing	San Francisco Bay Area	https://www.linkedin.com/jobs/view/4431764215	2027-01-01	0.46			
+linkedin	linkedin	Mutual of Omaha	Segment Competitive Intelligence Analyst	United States	https://www.linkedin.com/jobs/view/4500304313	2027-01-01	0.46			
+linkedin	linkedin	Zilliz	Growth Marketing Manager	Redwood City, CA	https://www.linkedin.com/jobs/view/4507801866	2026-12-31	1.46			
+linkedin	linkedin	The Flex	Growth Marketing Manager	San Jose, CA	https://www.linkedin.com/jobs/view/4507831179	2026-12-31	1.46			
+linkedin	linkedin	The Flex	Growth Marketing Manager	San Francisco, CA	https://www.linkedin.com/jobs/view/4507819802	2026-12-31	1.46			
+linkedin	linkedin	ThredUp	Lifecycle Marketing Manager	Oakland, CA	https://www.linkedin.com/jobs/view/4498768338	2027-01-01	0.46			
+linkedin	linkedin	Motive	Lifecycle Marketing Manager, Expansion	United States	https://www.linkedin.com/jobs/view/4482203997	2026-12-31	1.46			
+linkedin	linkedin	Haystack	Demand Generation Manager	United States	https://www.linkedin.com/jobs/view/4506757821	2027-01-01	0.46			
+linkedin	linkedin	Jobgether	Senior Marketing Manager	United States	https://www.linkedin.com/jobs/view/4506707865	2026-12-31	1.46			
+linkedin	linkedin	Propel, Inc	Senior Lifecycle Marketing Manager	United States	https://www.linkedin.com/jobs/view/4506769018	2027-01-01	0.46			
+linkedin	linkedin	Remote	Senior Marketing Manager, Lifecycle Marketing - Email	United States	https://www.linkedin.com/jobs/view/4500534326	2027-01-01	0.46			
+linkedin	linkedin	Delinea	Senior Marketing Manager, Fastpath	United States	https://www.linkedin.com/jobs/view/4499384220	2026-12-31	1.46			
+linkedin	linkedin	Commure	Sales Strategy & Operations, Agents	San Francisco, CA	https://www.linkedin.com/jobs/view/4507814451	2026-12-31	1.46			
+websearch-agent		Figr	Founder's Office	India	https://careers.antler.co/companies/figr/jobs/91699210-founder-s-office					founders_office
+websearch-agent		ElevenLabs	Chief of Staff - India	India	https://www.workingnomads.com/jobs/chief-of-staff-india-elevenlabs					chief_of_staff
+websearch-agent		Ashby	Product Manager, Onboarding and Growth	Remote, US	https://www.purpose.jobs/discover/companies/ashby/jobs/92981922-product-manager-onboarding-and-growth					product
+websearch-agent		LaunchDarkly	Chief of Staff	San Francisco Bay Area, CA (Hybrid)	https://job-boards.greenhouse.io/launchdarkly/jobs/7587458003					chief_of_staff
+websearch-agent		Suger	Growth Marketing Manager	San Francisco, CA	https://jobs.lever.co/suger/124eeb3b-701b-45c7-88ec-8a259331b4a7					marketing
+websearch-agent		Hive	Growth Marketing Lead	San Francisco, CA	https://jobs.lever.co/hive/9b9ed5e4-09d6-45b0-ab25-c72365629d32					marketing
+websearch-agent		GrowthBook	Demand Generation Manager	Remote, US (California)	https://jobs.khoslaventures.com/companies/growth-book/jobs/82690601-demand-generation-manager				140000-150000 USD	marketing
+websearch-agent		Asana	Deal Desk Manager	San Francisco, CA	https://asana.com/jobs/apply/8107461					pricing
